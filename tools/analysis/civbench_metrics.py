@@ -5,7 +5,7 @@ games, split by model, level and win/loss. Writes results/analysis/civbench_metr
 .civbench_metrics.md and .svg.
 
     python3 tools/analysis/civbench_metrics.py \
-        --runs-dir /private/tmp/claude-501/-Users-cristian/789d541a-ac06-4163-afb8-460ae1a7827f/scratchpad/runs
+        --runs-dir ~/.civ6-bench/runs
 """
 
 from __future__ import annotations
