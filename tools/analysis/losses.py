@@ -1,9 +1,9 @@
-"""Why Claude lost the 14 finished games it lost: early tech deficit vs blindside by a rival victory.
+"""Why Claude lost the 14 finished games it lost: early tech deficit, outpaced, or blindsided.
 
 For every finished game, measures the tech gap to the best AI at turns 25/50/75/100, score rank at
-turn 50 and at the end, and city count at 50. Classifies each loss as behind_early or blindsided
-from the turn-50 gap threshold that best separates wins from losses. Writes results/analysis/losses.json,
-losses.md and losses.svg.
+turn 50 and at the end, and city count at 50. Classifies each loss as behind_early (gap ≤ −9),
+outpaced (lost the victory type it was racing), or blindsided (lost to a different victory type).
+Writes results/analysis/losses.json, losses.md and losses.svg.
 
     python3 tools/analysis/losses.py [--runs-dir DIR]
 """
@@ -140,10 +140,13 @@ def goal_progress(g: dict, end: dict) -> dict:
     return out
 
 
-def classify(gap50: int, outcome: str) -> str | None:
+def classify(gap50: int, outcome: str, goal_match: bool | None) -> str | None:
+    """behind_early if gap ≤ threshold; else outpaced (same victory type) or blindsided (other)."""
     if outcome != "loss":
         return None
-    return "behind_early" if gap50 <= THRESHOLD else "blindsided"
+    if gap50 <= THRESHOLD:
+        return "behind_early"
+    return "outpaced" if goal_match else "blindsided"
 
 
 def analyze_game(g: dict) -> dict:
@@ -151,6 +154,9 @@ def analyze_game(g: dict) -> dict:
     snaps = {t: at_turn(bt, t) for t in (25, 50, 75, 100)}
     end = at_turn(bt, g["end_turn"])
     gap50 = snaps[50]["tech_gap"]
+    goal_match = None
+    if g["outcome"] == "loss":
+        goal_match = (g.get("goal") or "").lower() == (g.get("victory") or "").lower()
     row = {
         "id": g["id"],
         "n": g["n"],
@@ -169,10 +175,9 @@ def analyze_game(g: dict) -> dict:
         "score_rank_end": end["score_rank"],
         "n_civs": snaps[50]["n_civs"],
         "cities_50": snaps[50]["cities"],
-        "class": classify(gap50, g["outcome"]),
+        "class": classify(gap50, g["outcome"], goal_match),
     }
     if g["outcome"] == "loss":
-        goal_match = (g.get("goal") or "").lower() == (g.get("victory") or "").lower()
         row["goal_matches_winner_victory"] = goal_match
         row["goal_progress"] = goal_progress(g, end)
     return row
@@ -200,23 +205,50 @@ def separation_table(rows: list[dict]) -> list[dict]:
     return out
 
 
+def _beeswarm_offsets(n: int, step: float = 12.0) -> list[float]:
+    """Vertical offsets centered on 0 so n stacked dots stay inside a level row."""
+    if n <= 1:
+        return [0.0]
+    return [(i - (n - 1) / 2) * step for i in range(n)]
+
+
 def chart_svg(rows: list[dict]) -> str:
-    """One dot per game: x = tech gap at 50, row = level, filled = win, hollow = loss."""
-    W, H = 1080, 420
-    ml, mr, mt, mb = 72, 36, 56, 64
+    """One dot per game: x = tech gap at 50, row = level, filled = win, hollow = loss.
+
+    Dots that share a gap within a level are stacked (beeswarm). Losses are drawn on top
+    and labelled; x range covers every turn-50 gap with padding.
+    """
+    W, H = 1080, 660
+    ml, mr, mt, mb = 72, 40, 92, 76
     gaps = [r["tech_gap"]["50"] for r in rows]
-    xmin, xmax = min(gaps) - 1, max(gaps) + 1
-    # Keep zero and the threshold in view.
-    xmin = min(xmin, THRESHOLD - 1, -1)
-    xmax = max(xmax, 1)
+    # Pad past every observed gap so wins near 0/+ and late losses stay on-canvas.
+    xmin = min(gaps) - 1.5
+    xmax = max(gaps) + 2.5
+    xmin = min(xmin, THRESHOLD - 1.5)
+    # Keep a labelled tick past the rightmost win so + gaps are obviously in range.
+    xmax = max(xmax, 5)
 
     def X(g: float) -> float:
         return ml + (g - xmin) / (xmax - xmin) * (W - ml - mr)
 
     row_h = (H - mt - mb) / len(LEVELS)
 
-    def Y(level: str) -> float:
+    def Y0(level: str) -> float:
         return mt + LEVELS.index(level) * row_h + row_h / 2
+
+    # Precompute beeswarm y for every game within its (level, gap) group.
+    groups: dict[tuple[str, int], list[dict]] = {}
+    for r in rows:
+        groups.setdefault((r["level"], r["tech_gap"]["50"]), []).append(r)
+    pos: dict[int, tuple[float, float]] = {}  # n -> (x, y)
+    for (level, gap), members in groups.items():
+        # Wins first in the stack (drawn under), losses toward the end (drawn on top).
+        members = sorted(members, key=lambda r: (0 if r["outcome"] == "win" else 1, r["n"]))
+        offs = _beeswarm_offsets(len(members))
+        x = X(gap)
+        y_mid = Y0(level)
+        for r, dy in zip(members, offs):
+            pos[r["n"]] = (x, y_mid + dy)
 
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" '
@@ -231,51 +263,69 @@ def chart_svg(rows: list[dict]) -> str:
         f"</style>",
         f'<rect width="{W}" height="{H}" fill="#fff"/>',
         f'<text class="title" x="{ml}" y="28">Two ways to lose: tech gap at turn 50</text>',
-        f'<text class="sub muted" x="{ml}" y="48">Filled = win, hollow = loss. Dashed line = gap of {THRESHOLD}.</text>',
+        f'<text class="sub muted" x="{ml}" y="48">Filled = win, hollow = loss. Dashed line = gap of {THRESHOLD}. '
+        f"Dots stacked within a level when gaps match.</text>",
     ]
 
-    # Vertical grid at every 5 techs and at 0.
-    for g in range(int(xmin) // 5 * 5, int(xmax) + 1, 5):
+    g0 = int(xmin) // 5 * 5
+    g1 = int(xmax) + 5
+    for g in range(g0, g1, 5):
         if xmin <= g <= xmax:
             parts.append(f'<line class="grid" x1="{X(g):.1f}" x2="{X(g):.1f}" y1="{mt}" y2="{H - mb}"/>')
     parts.append(f'<line class="axis" x1="{X(0):.1f}" x2="{X(0):.1f}" y1="{mt}" y2="{H - mb}"/>')
     tx = X(THRESHOLD)
     parts.append(f'<line class="thresh" x1="{tx:.1f}" x2="{tx:.1f}" y1="{mt - 4}" y2="{H - mb + 4}"/>')
     parts.append(
-        f'<text class="muted" font-size="11" text-anchor="middle" x="{tx:.1f}" y="{H - mb + 36}">'
+        f'<text class="muted" font-size="11" text-anchor="middle" x="{tx:.1f}" y="{H - mb + 40}">'
         f"threshold {THRESHOLD}</text>"
     )
 
     for level in LEVELS:
-        y = Y(level)
+        y = Y0(level)
         parts.append(f'<line class="grid" x1="{ml}" x2="{W - mr}" y1="{y:.1f}" y2="{y:.1f}"/>')
         parts.append(
             f'<text class="lbl" text-anchor="end" dominant-baseline="middle" x="{ml - 12}" y="{y:.1f}">'
             f"{level}</text>"
         )
 
-    # Losses first so win fills sit on top when they overlap; label losses.
-    ordered = sorted(rows, key=lambda r: (0 if r["outcome"] == "loss" else 1, r["n"]))
-    # Nudge overlapping labels on the same row.
-    used: dict[str, list[float]] = {lv: [] for lv in LEVELS}
-    for r in ordered:
-        x, y = X(r["tech_gap"]["50"]), Y(r["level"])
+    # Wins under losses so every hollow loss stays visible.
+    for r in sorted(rows, key=lambda r: (0 if r["outcome"] == "win" else 1, r["n"])):
+        x, y = pos[r["n"]]
         if r["outcome"] == "win":
             parts.append(f'<circle class="win" cx="{x:.1f}" cy="{y:.1f}" r="5.5"/>')
         else:
             parts.append(f'<circle class="loss" cx="{x:.1f}" cy="{y:.1f}" r="6"/>')
-            # Place label above the row, shift if another label is close in x.
-            ly = y - 14
-            for prev in used[r["level"]]:
-                if abs(prev - x) < 18:
-                    ly -= 12
-            used[r["level"]].append(x)
-            parts.append(
-                f'<text class="lbl" text-anchor="middle" x="{x:.1f}" y="{ly:.1f}">g{r["n"]}</text>'
-            )
 
-    # X axis labels
-    for g in range(int(xmin) // 5 * 5, int(xmax) + 1, 5):
+    # Loss labels sit clear above each (level, gap) stack; nudge up on x-collisions.
+    label_slots: list[tuple[float, float, str, str]] = []  # x, y, text, level
+    for (level, gap), members in groups.items():
+        losses = [r for r in members if r["outcome"] == "loss"]
+        if not losses:
+            continue
+        xs = [pos[r["n"]][0] for r in losses]
+        ys = [pos[r["n"]][1] for r in losses]
+        x = sum(xs) / len(xs)
+        top = min(ys) - 20
+        for i, r in enumerate(sorted(losses, key=lambda r: r["n"])):
+            label_slots.append((x, top - i * 15, f"g{r['n']}", level))
+
+    placed: list[tuple[float, float, str]] = []  # x, y, level
+    for x, y, text, level in sorted(label_slots, key=lambda t: (LEVELS.index(t[3]), t[0], t[1])):
+        ly = y
+        # Stay above every dot near this x in the same level.
+        for r in rows:
+            if r["level"] != level:
+                continue
+            dx, dy = pos[r["n"]]
+            if abs(dx - x) < 16:
+                ly = min(ly, dy - 18)
+        for px, py, plv in placed:
+            if plv == level and abs(px - x) < 26 and abs(py - ly) < 14:
+                ly = min(ly, py - 15)
+        placed.append((x, ly, level))
+        parts.append(f'<text class="lbl" text-anchor="middle" x="{x:.1f}" y="{ly:.1f}">{text}</text>')
+
+    for g in range(g0, g1, 5):
         if xmin <= g <= xmax:
             lab = f"{g:+d}" if g != 0 else "0"
             parts.append(
@@ -284,10 +334,10 @@ def chart_svg(rows: list[dict]) -> str:
             )
     parts.append(
         f'<text class="muted" font-size="12" text-anchor="middle" x="{(ml + W - mr) / 2:.1f}" '
-        f'y="{H - 14}">Tech gap at turn 50 (agent techs − best AI techs)</text>'
+        f'y="{H - 18}">Tech gap at turn 50 (agent techs − best AI techs)</text>'
     )
     parts.append(
-        f'<text class="src muted" x="{ml}" y="{H - 2}">Source: results/*/diary.jsonl.gz, '
+        f'<text class="src muted" x="{ml}" y="{H - 4}">Source: results/*/diary.jsonl.gz, '
         f"43 finished games.</text>"
     )
     parts.append("</svg>")
@@ -299,7 +349,10 @@ def write_md(data: dict) -> Path:
     losses = [r for r in rows if r["outcome"] == "loss"]
     behind = [r for r in losses if r["class"] == "behind_early"]
     blind = [r for r in losses if r["class"] == "blindsided"]
+    outpaced = [r for r in losses if r["class"] == "outpaced"]
     wins_behind = [r for r in rows if r["outcome"] == "win" and r["tech_gap"]["50"] <= THRESHOLD]
+    hard = [r for r in rows if r["level"] in ("Emperor", "Deity")]
+    easy = [r for r in rows if r["level"] in ("Prince", "King")]
     sep = data["separation"]
 
     lines = [
@@ -321,7 +374,9 @@ def write_md(data: dict) -> Path:
         "uses diary fields where they exist (`sci_vp` for Science; `tourism` / `staycationers` for Culture; "
         "`religion` / `religion_cities` for Religious; `cities` for Domination) and the game README for "
         "visiting tourists, majority-religion civ counts and rival capitals held. A loss is `behind_early` "
-        f"when the turn-50 gap is at or below {THRESHOLD}, else `blindsided`. No LLM judge; spend $0.",
+        f"when the turn-50 gap is at or below {THRESHOLD}; above that threshold it is `outpaced` when the "
+        "winner's victory type matches the assigned goal (lost the race it was running) and `blindsided` "
+        "when the winner's victory type differs. No LLM judge; spend $0.",
         "",
         "## Findings",
         "",
@@ -331,15 +386,26 @@ def write_md(data: dict) -> Path:
         + ", ".join(f"g{r['n']} ({r['tech_gap']['50']:+d})" for r in sorted(behind, key=lambda r: r["tech_gap"]["50"]))
         + ".",
         "",
-        f"The other {len(blind)} losses sit above the threshold, all on Prince or King: "
+        f"The −9 line also separates levels as cleanly as outcomes: all {len(hard)} Emperor/Deity games "
+        f"sit at or below it, and all {len(easy)} Prince/King games sit above it. This data cannot separate "
+        "'behind at turn 50' from 'played on a hard level'.",
+        "",
+        f"Above the threshold there are {len(blind) + len(outpaced)} losses, all on Prince or King. "
+        f"{len(blind)} are `blindsided` (lost to a victory type other than the goal): "
         + ", ".join(
             f"g{r['n']} ({r['level']}, gap {r['tech_gap']['50']:+d}, "
             f"goal {r['goal']} → {r['winner']} {r['victory']})"
             for r in sorted(blind, key=lambda r: r["n"])
         )
         + ". "
-        f"{sum(1 for r in blind if not r['goal_matches_winner_victory'])} of {len(blind)} were a different "
-        "victory type than the assigned goal (g11 was Science lost to Science with 4 of 5 space projects done).",
+        f"{len(outpaced)} is `outpaced` (lost the race it was running): "
+        + ", ".join(
+            f"g{r['n']} ({r['level']}, gap {r['tech_gap']['50']:+d}, "
+            f"goal {r['goal']} → {r['winner']} {r['victory']}, "
+            f"{r['goal_progress']['summary']})"
+            for r in sorted(outpaced, key=lambda r: r["n"])
+        )
+        + ".",
         "",
         "Wins at or below the threshold: "
         + ("none." if not wins_behind else ", ".join(f"g{r['n']}" for r in wins_behind) + "."),
@@ -383,7 +449,8 @@ def write_md(data: dict) -> Path:
         "equivalent field; a wrong README figure would pass through. g42 (Culture on Emperor, gap "
         f"{next(r['tech_gap']['50'] for r in losses if r['n'] == 42):+d}, lost to Science) is classed "
         "`behind_early` by the threshold. The research note's headline \"7 of 7\" left g42 out of the "
-        f"count; the diary gives 8 games at or below {THRESHOLD}, all losses.",
+        f"count; the diary gives 8 games at or below {THRESHOLD}, all losses. Difficulty and early deficit "
+        "are fully confounded in this sample (see Findings).",
         "",
         "Judge spend: $0.",
         "",
@@ -393,20 +460,29 @@ def write_md(data: dict) -> Path:
     return p
 
 
-def takeaway(data: dict) -> tuple[str, str]:
-    losses = [r for r in data["games"] if r["outcome"] == "loss"]
+def takeaway(data: dict) -> list[str]:
+    rows = data["games"]
+    losses = [r for r in rows if r["outcome"] == "loss"]
     behind = [r for r in losses if r["class"] == "behind_early"]
     blind = [r for r in losses if r["class"] == "blindsided"]
+    outpaced = [r for r in losses if r["class"] == "outpaced"]
+    hard = [r for r in rows if r["level"] in ("Emperor", "Deity")]
+    easy = [r for r in rows if r["level"] in ("Prince", "King")]
     line1 = (
         f"Every game {abs(THRESHOLD)} or more techs behind the best AI at turn 50 was lost "
         f"({len(behind)} of {len(behind)}, all Emperor or Deity)."
     )
-    n_diff = sum(1 for r in blind if not r["goal_matches_winner_victory"])
     line2 = (
-        f"The other {len(blind)} losses were on Prince or King; {n_diff} of them fell to a victory type "
-        "other than the assigned goal."
+        f"Of the other {len(blind) + len(outpaced)} losses (all Prince or King), "
+        f"{len(blind)} were blindsided by a different victory type and {len(outpaced)} was outpaced "
+        f"in its own race (g{outpaced[0]['n']}, Science lost to Science at 4 of 5 space projects)."
     )
-    return line1, line2
+    line3 = (
+        f"The −9 line separates levels as cleanly as outcomes "
+        f"(all {len(hard)} Emperor/Deity at or below it, all {len(easy)} Prince/King above), "
+        "so this data cannot separate being behind at turn 50 from playing on a hard level."
+    )
+    return [line1, line2, line3]
 
 
 def main() -> None:
@@ -419,14 +495,20 @@ def main() -> None:
     rows = [analyze_game(g) for g in games()]
     assert len(rows) == 43, len(rows)
     sep = separation_table(rows)
-    line1, line2 = takeaway({"games": rows})
+    lines = takeaway({"games": rows})
+    class_counts = {
+        "behind_early": sum(1 for r in rows if r["class"] == "behind_early"),
+        "blindsided": sum(1 for r in rows if r["class"] == "blindsided"),
+        "outpaced": sum(1 for r in rows if r["class"] == "outpaced"),
+    }
     data = {
         "threshold": THRESHOLD,
         "threshold_field": "tech_gap_at_turn_50",
         "n_games": len(rows),
         "n_wins": sum(1 for r in rows if r["outcome"] == "win"),
         "n_losses": sum(1 for r in rows if r["outcome"] == "loss"),
-        "takeaway": [line1, line2],
+        "class_counts": class_counts,
+        "takeaway": lines,
         "separation": sep,
         "wins_behind_at_50": [
             {"n": r["n"], "id": r["id"], "level": r["level"], "gap50": r["tech_gap"]["50"]}
@@ -442,8 +524,9 @@ def main() -> None:
     print(f"wrote {jp}")
     print(f"wrote {sp}")
     print(f"wrote {mp}")
-    print(line1)
-    print(line2)
+    for line in lines:
+        print(line)
+    print(f"classes: {class_counts}")
     print("judge spend: $0.00")
 
 

@@ -253,7 +253,10 @@ def losses_section() -> str:
         return ""
     data = json.loads(jp.read_text())
     take = data.get("takeaway") or []
-    lines = "".join(f"<p>{html.escape(t)}</p>" for t in take[:2])
+    # Up to three findings: threshold result, blindsided/outpaced split, level confound.
+    n = min(len(take), 3)
+    cols = "1fr 1fr 1fr" if n >= 3 else ("1fr 1fr" if n == 2 else "1fr")
+    lines = "".join(f"<p>{html.escape(t)}</p>" for t in take[:n])
     svg = sp.read_text()
     # Inline SVG so the share page stays one file; strip an xml declaration if present.
     if svg.lstrip().startswith("<?xml"):
@@ -261,8 +264,9 @@ def losses_section() -> str:
     return (
         '<section aria-labelledby="h-losses">'
         '<h2 id="h-losses">Two ways to lose</h2>'
-        '<p class="sub">All 43 finished games. Tech gap is the agent\'s techs minus the best AI civ\'s at turn 50.</p>'
-        f'<div class="findings" style="grid-template-columns:1fr 1fr;margin-top:22px">{lines}</div>'
+        '<p class="sub">All 43 finished games. Tech gap is the agent\'s techs minus the best AI civ\'s at turn 50. '
+        "Losses: behind_early (gap ≤ −9), blindsided (other victory type), or outpaced (lost its own race).</p>"
+        f'<div class="findings" style="grid-template-columns:{cols};margin-top:22px">{lines}</div>'
         f'<div style="margin-top:28px">{svg}</div>'
         "</section>"
     )

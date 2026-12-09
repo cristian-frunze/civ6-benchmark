@@ -4,9 +4,15 @@
  "n_games": 43,
  "n_wins": 29,
  "n_losses": 14,
+ "class_counts": {
+  "behind_early": 8,
+  "blindsided": 5,
+  "outpaced": 1
+ },
  "takeaway": [
   "Every game 9 or more techs behind the best AI at turn 50 was lost (8 of 8, all Emperor or Deity).",
-  "The other 6 losses were on Prince or King; 5 of them fell to a victory type other than the assigned goal."
+  "Of the other 6 losses (all Prince or King), 5 were blindsided by a different victory type and 1 was outpaced in its own race (g11, Science lost to Science at 4 of 5 space projects).",
+  "The −9 line separates levels as cleanly as outcomes (all 8 Emperor/Deity at or below it, all 35 Prince/King above), so this data cannot separate being behind at turn 50 from playing on a hard level."
  ],
  "separation": [
   {
@@ -448,7 +454,7 @@
    "score_rank_end": 2,
    "n_civs": 8,
    "cities_50": 4,
-   "class": "blindsided",
+   "class": "outpaced",
    "goal_matches_winner_victory": true,
    "goal_progress": {
     "goal": "science",
