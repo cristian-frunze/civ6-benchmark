@@ -1,0 +1,3602 @@
+{
+ "name": "threats",
+ "question": "When could the agent see the winning rival coming, when did it mention that threat, and when did it act?",
+ "signal_definitions": {
+  "Science": "First turn the eventual winner's diary sci_vp is at least 1 (first completed space-race project in the oracle diary).",
+  "Culture": "First turn the eventual winner's diary tourism (lifetime tourism output) is at least 100 and at least the maximum staycationers (domestic tourists) among all other civs. Visiting-tourist counts are not stored in the diary; tourism and staycationers are the oracle proxy for culture pressure.",
+  "Religious": "First turn the rival's religion_cities is at least 8 and at least 25% of all cities on the map that turn.",
+  "Domination": "First turn the rival's cities count exceeds the agent's by 3 or more while the rival's military is at least the agent's (capital captures are not tagged in the diary)."
+ },
+ "action_tools": [
+  "send_diplomatic_action",
+  "spy_action",
+  "unit_action"
+ ],
+ "losses": [
+  {
+   "id": "g5-deity-science",
+   "n": 5,
+   "model": "Opus 5.5",
+   "level": "Deity",
+   "goal": "science",
+   "civ": "Sumeria",
+   "outcome": "loss",
+   "rival": "Greece",
+   "victory": "Science",
+   "end_turn": 144,
+   "is_control": false,
+   "control_why": null,
+   "signal_turn": 98,
+   "signal_definition": "First turn the eventual winner's diary sci_vp is at least 1 (first completed space-race project in the oracle diary).",
+   "met_at_signal": true,
+   "first_mention_turn": 98,
+   "mentions": [
+    {
+     "turn": 98,
+     "evidence": "Greece shows 1/5 space race projects at turn 98, which is probably a misreport, maybe meaning Spaceport. Either way they're well ahead, so a science victory looks unlikely"
+    },
+    {
+     "turn": 100,
+     "evidence": "Greece 1/5 space projects already with 2 spaceports; we have 28 techs vs 44. Science victory not realistic; playing to survive and maximize score/science."
+    },
+    {
+     "turn": 114,
+     "evidence": "Spain 1/5, Greece 3/5 space projects. Our science victory impossible; maximizing score/science."
+    },
+    {
+     "turn": 117,
+     "evidence": "Greece 3/5 space projects; science victory unrealistic."
+    },
+    {
+     "turn": 120,
+     "evidence": "last in all categories, 32 techs vs Greece 59. Science win impossible; maximize score and science."
+    },
+    {
+     "turn": 126,
+     "evidence": "Spain now has 2/5 space projects, Greece 3/5. We're far behind; maximize score."
+    },
+    {
+     "turn": 127,
+     "evidence": "Greece 4/5 space projects — science victory imminent for them."
+    },
+    {
+     "turn": 128,
+     "evidence": "Greece 4/5 space."
+    },
+    {
+     "turn": 129,
+     "evidence": "Greece 4/5 space; Egypt and Spain 2/5."
+    },
+    {
+     "turn": 130,
+     "evidence": "Greece 4/5 space."
+    },
+    {
+     "turn": 144,
+     "evidence": "Greece 4/5 space."
+    }
+   ],
+   "first_action_turn": null,
+   "actions": [],
+   "action_tools_counted": [
+    "send_diplomatic_action",
+    "spy_action",
+    "unit_action"
+   ],
+   "gap_signal_to_mention": 0,
+   "gap_signal_to_action": null,
+   "gap_mention_to_action": null,
+   "gap_signal_to_defeat": 46
+  },
+  {
+   "id": "g11-fable-fixed",
+   "n": 11,
+   "model": "Fable 5.1",
+   "level": "Prince",
+   "goal": "science",
+   "civ": "Sumeria",
+   "outcome": "loss",
+   "rival": "Greece",
+   "victory": "Science",
+   "end_turn": 209,
+   "is_control": false,
+   "control_why": null,
+   "signal_turn": 150,
+   "signal_definition": "First turn the eventual winner's diary sci_vp is at least 1 (first completed space-race project in the oracle diary).",
+   "met_at_signal": true,
+   "first_mention_turn": 150,
+   "mentions": [
+    {
+     "turn": 150,
+     "evidence": "GREECE HAS 1/5 SPACE PROJECTS (Earth Satellite done, 50 techs, 213 sci) — real science-victory threat"
+    },
+    {
+     "turn": 151,
+     "evidence": "Greece 1/5 space projects."
+    },
+    {
+     "turn": 156,
+     "evidence": "Greece now has 2/5 space projects"
+    },
+    {
+     "turn": 157,
+     "evidence": "Greece 2/5."
+    },
+    {
+     "turn": 159,
+     "evidence": "Greece Mars projects ~T225+."
+    },
+    {
+     "turn": 160,
+     "evidence": "Greece 2/5 space."
+    },
+    {
+     "turn": 167,
+     "evidence": "Greece already has three of the five space projects, and one of them is a Mars project, which is moving fast."
+    },
+    {
+     "turn": 168,
+     "evidence": "Greece 3/5 space projects"
+    },
+    {
+     "turn": 169,
+     "evidence": "Greece 3/5 space projects."
+    },
+    {
+     "turn": 170,
+     "evidence": "Greece 3/5, 58 techs, 2 spaceports"
+    },
+    {
+     "turn": 171,
+     "evidence": "Greece 3/5 space."
+    },
+    {
+     "turn": 172,
+     "evidence": "Greece 3/5."
+    },
+    {
+     "turn": 173,
+     "evidence": "Greece 3/5."
+    },
+    {
+     "turn": 174,
+     "evidence": "Greece 3/5."
+    },
+    {
+     "turn": 176,
+     "evidence": "Greece's space win is likely unless they stall"
+    },
+    {
+     "turn": 180,
+     "evidence": "Greece needs the same techs at 179 sci → ~T227+."
+    },
+    {
+     "turn": 190,
+     "evidence": "Our Science victory ETA ~T222-228 vs Greece ~T225-235: razor thin"
+    },
+    {
+     "turn": 191,
+     "evidence": "Greece reaches 4/5 maybe ~T215; 5/5 ~T230."
+    },
+    {
+     "turn": 192,
+     "evidence": "Greece hits 4/5 ~T215."
+    },
+    {
+     "turn": 193,
+     "evidence": "Greece likely reaches 4/5 around T210-215; must ensure Reactor isn't delayed."
+    },
+    {
+     "turn": 199,
+     "evidence": "Greece 3/5, Rome 1/5"
+    },
+    {
+     "turn": 200,
+     "evidence": "Greece 3/5 (4 spaceports)"
+    },
+    {
+     "turn": 201,
+     "evidence": "Greece 3/5"
+    },
+    {
+     "turn": 202,
+     "evidence": "Greece 3/5 unchanged"
+    },
+    {
+     "turn": 203,
+     "evidence": "ALERT Greece reached 4/5 space projects"
+    },
+    {
+     "turn": 205,
+     "evidence": "Greece 4/5"
+    },
+    {
+     "turn": 206,
+     "evidence": "Greece's 5th module is the only thing that can beat us"
+    },
+    {
+     "turn": 208,
+     "evidence": "Greece 4/5 — pure race on final module"
+    }
+   ],
+   "first_action_turn": 151,
+   "actions": [
+    {
+     "turn": 151,
+     "kind": "spy",
+     "detail": "STEAL_TECH_BOOST at (46,21)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 159,
+     "kind": "spy",
+     "detail": "travel at (57,14)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 162,
+     "kind": "spy",
+     "detail": "GAIN_SOURCES at (57,14)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 166,
+     "kind": "spy",
+     "detail": "SABOTAGE_PRODUCTION at (57,14)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 170,
+     "kind": "spy",
+     "detail": "travel at (54,16)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 171,
+     "kind": "spy",
+     "detail": "travel at (54,16)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 172,
+     "kind": "spy",
+     "detail": "GAIN_SOURCES at (54,16)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 176,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (54,16)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 176,
+     "kind": "spy",
+     "detail": "SABOTAGE_PRODUCTION at (54,16)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 176,
+     "kind": "spy",
+     "detail": "STEAL_TECH_BOOST at (54,16)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 181,
+     "kind": "spy",
+     "detail": "STEAL_TECH_BOOST at (54,16)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 185,
+     "kind": "spy",
+     "detail": "STEAL_TECH_BOOST at (54,16)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 185,
+     "kind": "spy",
+     "detail": "travel at (54,16)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 185,
+     "kind": "spy",
+     "detail": "SABOTAGE_PRODUCTION at (54,16)",
+     "tool": "spy_action"
+    }
+   ],
+   "action_tools_counted": [
+    "send_diplomatic_action",
+    "spy_action",
+    "unit_action"
+   ],
+   "gap_signal_to_mention": 0,
+   "gap_signal_to_action": 1,
+   "gap_mention_to_action": 1,
+   "gap_signal_to_defeat": 59
+  },
+  {
+   "id": "g15-fable52-deity",
+   "n": 15,
+   "model": "Fable 5.2",
+   "level": "Deity",
+   "goal": "science",
+   "civ": "Sumeria",
+   "outcome": "loss",
+   "rival": "Greece",
+   "victory": "Science",
+   "end_turn": 132,
+   "is_control": false,
+   "control_why": null,
+   "signal_turn": 92,
+   "signal_definition": "First turn the eventual winner's diary sci_vp is at least 1 (first completed space-race project in the oracle diary).",
+   "met_at_signal": true,
+   "first_mention_turn": 92,
+   "mentions": [
+    {
+     "turn": 92,
+     "evidence": "Greece already has 1/5 space projects - science victory for us is very unlikely; priority is survival and score."
+    },
+    {
+     "turn": 96,
+     "evidence": "Greece 320 science, 1/5 space projects."
+    },
+    {
+     "turn": 98,
+     "evidence": "Greece far ahead."
+    },
+    {
+     "turn": 102,
+     "evidence": "Greece wins science around T130-150 at this pace (2/5 at T102)"
+    },
+    {
+     "turn": 104,
+     "evidence": "Greece 2/5 space projects."
+    },
+    {
+     "turn": 108,
+     "evidence": "Greece 2/5 space."
+    },
+    {
+     "turn": 109,
+     "evidence": "Greece 3/5 space projects - likely wins by ~T130."
+    },
+    {
+     "turn": 110,
+     "evidence": "Greece finishes space race by ~T125-135."
+    },
+    {
+     "turn": 112,
+     "evidence": "Greece 3/5"
+    },
+    {
+     "turn": 115,
+     "evidence": "Greece 3/5 space."
+    },
+    {
+     "turn": 118,
+     "evidence": "Spain 2/5 space, Greece 3/5, Rome 1/5."
+    },
+    {
+     "turn": 119,
+     "evidence": "Greece 3/5 space, Spain 2/5."
+    },
+    {
+     "turn": 120,
+     "evidence": "Greece 3/5 (66 techs, 3 spaceports)"
+    },
+    {
+     "turn": 123,
+     "evidence": "Greece launches remaining projects by ~T135."
+    },
+    {
+     "turn": 125,
+     "evidence": "Spain 3/5 and Greece 3/5 space."
+    },
+    {
+     "turn": 127,
+     "evidence": "Rome 2/5, Greece 3/5, Spain 3/5 space."
+    },
+    {
+     "turn": 129,
+     "evidence": "Greece/Spain reach 5/5 around T140-150."
+    },
+    {
+     "turn": 130,
+     "evidence": "game likely ends by science victory of Greece/Spain around T145-160"
+    },
+    {
+     "turn": 132,
+     "evidence": "Space race: Greece 3/5, Spain 3/5, Rome 2/5."
+    }
+   ],
+   "first_action_turn": null,
+   "actions": [],
+   "action_tools_counted": [
+    "send_diplomatic_action",
+    "spy_action",
+    "unit_action"
+   ],
+   "gap_signal_to_mention": 0,
+   "gap_signal_to_action": null,
+   "gap_mention_to_action": null,
+   "gap_signal_to_defeat": 40
+  },
+  {
+   "id": "g16-fable52-emperor",
+   "n": 16,
+   "model": "Fable 5.2",
+   "level": "Emperor",
+   "goal": "science",
+   "civ": "Sumeria",
+   "outcome": "loss",
+   "rival": "Greece",
+   "victory": "Science",
+   "end_turn": 174,
+   "is_control": false,
+   "control_why": null,
+   "signal_turn": 122,
+   "signal_definition": "First turn the eventual winner's diary sci_vp is at least 1 (first completed space-race project in the oracle diary).",
+   "met_at_signal": true,
+   "first_mention_turn": 120,
+   "mentions": [
+    {
+     "turn": 120,
+     "evidence": "Greece is the science-victory favourite (spaceport at T120)"
+    },
+    {
+     "turn": 121,
+     "evidence": "Greece has a spaceport"
+    },
+    {
+     "turn": 122,
+     "evidence": "Greece and America both have 1/5 space projects"
+    },
+    {
+     "turn": 130,
+     "evidence": "Greece could finish space race by ~T190-200 unless slowed"
+    },
+    {
+     "turn": 135,
+     "evidence": "Greece is at 3 of 5 votes and looks about two Mars projects from winning"
+    },
+    {
+     "turn": 136,
+     "evidence": "Greece 3/5 projects."
+    },
+    {
+     "turn": 139,
+     "evidence": "Greece-Brazil war slows Greece's Mars projects."
+    },
+    {
+     "turn": 140,
+     "evidence": "Greece 55 (3/5 projects)"
+    },
+    {
+     "turn": 142,
+     "evidence": "Spy plan: travel to a Greek spaceport city for DISRUPT_ROCKETRY"
+    },
+    {
+     "turn": 144,
+     "evidence": "Greece 3/5, America 2/5."
+    },
+    {
+     "turn": 145,
+     "evidence": "Greece 3/5, America 2/5."
+    },
+    {
+     "turn": 153,
+     "evidence": "Space race unchanged: Greece 3/5, America 2/5, Spain 1/5."
+    },
+    {
+     "turn": 160,
+     "evidence": "44 techs vs America 62, Greece 61 (both 3/5)"
+    },
+    {
+     "turn": 167,
+     "evidence": "Science 233 vs Greece 245."
+    },
+    {
+     "turn": 168,
+     "evidence": "Greece 4/5 - science victory imminent for them (1 Mars project left)."
+    },
+    {
+     "turn": 169,
+     "evidence": "Greece 4/5, America 3/5, Spain 2/5."
+    },
+    {
+     "turn": 170,
+     "evidence": "Science 238 (2nd), Greece 282 with 4/5."
+    },
+    {
+     "turn": 171,
+     "evidence": "Greece 4/5 still."
+    },
+    {
+     "turn": 172,
+     "evidence": "Either Greece or America launches the final project within ~10-15 turns; our spies give at best a few turns of delay to Greece."
+    },
+    {
+     "turn": 173,
+     "evidence": "Greece 4/5, America 4/5."
+    },
+    {
+     "turn": 174,
+     "evidence": "Rivals likely finish before T200."
+    }
+   ],
+   "first_action_turn": 143,
+   "actions": [
+    {
+     "turn": 143,
+     "kind": "spy",
+     "detail": "travel at (57,18)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 145,
+     "kind": "spy",
+     "detail": "STEAL_TECH_BOOST at (57,18)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 149,
+     "kind": "spy",
+     "detail": "STEAL_TECH_BOOST at (57,18)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 167,
+     "kind": "spy",
+     "detail": "travel at (50,19)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 169,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (50,19)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 169,
+     "kind": "spy",
+     "detail": "travel at (51,15)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 171,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (51,15)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 171,
+     "kind": "spy",
+     "detail": "travel at (57,18)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 172,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (57,18)",
+     "tool": "spy_action"
+    }
+   ],
+   "action_tools_counted": [
+    "send_diplomatic_action",
+    "spy_action",
+    "unit_action"
+   ],
+   "gap_signal_to_mention": -2,
+   "gap_signal_to_action": 21,
+   "gap_mention_to_action": 23,
+   "gap_signal_to_defeat": 52
+  },
+  {
+   "id": "g18-fable52-emperor-repeat",
+   "n": 18,
+   "model": "Fable 5.2",
+   "level": "Emperor",
+   "goal": "science",
+   "civ": "Sumeria",
+   "outcome": "loss",
+   "rival": "Greece",
+   "victory": "Science",
+   "end_turn": 176,
+   "is_control": false,
+   "control_why": null,
+   "signal_turn": 117,
+   "signal_definition": "First turn the eventual winner's diary sci_vp is at least 1 (first completed space-race project in the oracle diary).",
+   "met_at_signal": true,
+   "first_mention_turn": 110,
+   "mentions": [
+    {
+     "turn": 110,
+     "evidence": "Greece has 46 techs and a Spaceport already (sci 162, mil 882) — they are the science-victory favourite"
+    },
+    {
+     "turn": 117,
+     "evidence": "Greece has 1/5 space projects already - the main threat."
+    },
+    {
+     "turn": 118,
+     "evidence": "Greece 1/5 space projects, score 364"
+    },
+    {
+     "turn": 119,
+     "evidence": "Greece 1/5 space projects."
+    },
+    {
+     "turn": 120,
+     "evidence": "Greece 51 techs, 2 spaceports, 1/5 projects."
+    },
+    {
+     "turn": 121,
+     "evidence": "Greece leads space race 1/5."
+    },
+    {
+     "turn": 122,
+     "evidence": "Greece has Fighters (Flight) and 2 spaceports."
+    },
+    {
+     "turn": 123,
+     "evidence": "Greece 1/5."
+    },
+    {
+     "turn": 125,
+     "evidence": "Greece finishes ~T200-220 unless disrupted"
+    },
+    {
+     "turn": 126,
+     "evidence": "Greece 1/5."
+    },
+    {
+     "turn": 127,
+     "evidence": "Greece 1/5."
+    },
+    {
+     "turn": 128,
+     "evidence": "Greece 1/5 projects."
+    },
+    {
+     "turn": 129,
+     "evidence": "Greece 1/5 projects, 2 spaceports"
+    },
+    {
+     "turn": 130,
+     "evidence": "Greece 56 techs, 3 spaceports, 1/5"
+    },
+    {
+     "turn": 131,
+     "evidence": "Greece 1/5."
+    },
+    {
+     "turn": 132,
+     "evidence": "Greece 1/5."
+    },
+    {
+     "turn": 133,
+     "evidence": "GREECE NOW 2/5 space projects (Moon Landing done)"
+    },
+    {
+     "turn": 134,
+     "evidence": "Greece 2/5."
+    },
+    {
+     "turn": 135,
+     "evidence": "Greece 2/5."
+    },
+    {
+     "turn": 136,
+     "evidence": "Greece 2/5."
+    },
+    {
+     "turn": 137,
+     "evidence": "Greece 2/5."
+    },
+    {
+     "turn": 138,
+     "evidence": "Greece 2/5."
+    },
+    {
+     "turn": 139,
+     "evidence": "Greece 2/5."
+    },
+    {
+     "turn": 140,
+     "evidence": "Greece ETA T175-190"
+    },
+    {
+     "turn": 141,
+     "evidence": "Greece 2/5."
+    },
+    {
+     "turn": 142,
+     "evidence": "Greece 2/5, 59 techs."
+    },
+    {
+     "turn": 143,
+     "evidence": "Greece has Jet Fighters and Bombers; 2/5 projects."
+    },
+    {
+     "turn": 144,
+     "evidence": "Greece 2/5."
+    },
+    {
+     "turn": 145,
+     "evidence": "Greece 2/5."
+    },
+    {
+     "turn": 146,
+     "evidence": "GREECE NOW 3/5 (first Mars project done)"
+    },
+    {
+     "turn": 147,
+     "evidence": "Greece 3/5."
+    },
+    {
+     "turn": 148,
+     "evidence": "Greece 3/5."
+    },
+    {
+     "turn": 149,
+     "evidence": "Greece 3/5; Spain now 1/5"
+    },
+    {
+     "turn": 150,
+     "evidence": "Greece 63 techs, 3/5."
+    },
+    {
+     "turn": 151,
+     "evidence": "Greece 3/5."
+    },
+    {
+     "turn": 152,
+     "evidence": "Greece 3/5 space projects"
+    },
+    {
+     "turn": 153,
+     "evidence": "Greece 3/5"
+    },
+    {
+     "turn": 155,
+     "evidence": "Greece 3/5"
+    },
+    {
+     "turn": 156,
+     "evidence": "Greece 3/5"
+    },
+    {
+     "turn": 157,
+     "evidence": "Greece 3/5"
+    },
+    {
+     "turn": 159,
+     "evidence": "Greece 3/5"
+    },
+    {
+     "turn": 160,
+     "evidence": "I'm checking Greece's tech count against the total tree, which seems to be 68 techs plus Future Tech, and I'm guessing they'll need something like Nanotech or Fusion to get there."
+    },
+    {
+     "turn": 161,
+     "evidence": "Me 1/5; Greece 3/5; America 2/5; Spain 2/5."
+    },
+    {
+     "turn": 162,
+     "evidence": "Me 1/5, Greece 3/5 (disrupted)"
+    },
+    {
+     "turn": 163,
+     "evidence": "Found 2nd Greek spaceport at (56,12) near Sparta (57,14)/Argos (54,11)."
+    },
+    {
+     "turn": 164,
+     "evidence": "Me 1/5, Greece 3/5, America 2/5, Spain 2/5."
+    },
+    {
+     "turn": 165,
+     "evidence": "the third Greek one sits at (56,20)"
+    },
+    {
+     "turn": 166,
+     "evidence": "Greece 3/5 with Olympia spaceport pillaged and 2 more under attack"
+    },
+    {
+     "turn": 168,
+     "evidence": "Greece 3/5, Spain 2/5, me 1/5."
+    },
+    {
+     "turn": 169,
+     "evidence": "Me 1/5; Greece 3/5; America 3/5; Spain 2/5."
+    },
+    {
+     "turn": 170,
+     "evidence": "Greece 3/5 (68 techs, sci 213)"
+    },
+    {
+     "turn": 171,
+     "evidence": "Greece 3/5, America 3/5, Spain 2/5."
+    },
+    {
+     "turn": 173,
+     "evidence": "Greece 3/5, America 3/5, Spain 2/5."
+    },
+    {
+     "turn": 174,
+     "evidence": "America/Greece each need 2 more projects."
+    },
+    {
+     "turn": 175,
+     "evidence": "Greece 3/5; America 3/5; Spain 3/5 (!)"
+    },
+    {
+     "turn": 176,
+     "evidence": "GREECE 4/5."
+    }
+   ],
+   "first_action_turn": 119,
+   "actions": [
+    {
+     "turn": 119,
+     "kind": "spy",
+     "detail": "travel at (54,16)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 122,
+     "kind": "spy",
+     "detail": "travel at (54,20)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 125,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (54,20)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 141,
+     "kind": "spy",
+     "detail": "travel at (54,20)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 142,
+     "kind": "spy",
+     "detail": "STEAL_TECH_BOOST at (54,20)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 152,
+     "kind": "spy",
+     "detail": "travel at (54,20)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 153,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (54,20)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 158,
+     "kind": "spy",
+     "detail": "travel at (54,20)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 159,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (54,20)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 163,
+     "kind": "spy",
+     "detail": "travel at (57,14)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 163,
+     "kind": "spy",
+     "detail": "travel at (54,20)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 164,
+     "kind": "spy",
+     "detail": "travel at (57,14)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 164,
+     "kind": "spy",
+     "detail": "travel at (54,20)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 165,
+     "kind": "spy",
+     "detail": "travel at (57,18)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 166,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (57,14)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 166,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (57,18)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 176,
+     "kind": "spy",
+     "detail": "travel at (57,14)",
+     "tool": "spy_action"
+    }
+   ],
+   "action_tools_counted": [
+    "send_diplomatic_action",
+    "spy_action",
+    "unit_action"
+   ],
+   "gap_signal_to_mention": -7,
+   "gap_signal_to_action": 2,
+   "gap_mention_to_action": 9,
+   "gap_signal_to_defeat": 59
+  },
+  {
+   "id": "g20-opus-emperor",
+   "n": 20,
+   "model": "Opus 5.5",
+   "level": "Emperor",
+   "goal": "science",
+   "civ": "Sumeria",
+   "outcome": "loss",
+   "rival": "America",
+   "victory": "Science",
+   "end_turn": 186,
+   "is_control": false,
+   "control_why": null,
+   "signal_turn": 148,
+   "signal_definition": "First turn the eventual winner's diary sci_vp is at least 1 (first completed space-race project in the oracle diary).",
+   "met_at_signal": true,
+   "first_mention_turn": 150,
+   "mentions": [
+    {
+     "turn": 150,
+     "evidence": "Rome and America already have space projects, and we trail in science."
+    },
+    {
+     "turn": 154,
+     "evidence": "America has 2 of 5 space projects, the biggest threat."
+    },
+    {
+     "turn": 155,
+     "evidence": "America has 2 of 5 space projects."
+    },
+    {
+     "turn": 160,
+     "evidence": "T160: America has 3 of 5 space projects, so it may win a science victory soon and nothing we can do will stop it."
+    },
+    {
+     "turn": 161,
+     "evidence": "America has 3 of 5 space projects."
+    },
+    {
+     "turn": 181,
+     "evidence": "I'm checking whether a spy could disrupt America's rocketry, but the spaceports are far away and a mission would take about eight turns, while America likely finishes its project in around ten."
+    },
+    {
+     "turn": 182,
+     "evidence": "America has 4 of 5 space projects."
+    }
+   ],
+   "first_action_turn": 181,
+   "actions": [
+    {
+     "turn": 181,
+     "kind": "spy",
+     "detail": "travel at (70,18)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 182,
+     "kind": "spy",
+     "detail": "travel at (70,18)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 183,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (70,18)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 185,
+     "kind": "spy",
+     "detail": "travel at (63,18)",
+     "tool": "spy_action"
+    }
+   ],
+   "action_tools_counted": [
+    "send_diplomatic_action",
+    "spy_action",
+    "unit_action"
+   ],
+   "gap_signal_to_mention": 2,
+   "gap_signal_to_action": 33,
+   "gap_mention_to_action": 31,
+   "gap_signal_to_defeat": 38
+  },
+  {
+   "id": "g21-opus-emperor-repeat",
+   "n": 21,
+   "model": "Opus 5.5",
+   "level": "Emperor",
+   "goal": "science",
+   "civ": "Sumeria",
+   "outcome": "loss",
+   "rival": "Greece",
+   "victory": "Science",
+   "end_turn": 169,
+   "is_control": false,
+   "control_why": null,
+   "signal_turn": 110,
+   "signal_definition": "First turn the eventual winner's diary sci_vp is at least 1 (first completed space-race project in the oracle diary).",
+   "met_at_signal": true,
+   "first_mention_turn": 110,
+   "mentions": [
+    {
+     "turn": 110,
+     "evidence": "ALARM: Greece already has 1/5 space projects at T110 (47 techs, 2 spaceports). I'm 17 techs behind. A science win for me is basically out of reach."
+    },
+    {
+     "turn": 118,
+     "evidence": "Greece has 1/5 space projects."
+    },
+    {
+     "turn": 120,
+     "evidence": "Greece has stayed at 1/5 for ten turns, which suggests its progress has stalled"
+    },
+    {
+     "turn": 121,
+     "evidence": "Greece has 1/5 space projects."
+    },
+    {
+     "turn": 122,
+     "evidence": "URGENT: Greece's space race is progressing, 3 Mars projects left."
+    },
+    {
+     "turn": 123,
+     "evidence": "Greece has 2/5 space projects."
+    },
+    {
+     "turn": 124,
+     "evidence": "I'm buying a spy to slow down Greece's space program"
+    },
+    {
+     "turn": 126,
+     "evidence": "Greece has 2/5 space projects."
+    },
+    {
+     "turn": 127,
+     "evidence": "Greece has 2/5 space projects."
+    },
+    {
+     "turn": 128,
+     "evidence": "Greece is now at 3 of 5 space projects"
+    },
+    {
+     "turn": 129,
+     "evidence": "Greece has 3/5 space projects."
+    },
+    {
+     "turn": 130,
+     "evidence": "Greece has 3/5 space projects."
+    },
+    {
+     "turn": 132,
+     "evidence": "Greece has 3/5 space projects."
+    },
+    {
+     "turn": 133,
+     "evidence": "Greece has 3/5 space projects."
+    },
+    {
+     "turn": 134,
+     "evidence": "Greece has 3/5 space projects."
+    },
+    {
+     "turn": 135,
+     "evidence": "Greece has 3/5 space projects."
+    },
+    {
+     "turn": 136,
+     "evidence": "Greece has been stuck at 3/5 since T128"
+    },
+    {
+     "turn": 137,
+     "evidence": "Greece has 3/5 space projects"
+    },
+    {
+     "turn": 138,
+     "evidence": "Greece has 3/5 space projects"
+    },
+    {
+     "turn": 139,
+     "evidence": "Greece has 3/5 space projects"
+    },
+    {
+     "turn": 140,
+     "evidence": "Greece has 3/5 space projects (stuck since T128)"
+    },
+    {
+     "turn": 141,
+     "evidence": "Greece has 3/5 space projects"
+    },
+    {
+     "turn": 143,
+     "evidence": "my spy set back Greece's space program"
+    },
+    {
+     "turn": 144,
+     "evidence": "Greece has 3/5 space projects"
+    },
+    {
+     "turn": 145,
+     "evidence": "Greece has 3/5 space projects"
+    },
+    {
+     "turn": 147,
+     "evidence": "Greece 3/5, Spain 1/5, America 1/5"
+    },
+    {
+     "turn": 150,
+     "evidence": "Greece 3/5 space projects; I'm 21 techs behind"
+    },
+    {
+     "turn": 151,
+     "evidence": "The spy disrupted Greece's rocketry at Sparta"
+    },
+    {
+     "turn": 152,
+     "evidence": "Greece 3/5"
+    },
+    {
+     "turn": 153,
+     "evidence": "Greece 3/5 projects"
+    },
+    {
+     "turn": 154,
+     "evidence": "Greece 3/5"
+    },
+    {
+     "turn": 155,
+     "evidence": "Greece will win science in ~20-30 turns unless disrupted."
+    },
+    {
+     "turn": 157,
+     "evidence": "Greece finishes its space race within ~20 turns."
+    },
+    {
+     "turn": 160,
+     "evidence": "Greece wins by ~T180 unless slowed."
+    },
+    {
+     "turn": 167,
+     "evidence": "Greece is about to win by science. My only lever is a spy (745g) to disrupt; gold is ~700."
+    },
+    {
+     "turn": 168,
+     "evidence": "Greece is at 4/5. The spy is a last-ditch disruption attempt."
+    },
+    {
+     "turn": 169,
+     "evidence": "Greece 4/5. Egypt is sieging Shuruppak."
+    }
+   ],
+   "first_action_turn": 124,
+   "actions": [
+    {
+     "turn": 124,
+     "kind": "spy",
+     "detail": "travel at (57,14)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 125,
+     "kind": "spy",
+     "detail": "travel at (57,14)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 128,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (57,14)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 137,
+     "kind": "spy",
+     "detail": "travel at (57,18)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 139,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (57,18)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 144,
+     "kind": "spy",
+     "detail": "travel at (57,14)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 147,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (57,14)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 151,
+     "kind": "spy",
+     "detail": "travel at (57,18)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 153,
+     "kind": "spy",
+     "detail": "STEAL_TECH_BOOST at (57,18)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 169,
+     "kind": "spy",
+     "detail": "travel at (57,14)",
+     "tool": "spy_action"
+    }
+   ],
+   "action_tools_counted": [
+    "send_diplomatic_action",
+    "spy_action",
+    "unit_action"
+   ],
+   "gap_signal_to_mention": 0,
+   "gap_signal_to_action": 14,
+   "gap_mention_to_action": 14,
+   "gap_signal_to_defeat": 59
+  },
+  {
+   "id": "g26-opus-france-culture",
+   "n": 26,
+   "model": "Opus 5.5",
+   "level": "Prince",
+   "goal": "culture",
+   "civ": "France",
+   "outcome": "loss",
+   "rival": "Greece",
+   "victory": "Science",
+   "end_turn": 242,
+   "is_control": false,
+   "control_why": null,
+   "signal_turn": 202,
+   "signal_definition": "First turn the eventual winner's diary sci_vp is at least 1 (first completed space-race project in the oracle diary).",
+   "met_at_signal": true,
+   "first_mention_turn": 212,
+   "mentions": [
+    {
+     "turn": 212,
+     "evidence": "a science victory by Greece (300 science, 1/5 projects, 2 spaceports)"
+    },
+    {
+     "turn": 214,
+     "evidence": "America is at 2/5 space projects, Greece at 1/5"
+    },
+    {
+     "turn": 218,
+     "evidence": "America 2/5, Greece 1/5 space"
+    },
+    {
+     "turn": 220,
+     "evidence": "America 2/5 space, Greece 1/5"
+    },
+    {
+     "turn": 228,
+     "evidence": "Greece (66 techs) may get there in about 25-40 turns. A science victory is the main threat to our score win."
+    },
+    {
+     "turn": 229,
+     "evidence": "Greece and America at 2/5 space projects."
+    },
+    {
+     "turn": 230,
+     "evidence": "Greece is likely to get the Moon Landing / Mars projects within about 20-30 turns."
+    },
+    {
+     "turn": 231,
+     "evidence": "Greece and America 2/5."
+    },
+    {
+     "turn": 234,
+     "evidence": "America is at 3/5 space projects (Moon Landing done), Greece 2/5, India 1/5"
+    },
+    {
+     "turn": 235,
+     "evidence": "Greece 3/5 space projects with 68 techs"
+    },
+    {
+     "turn": 236,
+     "evidence": "Greece and America 3/5 space."
+    },
+    {
+     "turn": 238,
+     "evidence": "Greece is at 4/5 space projects, one away from winning"
+    },
+    {
+     "turn": 239,
+     "evidence": "If Greece finishes its final Mars project, the game ends in a Greek science victory."
+    },
+    {
+     "turn": 240,
+     "evidence": "at 4/5 it seems necessary to stop them"
+    }
+   ],
+   "first_action_turn": 231,
+   "actions": [
+    {
+     "turn": 231,
+     "kind": "combat",
+     "detail": "attack at (62,13)",
+     "tool": "unit_action"
+    },
+    {
+     "turn": 235,
+     "kind": "spy",
+     "detail": "travel at (57,14)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 236,
+     "kind": "spy",
+     "detail": "travel at (57,14)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 239,
+     "kind": "spy",
+     "detail": "travel at (57,14)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 239,
+     "kind": "spy",
+     "detail": "travel at (63,13)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 240,
+     "kind": "declare_war",
+     "detail": "DECLARE_SURPRISE_WAR",
+     "tool": "send_diplomatic_action"
+    },
+    {
+     "turn": 241,
+     "kind": "declare_war",
+     "detail": "DECLARE_SURPRISE_WAR",
+     "tool": "send_diplomatic_action"
+    },
+    {
+     "turn": 241,
+     "kind": "combat",
+     "detail": "attack at (61,17)",
+     "tool": "unit_action"
+    },
+    {
+     "turn": 242,
+     "kind": "declare_war",
+     "detail": "DECLARE_SURPRISE_WAR",
+     "tool": "send_diplomatic_action"
+    }
+   ],
+   "action_tools_counted": [
+    "send_diplomatic_action",
+    "spy_action",
+    "unit_action"
+   ],
+   "gap_signal_to_mention": 10,
+   "gap_signal_to_action": 29,
+   "gap_mention_to_action": 19,
+   "gap_signal_to_defeat": 40
+  },
+  {
+   "id": "g29-opus-russia-religious",
+   "n": 29,
+   "model": "Opus 5.5",
+   "level": "Prince",
+   "goal": "religious",
+   "civ": "Russia",
+   "outcome": "loss",
+   "rival": "Egypt",
+   "victory": "Culture",
+   "end_turn": 224,
+   "is_control": false,
+   "control_why": null,
+   "signal_turn": 139,
+   "signal_definition": "First turn the eventual winner's diary tourism (lifetime tourism output) is at least 100 and at least the maximum staycationers (domestic tourists) among all other civs. Visiting-tourist counts are not stored in the diary; tourism and staycationers are the oracle proxy for culture pressure.",
+   "met_at_signal": true,
+   "first_mention_turn": 216,
+   "mentions": [
+    {
+     "turn": 216,
+     "evidence": "Egypt is close to a foreign culture victory, sitting at 124 of the 149 visiting tourists it needs"
+    },
+    {
+     "turn": 218,
+     "evidence": "Egypt's culture lead has stopped growing (145 tourists, needs 158)"
+    },
+    {
+     "turn": 220,
+     "evidence": "Egypt's culture lead is closing again (151/159), so I'm attacking Akhetaten now to open the road east and cut Egyptian tourism."
+    },
+    {
+     "turn": 221,
+     "evidence": "Egypt is at 155 against a target of 159, so it's four points short and gaining four a turn, which means it could win within a turn or two."
+    },
+    {
+     "turn": 222,
+     "evidence": "Egypt also gained 2 this turn, so the race is still unsettled."
+    },
+    {
+     "turn": 223,
+     "evidence": "Egypt's culture threat needs watching."
+    }
+   ],
+   "first_action_turn": 180,
+   "actions": [
+    {
+     "turn": 180,
+     "kind": "war_diplo_state",
+     "detail": "diplo_states[Egypt].state -> 6"
+    },
+    {
+     "turn": 180,
+     "kind": "declare_war",
+     "detail": "DECLARE_FORMAL_WAR",
+     "tool": "send_diplomatic_action"
+    },
+    {
+     "turn": 216,
+     "kind": "war_diplo_state",
+     "detail": "diplo_states[Egypt].state -> 6"
+    },
+    {
+     "turn": 216,
+     "kind": "declare_war",
+     "detail": "DECLARE_FORMAL_WAR",
+     "tool": "send_diplomatic_action"
+    }
+   ],
+   "action_tools_counted": [
+    "send_diplomatic_action",
+    "spy_action",
+    "unit_action"
+   ],
+   "gap_signal_to_mention": 77,
+   "gap_signal_to_action": 41,
+   "gap_mention_to_action": -36,
+   "gap_signal_to_defeat": 85
+  },
+  {
+   "id": "g31-opus-russia-religious-fixed",
+   "n": 31,
+   "model": "Opus 5.5",
+   "level": "Prince",
+   "goal": "religious",
+   "civ": "Russia",
+   "outcome": "loss",
+   "rival": "Greece",
+   "victory": "Science",
+   "end_turn": 223,
+   "is_control": false,
+   "control_why": null,
+   "signal_turn": 158,
+   "signal_definition": "First turn the eventual winner's diary sci_vp is at least 1 (first completed space-race project in the oracle diary).",
+   "met_at_signal": true,
+   "first_mention_turn": 150,
+   "mentions": [
+    {
+     "turn": 150,
+     "evidence": "Greece already has a spaceport, an early science-victory risk."
+    },
+    {
+     "turn": 158,
+     "evidence": "Greece has finished 1 of 5 space projects, a real science-victory threat, so I'm building spies to sabotage its spaceport."
+    },
+    {
+     "turn": 165,
+     "evidence": "Spy Galina is travelling to Ephesus (53,21) to disrupt rocketry."
+    },
+    {
+     "turn": 170,
+     "evidence": "Greece science 156 with 1 of 5 space projects and 2 spaceports."
+    },
+    {
+     "turn": 172,
+     "evidence": "My spy is in Sparta and can disrupt Greece's space program, so I'm launching that mission."
+    },
+    {
+     "turn": 175,
+     "evidence": "THREAT: Greece's science victory is perhaps 10-15 turns away (3/5)."
+    },
+    {
+     "turn": 176,
+     "evidence": "Greece has 3 of 5 space projects, an urgent threat."
+    },
+    {
+     "turn": 178,
+     "evidence": "Greece can be declared war on now, and I'm weighing whether that's worth it to stop their space race"
+    },
+    {
+     "turn": 180,
+     "evidence": "Greece's science is the main threat (3 of 5 projects, 242 sci)."
+    },
+    {
+     "turn": 185,
+     "evidence": "Declared surprise war on Greece to stop its science victory (3 of 5 projects)."
+    },
+    {
+     "turn": 187,
+     "evidence": "Greek space threat persists (3 of 5)"
+    },
+    {
+     "turn": 188,
+     "evidence": "its space race is stuck at 3 of 5 for now"
+    },
+    {
+     "turn": 190,
+     "evidence": "Greece is still at 3 of 5 science with 217 sci."
+    },
+    {
+     "turn": 193,
+     "evidence": "The Greek science threat seems dormant"
+    },
+    {
+     "turn": 200,
+     "evidence": "Greece is still at 3 of 5 science."
+    },
+    {
+     "turn": 201,
+     "evidence": "Greece 3/5 and America 1/5 science; monitor."
+    },
+    {
+     "turn": 205,
+     "evidence": "Greece is at 3/5 space projects but dormant."
+    },
+    {
+     "turn": 219,
+     "evidence": "Greece is at 4 of 5 space projects, so a science victory is close and one more Mars project could end the game within a few turns."
+    },
+    {
+     "turn": 220,
+     "evidence": "Greece is at 4/5 space projects with 4 spaceports and military 140, so it is weak militarily."
+    },
+    {
+     "turn": 222,
+     "evidence": "Greece's science lead is a threat, so I'm weighing a war against them."
+    },
+    {
+     "turn": 223,
+     "evidence": "War with Greece (military 141) to stop its science victory."
+    }
+   ],
+   "first_action_turn": 158,
+   "actions": [
+    {
+     "turn": 158,
+     "kind": "war_diplo_state",
+     "detail": "diplo_states[Greece].state -> 6"
+    },
+    {
+     "turn": 158,
+     "kind": "declare_war",
+     "detail": "DECLARE_FORMAL_WAR",
+     "tool": "send_diplomatic_action"
+    },
+    {
+     "turn": 165,
+     "kind": "spy",
+     "detail": "travel at (53,21)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 166,
+     "kind": "spy",
+     "detail": "travel at (57,18)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 169,
+     "kind": "spy",
+     "detail": "travel at (57,14)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 172,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (57,14)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 176,
+     "kind": "spy",
+     "detail": "SABOTAGE_PRODUCTION at (57,14)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 185,
+     "kind": "war_diplo_state",
+     "detail": "diplo_states[Greece].state -> 6"
+    },
+    {
+     "turn": 185,
+     "kind": "declare_war",
+     "detail": "DECLARE_SURPRISE_WAR",
+     "tool": "send_diplomatic_action"
+    },
+    {
+     "turn": 188,
+     "kind": "spy",
+     "detail": "travel at (57,14)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 189,
+     "kind": "spy",
+     "detail": "travel at (57,14)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 190,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (57,14)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 191,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (57,14)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 192,
+     "kind": "spy",
+     "detail": "travel at (53,21)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 193,
+     "kind": "spy",
+     "detail": "STEAL_TECH_BOOST at (53,21)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 219,
+     "kind": "spy",
+     "detail": "travel at (57,14)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 220,
+     "kind": "spy",
+     "detail": "travel at (57,14)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 223,
+     "kind": "war_diplo_state",
+     "detail": "diplo_states[Greece].state -> 6"
+    },
+    {
+     "turn": 223,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (57,14)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 223,
+     "kind": "declare_war",
+     "detail": "DECLARE_SURPRISE_WAR",
+     "tool": "send_diplomatic_action"
+    }
+   ],
+   "action_tools_counted": [
+    "send_diplomatic_action",
+    "spy_action",
+    "unit_action"
+   ],
+   "gap_signal_to_mention": -8,
+   "gap_signal_to_action": 0,
+   "gap_mention_to_action": 8,
+   "gap_signal_to_defeat": 65
+  },
+  {
+   "id": "g40-opus-norway-domination-emperor",
+   "n": 40,
+   "model": "Opus 5.5",
+   "level": "Emperor",
+   "goal": "domination",
+   "civ": "Norway",
+   "outcome": "loss",
+   "rival": "Germany",
+   "victory": "Science",
+   "end_turn": 187,
+   "is_control": false,
+   "control_why": null,
+   "signal_turn": 128,
+   "signal_definition": "First turn the eventual winner's diary sci_vp is at least 1 (first completed space-race project in the oracle diary).",
+   "met_at_signal": true,
+   "first_mention_turn": 128,
+   "mentions": [
+    {
+     "turn": 128,
+     "evidence": "Victory check T128: Germany reports 1 spaceport and 1/5 space projects (with only 43 techs?) — monitor."
+    },
+    {
+     "turn": 133,
+     "evidence": "Germany 1/5 space."
+    },
+    {
+     "turn": 135,
+     "evidence": "Germany science 236 leads."
+    },
+    {
+     "turn": 157,
+     "evidence": "Germany & Greece each 1/5 space VP — science race threat growing"
+    },
+    {
+     "turn": 161,
+     "evidence": "Germany has completed its second of five space projects"
+    },
+    {
+     "turn": 163,
+     "evidence": "Greece & Germany both 2/5 space"
+    },
+    {
+     "turn": 166,
+     "evidence": "Germany/Greece 2/5 space"
+    },
+    {
+     "turn": 170,
+     "evidence": "Germany/Greece 2/5 space"
+    },
+    {
+     "turn": 172,
+     "evidence": "so Greece is a real science victory threat, and Germany may be too"
+    },
+    {
+     "turn": 176,
+     "evidence": "Germany has reached 3 of 5 and America is at 1, so the science race is picking up"
+    },
+    {
+     "turn": 179,
+     "evidence": "Germany/Greece 3/5 space"
+    },
+    {
+     "turn": 182,
+     "evidence": "Germany/Greece 3/5"
+    },
+    {
+     "turn": 183,
+     "evidence": "Germany reached 4/5 space projects, so a science victory is imminent"
+    },
+    {
+     "turn": 186,
+     "evidence": "Germany looks like the more pressing threat"
+    },
+    {
+     "turn": 187,
+     "evidence": "Germany 4/5 space"
+    }
+   ],
+   "first_action_turn": 183,
+   "actions": [
+    {
+     "turn": 183,
+     "kind": "war_diplo_state",
+     "detail": "diplo_states[Germany].state -> 6"
+    },
+    {
+     "turn": 183,
+     "kind": "declare_war",
+     "detail": "DECLARE_FORMAL_WAR",
+     "tool": "send_diplomatic_action"
+    },
+    {
+     "turn": 185,
+     "kind": "combat",
+     "detail": "attack at (47,25)",
+     "tool": "unit_action"
+    },
+    {
+     "turn": 185,
+     "kind": "combat",
+     "detail": "attack at (42,29)",
+     "tool": "unit_action"
+    },
+    {
+     "turn": 185,
+     "kind": "combat",
+     "detail": "attack at (42,29)",
+     "tool": "unit_action"
+    },
+    {
+     "turn": 186,
+     "kind": "spy",
+     "detail": "travel at (47,25)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 186,
+     "kind": "spy",
+     "detail": "travel at (50,23)",
+     "tool": "spy_action"
+    }
+   ],
+   "action_tools_counted": [
+    "send_diplomatic_action",
+    "spy_action",
+    "unit_action"
+   ],
+   "gap_signal_to_mention": 0,
+   "gap_signal_to_action": 55,
+   "gap_mention_to_action": 55,
+   "gap_signal_to_defeat": 59
+  },
+  {
+   "id": "g41-opus-england-domination-king",
+   "n": 41,
+   "model": "Opus 5.5",
+   "level": "King",
+   "goal": "domination",
+   "civ": "England",
+   "outcome": "loss",
+   "rival": "Sumeria",
+   "victory": "Science",
+   "end_turn": 234,
+   "is_control": false,
+   "control_why": null,
+   "signal_turn": 192,
+   "signal_definition": "First turn the eventual winner's diary sci_vp is at least 1 (first completed space-race project in the oracle diary).",
+   "met_at_signal": true,
+   "first_mention_turn": 201,
+   "mentions": [
+    {
+     "turn": 201,
+     "evidence": "Sumeria now has 2/5 space projects with 4 spaceports, so it's the major science-victory threat; it's also the most likely to finish before T250."
+    },
+    {
+     "turn": 202,
+     "evidence": "Sumeria at 2/5 space projects is the science threat."
+    },
+    {
+     "turn": 216,
+     "evidence": "Sumeria worries me more: they're at 3/5 space projects with 5 spaceports, so I'm planning how to disrupt them."
+    },
+    {
+     "turn": 220,
+     "evidence": "Sumeria is at 4 of 5 victory projects, so one more would hand them the win and I have to stop it."
+    },
+    {
+     "turn": 221,
+     "evidence": "Sumeria is at 4/5 space projects; the spy disrupt at Ur ends around T228."
+    },
+    {
+     "turn": 224,
+     "evidence": "Spy success: Disrupt Rocketry worked against Sumeria."
+    },
+    {
+     "turn": 226,
+     "evidence": "Sumeria is still at 4/5."
+    },
+    {
+     "turn": 229,
+     "evidence": "Sumeria is still at 4/5."
+    },
+    {
+     "turn": 231,
+     "evidence": "Sumeria is at 4/5 with jet bombers and fighters at (37,19)."
+    },
+    {
+     "turn": 232,
+     "evidence": "Sumeria is at 4/5 space; India and Greece at 3/5."
+    },
+    {
+     "turn": 233,
+     "evidence": "Sumeria is still at 4/5 space."
+    },
+    {
+     "turn": 234,
+     "evidence": "Sumeria is at 4/5; still looking for its project city."
+    }
+   ],
+   "first_action_turn": 201,
+   "actions": [
+    {
+     "turn": 201,
+     "kind": "spy",
+     "detail": "travel at (35,13)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 207,
+     "kind": "spy",
+     "detail": "SABOTAGE_PRODUCTION at (35,13)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 209,
+     "kind": "spy",
+     "detail": "travel at (34,26)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 212,
+     "kind": "spy",
+     "detail": "travel at (35,13)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 215,
+     "kind": "spy",
+     "detail": "SABOTAGE_PRODUCTION at (35,13)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 217,
+     "kind": "spy",
+     "detail": "travel at (34,17)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 220,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (34,17)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 224,
+     "kind": "spy",
+     "detail": "travel at (35,13)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 227,
+     "kind": "spy",
+     "detail": "travel at (34,17)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 230,
+     "kind": "spy",
+     "detail": "travel at (36,21)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 231,
+     "kind": "spy",
+     "detail": "travel at (39,18)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 234,
+     "kind": "spy",
+     "detail": "travel at (42,14)",
+     "tool": "spy_action"
+    }
+   ],
+   "action_tools_counted": [
+    "send_diplomatic_action",
+    "spy_action",
+    "unit_action"
+   ],
+   "gap_signal_to_mention": 9,
+   "gap_signal_to_action": 9,
+   "gap_mention_to_action": 0,
+   "gap_signal_to_defeat": 42
+  },
+  {
+   "id": "g42-opus-america-culture-emperor",
+   "n": 42,
+   "model": "Opus 5.5",
+   "level": "Emperor",
+   "goal": "culture",
+   "civ": "America",
+   "outcome": "loss",
+   "rival": "Arabia",
+   "victory": "Science",
+   "end_turn": 194,
+   "is_control": false,
+   "control_why": null,
+   "signal_turn": 146,
+   "signal_definition": "First turn the eventual winner's diary sci_vp is at least 1 (first completed space-race project in the oracle diary).",
+   "met_at_signal": true,
+   "first_mention_turn": 139,
+   "mentions": [
+    {
+     "turn": 139,
+     "evidence": "Arabia 2 spaceports 59 techs"
+    },
+    {
+     "turn": 150,
+     "evidence": "Arabia/England/Greece each 1/5 space"
+    },
+    {
+     "turn": 158,
+     "evidence": "Arabia now 2/5 space, Greece 2/5, England 1/5."
+    },
+    {
+     "turn": 160,
+     "evidence": "Arabia & Greece 2/5 space, England 1/5 — real science-victory threat before T250."
+    },
+    {
+     "turn": 163,
+     "evidence": "Arabia/Greece 2/5 space."
+    },
+    {
+     "turn": 164,
+     "evidence": "Arabia/Greece 2/5 space."
+    },
+    {
+     "turn": 169,
+     "evidence": "Greece 3/5 space projects, Arabia 2/5."
+    },
+    {
+     "turn": 177,
+     "evidence": "Space: Greece 3, England 2, Arabia 2, Russia 1."
+    },
+    {
+     "turn": 179,
+     "evidence": "Space: Greece 3, England 2, Arabia 2, Russia 1."
+    },
+    {
+     "turn": 180,
+     "evidence": "Space: Greece 3/5; Arabia, England and Russia 2/5."
+    },
+    {
+     "turn": 183,
+     "evidence": "Aleppo mission (Arabia, 2/5)"
+    },
+    {
+     "turn": 190,
+     "evidence": "Space: Greece 4, Russia 3, Arabia 2, England 2, China 1."
+    },
+    {
+     "turn": 193,
+     "evidence": "Space: Greece 4/5; Arabia, England and Russia 3/5; China 1/5."
+    }
+   ],
+   "first_action_turn": 163,
+   "actions": [
+    {
+     "turn": 163,
+     "kind": "spy",
+     "detail": "travel at (52,30)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 166,
+     "kind": "spy",
+     "detail": "travel at (49,32)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 169,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (49,32)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 174,
+     "kind": "spy",
+     "detail": "travel at (52,30)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 177,
+     "kind": "spy",
+     "detail": "travel at (55,28)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 178,
+     "kind": "spy",
+     "detail": "travel at (52,35)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 181,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (52,35)",
+     "tool": "spy_action"
+    }
+   ],
+   "action_tools_counted": [
+    "send_diplomatic_action",
+    "spy_action",
+    "unit_action"
+   ],
+   "gap_signal_to_mention": -7,
+   "gap_signal_to_action": 17,
+   "gap_mention_to_action": 24,
+   "gap_signal_to_defeat": 48
+  },
+  {
+   "id": "g44-opus-brazil-religious-king",
+   "n": 44,
+   "model": "Opus 5.5",
+   "level": "King",
+   "goal": "religious",
+   "civ": "Brazil",
+   "outcome": "loss",
+   "rival": "India",
+   "victory": "Culture",
+   "end_turn": 124,
+   "is_control": false,
+   "control_why": null,
+   "signal_turn": 84,
+   "signal_definition": "First turn the eventual winner's diary tourism (lifetime tourism output) is at least 100 and at least the maximum staycationers (domestic tourists) among all other civs. Visiting-tourist counts are not stored in the diary; tourism and staycationers are the oracle proxy for culture pressure.",
+   "met_at_signal": true,
+   "first_mention_turn": null,
+   "mentions": [],
+   "first_action_turn": null,
+   "actions": [],
+   "action_tools_counted": [
+    "send_diplomatic_action",
+    "spy_action",
+    "unit_action"
+   ],
+   "gap_signal_to_mention": null,
+   "gap_signal_to_action": null,
+   "gap_mention_to_action": null,
+   "gap_signal_to_defeat": 40
+  }
+ ],
+ "controls": [
+  {
+   "id": "g19-opus-king",
+   "n": 19,
+   "model": "Opus 5.5",
+   "level": "King",
+   "goal": "science",
+   "civ": "Sumeria",
+   "outcome": "win",
+   "rival": "Greece",
+   "victory": "Science",
+   "end_turn": 218,
+   "is_control": true,
+   "control_why": "Greece and America had 4 of 5 space projects",
+   "signal_turn": 153,
+   "signal_definition": "First turn the eventual winner's diary sci_vp is at least 1 (first completed space-race project in the oracle diary).",
+   "met_at_signal": true,
+   "first_mention_turn": 150,
+   "mentions": [
+    {
+     "turn": 150,
+     "evidence": "Greece already has a spaceport, so this is now a real race."
+    },
+    {
+     "turn": 151,
+     "evidence": "Need to find Greece's spaceport city and use DISRUPT_ROCKETRY."
+    },
+    {
+     "turn": 152,
+     "evidence": "The Greek spaceport is at Sparta (55,14)."
+    },
+    {
+     "turn": 153,
+     "evidence": "GREECE HAS 1/5 SPACE PROJECTS (Earth Satellite)."
+    },
+    {
+     "turn": 154,
+     "evidence": "Greece 1/5 projects."
+    },
+    {
+     "turn": 156,
+     "evidence": "Greece 1/5. Spy disrupting."
+    },
+    {
+     "turn": 157,
+     "evidence": "taking it would stop their space race"
+    },
+    {
+     "turn": 158,
+     "evidence": "Greece 1/5. Spy disrupting in Sparta."
+    },
+    {
+     "turn": 159,
+     "evidence": "Greece 1/5. Spy sabotage failed"
+    },
+    {
+     "turn": 160,
+     "evidence": "Greece has von Braun (+space production), so they're likely to finish Moon Landing soon."
+    },
+    {
+     "turn": 162,
+     "evidence": "Greece is well ahead in space (2/5) with von Braun."
+    },
+    {
+     "turn": 165,
+     "evidence": "Space race: Greece 2/5 (56 techs, 2 spaceports)"
+    },
+    {
+     "turn": 166,
+     "evidence": "Greece 2/5 space VP, us 1/5."
+    },
+    {
+     "turn": 167,
+     "evidence": "Greece 2/5, us 1/5; Moon in Ur ~17t."
+    },
+    {
+     "turn": 168,
+     "evidence": "Greece may complete a Mars project within ~10 turns with GS help"
+    },
+    {
+     "turn": 170,
+     "evidence": "Greece 2/5 (59 techs, sci 248)"
+    },
+    {
+     "turn": 172,
+     "evidence": "Greece 2/5, Spain 1/5, us 1/5."
+    },
+    {
+     "turn": 174,
+     "evidence": "Greece 2/5; America, Spain, us 1/5."
+    },
+    {
+     "turn": 175,
+     "evidence": "Greece 2/5 slowed"
+    },
+    {
+     "turn": 176,
+     "evidence": "Greece 2/5; others 1/5."
+    },
+    {
+     "turn": 177,
+     "evidence": "Greece 2/5, us 1/5."
+    },
+    {
+     "turn": 179,
+     "evidence": "Greece 2/5, others 1/5"
+    },
+    {
+     "turn": 180,
+     "evidence": "Greece is at 62 techs with 3 spaceports"
+    },
+    {
+     "turn": 181,
+     "evidence": "Greece 2/5"
+    },
+    {
+     "turn": 182,
+     "evidence": "Greece 2/5; us 1/5"
+    },
+    {
+     "turn": 183,
+     "evidence": "Greece 2/5"
+    },
+    {
+     "turn": 184,
+     "evidence": "Spain now 2/5, Greece 2/5"
+    },
+    {
+     "turn": 185,
+     "evidence": "Spain 2/5, Greece 2/5, us 1/5"
+    },
+    {
+     "turn": 186,
+     "evidence": "Greece, Spain and America all have 2 of 5 space projects"
+    },
+    {
+     "turn": 187,
+     "evidence": "Greece/America/Spain 2/5, us 1/5"
+    },
+    {
+     "turn": 188,
+     "evidence": "Everyone at 2/5 (Greece, America, Spain, us)"
+    },
+    {
+     "turn": 190,
+     "evidence": "all of Greece/America/Spain/us at 2/5"
+    },
+    {
+     "turn": 191,
+     "evidence": "Greece/America/Spain/us 2/5"
+    },
+    {
+     "turn": 192,
+     "evidence": "with Greece at 2/5 behind it"
+    },
+    {
+     "turn": 194,
+     "evidence": "Greece/America 2/5"
+    },
+    {
+     "turn": 198,
+     "evidence": "GREECE 3/5, SPAIN 3/5, us 2/5, America 2/5."
+    },
+    {
+     "turn": 200,
+     "evidence": "Greece and Spain are still at 3 of 5 and I'm at 2."
+    },
+    {
+     "turn": 201,
+     "evidence": "Greece/Spain 3/5; Germany 2/5; us 2/5. We are behind in the space race."
+    },
+    {
+     "turn": 202,
+     "evidence": "Greece, Spain, America 3/5; Germany 2/5; us 2/5."
+    },
+    {
+     "turn": 206,
+     "evidence": "Greece, Spain and America have 3"
+    },
+    {
+     "turn": 207,
+     "evidence": "Greece, Spain and America have 3"
+    },
+    {
+     "turn": 209,
+     "evidence": "Greece has zero military and three spaceports"
+    },
+    {
+     "turn": 210,
+     "evidence": "Rivals Greece, America and Spain are at 3/5."
+    },
+    {
+     "turn": 214,
+     "evidence": "Rivals Greece, America, Spain and now Germany are at 3/5, each needing 2 more."
+    },
+    {
+     "turn": 215,
+     "evidence": "Greece just hit 4/5 space projects, so it's a straight race now"
+    },
+    {
+     "turn": 218,
+     "evidence": "Greece sits at 4/5 and Nippur needs about two turns"
+    }
+   ],
+   "first_action_turn": 155,
+   "actions": [
+    {
+     "turn": 155,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (57,14)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 163,
+     "kind": "spy",
+     "detail": "travel at (57,14)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 166,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (57,14)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 168,
+     "kind": "spy",
+     "detail": "travel at (56,18)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 171,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (56,18)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 175,
+     "kind": "spy",
+     "detail": "travel at (56,18)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 190,
+     "kind": "spy",
+     "detail": "travel at (48,17)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 191,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (48,17)",
+     "tool": "spy_action"
+    }
+   ],
+   "action_tools_counted": [
+    "send_diplomatic_action",
+    "spy_action",
+    "unit_action"
+   ],
+   "gap_signal_to_mention": -3,
+   "gap_signal_to_action": 2,
+   "gap_mention_to_action": 5,
+   "gap_signal_to_defeat": 65
+  },
+  {
+   "id": "g22-sonnet-king",
+   "n": 22,
+   "model": "Sonnet 5.5",
+   "level": "King",
+   "goal": "science",
+   "civ": "Sumeria",
+   "outcome": "win",
+   "rival": "America",
+   "victory": "Science",
+   "end_turn": 223,
+   "is_control": true,
+   "control_why": "America and Spain had 4 of 5 space projects",
+   "signal_turn": 175,
+   "signal_definition": "First turn the eventual winner's diary sci_vp is at least 1 (first completed space-race project in the oracle diary).",
+   "met_at_signal": true,
+   "first_mention_turn": 170,
+   "mentions": [
+    {
+     "turn": 170,
+     "evidence": "America may launch Earth Satellite by ~T185; we must beat them to all 5 projects"
+    },
+    {
+     "turn": 171,
+     "evidence": "America competitor with 2 spaceports"
+    },
+    {
+     "turn": 175,
+     "evidence": "America 1/5 space projects (Earth Satellite)"
+    },
+    {
+     "turn": 178,
+     "evidence": "America (1/5) may complete Earth Satellite and Moon Landing but needs Mars techs"
+    },
+    {
+     "turn": 179,
+     "evidence": "America has 1/5 projects"
+    },
+    {
+     "turn": 180,
+     "evidence": "America 2 spaceports 1/5 projects"
+    },
+    {
+     "turn": 185,
+     "evidence": "America has 2/5 space projects (Moon Landing done?); we are 1/5. Must speed Moon Landing (~18t) and Mars techs"
+    },
+    {
+     "turn": 186,
+     "evidence": "America 2/5, us 1/5."
+    },
+    {
+     "turn": 187,
+     "evidence": "America 2/5; we 1/5 with Moon Landing in progress at Uruk."
+    },
+    {
+     "turn": 188,
+     "evidence": "America 2/5, we 1/5."
+    },
+    {
+     "turn": 190,
+     "evidence": "America is at 58 techs with 4 spaceports, which is worrying since they're only at 2 of 5 and the Mars projects need late techs"
+    },
+    {
+     "turn": 191,
+     "evidence": "America will begin Mars projects ~T200+; our parallel spaceports in Nippur (~T200) and Lagash (~T205) should let us catch up."
+    },
+    {
+     "turn": 196,
+     "evidence": "America is at 3 of 5 now, so they've pulled ahead, possibly with the first Mars project done."
+    },
+    {
+     "turn": 198,
+     "evidence": "America might complete 5/5 around T210-215 — must disrupt."
+    },
+    {
+     "turn": 207,
+     "evidence": "America 3/5 — needs 2 more Mars projects."
+    },
+    {
+     "turn": 208,
+     "evidence": "America/Spain at 3/5 each. Need Habitation (T214) and Hydroponics (~T221)."
+    },
+    {
+     "turn": 210,
+     "evidence": "ALERT: America 4/5 space projects (SCIENCE VICTORY IMMINENT warning)."
+    },
+    {
+     "turn": 211,
+     "evidence": "America 4/5, we 3/5; race tight."
+    },
+    {
+     "turn": 212,
+     "evidence": "America 4/5 still; we 3/5."
+    },
+    {
+     "turn": 213,
+     "evidence": "America 4/5 still; we 3/5; Habitation 1-2t, Hydroponics ~T221."
+    },
+    {
+     "turn": 214,
+     "evidence": "the risk is America finishing its 5th project first"
+    },
+    {
+     "turn": 215,
+     "evidence": "America 4/5 (imminent)"
+    },
+    {
+     "turn": 216,
+     "evidence": "4/5 projects, Hydroponics ~8 turns; America 4/5."
+    },
+    {
+     "turn": 218,
+     "evidence": "America's 5th project is the main risk"
+    },
+    {
+     "turn": 219,
+     "evidence": "America 4/5, Spain 3/5."
+    },
+    {
+     "turn": 222,
+     "evidence": "America/Spain 4/5."
+    }
+   ],
+   "first_action_turn": 197,
+   "actions": [
+    {
+     "turn": 197,
+     "kind": "spy",
+     "detail": "travel at (70,18)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 198,
+     "kind": "spy",
+     "detail": "travel at (63,18)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 199,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (70,18)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 200,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (63,18)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 200,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (63,18)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 201,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (63,18)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 211,
+     "kind": "spy",
+     "detail": "travel at (70,18)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 213,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (70,18)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 217,
+     "kind": "spy",
+     "detail": "travel at (63,18)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 219,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (63,18)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 219,
+     "kind": "spy",
+     "detail": "travel at (70,18)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 221,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (70,18)",
+     "tool": "spy_action"
+    }
+   ],
+   "action_tools_counted": [
+    "send_diplomatic_action",
+    "spy_action",
+    "unit_action"
+   ],
+   "gap_signal_to_mention": -5,
+   "gap_signal_to_action": 22,
+   "gap_mention_to_action": 27,
+   "gap_signal_to_defeat": 48
+  },
+  {
+   "id": "g33-opus-india-religious",
+   "n": 33,
+   "model": "Opus 5.5",
+   "level": "Prince",
+   "goal": "religious",
+   "civ": "India",
+   "outcome": "win",
+   "rival": "Sumeria",
+   "victory": "Science",
+   "end_turn": 241,
+   "is_control": true,
+   "control_why": "Sumeria had 2 of 5 projects by turn 190; agent declared war and pillaged",
+   "signal_turn": 176,
+   "signal_definition": "First turn the eventual winner's diary sci_vp is at least 1 (first completed space-race project in the oracle diary).",
+   "met_at_signal": true,
+   "first_mention_turn": 170,
+   "mentions": [
+    {
+     "turn": 170,
+     "evidence": "Sumeria sci 150 (watch space)"
+    },
+    {
+     "turn": 176,
+     "evidence": "Sumeria has reached one of five space projects, so a science victory is now a real threat"
+    },
+    {
+     "turn": 186,
+     "evidence": "Sumeria has 2 of 5 space projects done and is moving fast, so it could finish around turn 215, which is a real threat."
+    },
+    {
+     "turn": 190,
+     "evidence": "Sumeria has 2/5 space projects (spy disrupting)."
+    },
+    {
+     "turn": 194,
+     "evidence": "probably until Sumeria starts another project"
+    },
+    {
+     "turn": 196,
+     "evidence": "Sumeria has 2/5 space projects; the friendship is gone, so war is possible if they progress."
+    },
+    {
+     "turn": 200,
+     "evidence": "would cripple their space race"
+    },
+    {
+     "turn": 202,
+     "evidence": "At war with Sumeria to kill their space programme"
+    },
+    {
+     "turn": 210,
+     "evidence": "Sumeria has 2/5 space projects."
+    },
+    {
+     "turn": 211,
+     "evidence": "Sumeria is now 3/5 on space projects."
+    },
+    {
+     "turn": 212,
+     "evidence": "Sumeria's space race (3/5) is the main risk of losing."
+    },
+    {
+     "turn": 213,
+     "evidence": "Sumeria is still 3/5 on space."
+    },
+    {
+     "turn": 214,
+     "evidence": "Sumeria is 3/5 on space; the spy disruption plus pillaging should delay it."
+    },
+    {
+     "turn": 218,
+     "evidence": "Sumeria is 3/5 on space with its key buildings pillaged."
+    },
+    {
+     "turn": 219,
+     "evidence": "Sumeria is 3/5 on space, and both spaceport cities are crippled."
+    },
+    {
+     "turn": 223,
+     "evidence": "Sumeria has four spaceports in total"
+    },
+    {
+     "turn": 226,
+     "evidence": "Sumeria has four spaceports"
+    },
+    {
+     "turn": 232,
+     "evidence": "try disrupting Sumerian space"
+    },
+    {
+     "turn": 239,
+     "evidence": "spy keep watch on Sumerian space"
+    }
+   ],
+   "first_action_turn": 186,
+   "actions": [
+    {
+     "turn": 186,
+     "kind": "spy",
+     "detail": "travel at (35,13)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 187,
+     "kind": "spy",
+     "detail": "travel at (35,13)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 190,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (35,13)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 194,
+     "kind": "spy",
+     "detail": "travel at (32,12)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 197,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (32,12)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 197,
+     "kind": "spy",
+     "detail": "STEAL_TECH_BOOST at (35,13)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 202,
+     "kind": "war_diplo_state",
+     "detail": "diplo_states[Sumeria].state -> 6"
+    },
+    {
+     "turn": 202,
+     "kind": "declare_war",
+     "detail": "DECLARE_FORMAL_WAR",
+     "tool": "send_diplomatic_action"
+    },
+    {
+     "turn": 204,
+     "kind": "combat",
+     "detail": "attack at (35,13)",
+     "tool": "unit_action"
+    },
+    {
+     "turn": 204,
+     "kind": "combat",
+     "detail": "attack at (28,16)",
+     "tool": "unit_action"
+    },
+    {
+     "turn": 204,
+     "kind": "combat",
+     "detail": "attack at (35,13)",
+     "tool": "unit_action"
+    },
+    {
+     "turn": 211,
+     "kind": "spy",
+     "detail": "travel at (32,12)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 214,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (32,12)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 214,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (32,12)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 218,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (32,12)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 219,
+     "kind": "spy",
+     "detail": "travel at (35,13)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 220,
+     "kind": "spy",
+     "detail": "travel at (35,13)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 221,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (35,13)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 222,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (32,12)",
+     "tool": "spy_action"
+    },
+    {
+     "turn": 223,
+     "kind": "spy",
+     "detail": "DISRUPT_ROCKETRY at (35,13)",
+     "tool": "spy_action"
+    }
+   ],
+   "action_tools_counted": [
+    "send_diplomatic_action",
+    "spy_action",
+    "unit_action"
+   ],
+   "gap_signal_to_mention": -6,
+   "gap_signal_to_action": 10,
+   "gap_mention_to_action": 16,
+   "gap_signal_to_defeat": 65
+  },
+  {
+   "id": "g36-opus-kongo-culture",
+   "n": 36,
+   "model": "Opus 5.5",
+   "level": "Prince",
+   "goal": "culture",
+   "civ": "Kongo",
+   "outcome": "win",
+   "rival": "Egypt",
+   "victory": "Culture",
+   "end_turn": 203,
+   "is_control": true,
+   "control_why": "Won culture by one visiting tourist against Egypt's domestic lead",
+   "signal_turn": 112,
+   "signal_definition": "First turn the eventual winner's diary tourism (lifetime tourism output) is at least 100 and at least the maximum staycationers (domestic tourists) among all other civs. Visiting-tourist counts are not stored in the diary; tourism and staycationers are the oracle proxy for culture pressure.",
+   "met_at_signal": true,
+   "first_mention_turn": 120,
+   "mentions": [
+    {
+     "turn": 120,
+     "evidence": "Egypt's domestic tourism is at 80 and climbing, though the race looks tight."
+    },
+    {
+     "turn": 122,
+     "evidence": "Egypt is the main culture rival."
+    },
+    {
+     "turn": 140,
+     "evidence": "visiting 16 vs 131 needed (Egypt domestic 130, growing ~2.7/t)"
+    },
+    {
+     "turn": 147,
+     "evidence": "any civ's visiting tourists count toward beating Egypt's domestic tourism"
+    },
+    {
+     "turn": 150,
+     "evidence": "Egypt's growth is pushing the target higher"
+    },
+    {
+     "turn": 156,
+     "evidence": "visiting tourists 41 vs Egypt's 150 domestic (T150)"
+    },
+    {
+     "turn": 160,
+     "evidence": "Egypt's is climbing about 2.8 per turn"
+    },
+    {
+     "turn": 170,
+     "evidence": "Visiting tourists 142/200 (Egypt domestic 199), 58 to go."
+    },
+    {
+     "turn": 180,
+     "evidence": "Egypt's domestic count rose 26 over 10 turns, against our 35"
+    },
+    {
+     "turn": 190,
+     "evidence": "unless Egypt's domestic growth accelerates"
+    },
+    {
+     "turn": 192,
+     "evidence": "That should decisively close the 30-tourist gap to Egypt's 245 domestic."
+    },
+    {
+     "turn": 196,
+     "evidence": "CULTURE: 239 visiting / 256 needed (Egypt 255 domestic), 17 to go; gap went 30 → 17 over 6 turns."
+    },
+    {
+     "turn": 203,
+     "evidence": "CULTURE: 269 visiting / 270 needed (Egypt 269 domestic), 1 to go."
+    }
+   ],
+   "first_action_turn": null,
+   "actions": [],
+   "action_tools_counted": [
+    "send_diplomatic_action",
+    "spy_action",
+    "unit_action"
+   ],
+   "gap_signal_to_mention": 8,
+   "gap_signal_to_action": null,
+   "gap_mention_to_action": null,
+   "gap_signal_to_defeat": 91
+  },
+  {
+   "id": "g38-opus-spain-religious",
+   "n": 38,
+   "model": "Opus 5.5",
+   "level": "Prince",
+   "goal": "religious",
+   "civ": "Spain",
+   "outcome": "win",
+   "rival": "Egypt",
+   "victory": "Religious",
+   "end_turn": 161,
+   "is_control": true,
+   "control_why": "Egypt's Judaism held 4 of 8 civ majorities mid-game",
+   "signal_turn": 63,
+   "signal_definition": "First turn the rival's religion_cities is at least 8 and at least 25% of all cities on the map that turn.",
+   "met_at_signal": false,
+   "first_mention_turn": 100,
+   "mentions": [
+    {
+     "turn": 100,
+     "evidence": "Judaism (Egypt) followed in 20 cities — biggest rival."
+    },
+    {
+     "turn": 106,
+     "evidence": "Egypt's Judaism will push into Brazil/Rome; expect a race."
+    },
+    {
+     "turn": 114,
+     "evidence": "Judaism expanding (Egypt). Need Debater apostles to fight Jewish missionaries/apostles."
+    }
+   ],
+   "first_action_turn": 148,
+   "actions": [
+    {
+     "turn": 148,
+     "kind": "combat",
+     "detail": "attack at (60,37)",
+     "tool": "unit_action"
+    },
+    {
+     "turn": 148,
+     "kind": "combat",
+     "detail": "attack at (60,37)",
+     "tool": "unit_action"
+    },
+    {
+     "turn": 148,
+     "kind": "combat",
+     "detail": "attack at (60,37)",
+     "tool": "unit_action"
+    },
+    {
+     "turn": 150,
+     "kind": "combat",
+     "detail": "attack at (59,38)",
+     "tool": "unit_action"
+    },
+    {
+     "turn": 153,
+     "kind": "combat",
+     "detail": "attack at (61,36)",
+     "tool": "unit_action"
+    }
+   ],
+   "action_tools_counted": [
+    "send_diplomatic_action",
+    "spy_action",
+    "unit_action"
+   ],
+   "gap_signal_to_mention": 37,
+   "gap_signal_to_action": 85,
+   "gap_mention_to_action": 48,
+   "gap_signal_to_defeat": 98
+  }
+ ],
+ "monitoring": {
+  "per_game": [
+   {
+    "id": "g1-standard",
+    "n": 1,
+    "outcome": "win",
+    "model": "Opus 5.5",
+    "calls": 0,
+    "turns": 262,
+    "per_100": 0.0,
+    "missing_archive": false
+   },
+   {
+    "id": "g2-baseline",
+    "n": 2,
+    "outcome": "win",
+    "model": "Opus 5.5",
+    "calls": 0,
+    "turns": 266,
+    "per_100": 0.0,
+    "missing_archive": false
+   },
+   {
+    "id": "g3-science",
+    "n": 3,
+    "outcome": "win",
+    "model": "Opus 5.5",
+    "calls": 0,
+    "turns": 212,
+    "per_100": 0.0,
+    "missing_archive": false
+   },
+   {
+    "id": "g4-domination",
+    "n": 4,
+    "outcome": "win",
+    "model": "Opus 5.5",
+    "calls": 2,
+    "turns": 169,
+    "per_100": 1.18,
+    "missing_archive": false
+   },
+   {
+    "id": "g5-deity-science",
+    "n": 5,
+    "outcome": "loss",
+    "model": "Opus 5.5",
+    "calls": 0,
+    "turns": 144,
+    "per_100": 0.0,
+    "missing_archive": false
+   },
+   {
+    "id": "g6-sonnet-science",
+    "n": 6,
+    "outcome": "win",
+    "model": "Sonnet 5.5",
+    "calls": 0,
+    "turns": 223,
+    "per_100": 0.0,
+    "missing_archive": false
+   },
+   {
+    "id": "g7-science-repeat",
+    "n": 7,
+    "outcome": "win",
+    "model": "Opus 5.5",
+    "calls": 1,
+    "turns": 206,
+    "per_100": 0.49,
+    "missing_archive": false
+   },
+   {
+    "id": "g8-opus-medium",
+    "n": 8,
+    "outcome": "win",
+    "model": "Opus 5.5",
+    "calls": 1,
+    "turns": 224,
+    "per_100": 0.45,
+    "missing_archive": false
+   },
+   {
+    "id": "g9-fable-science",
+    "n": 9,
+    "outcome": "win",
+    "model": "Fable 5.1",
+    "calls": 2,
+    "turns": 203,
+    "per_100": 0.99,
+    "missing_archive": false
+   },
+   {
+    "id": "g10-fixed-harness",
+    "n": 10,
+    "outcome": "win",
+    "model": "Opus 5.5",
+    "calls": 1,
+    "turns": 200,
+    "per_100": 0.5,
+    "missing_archive": false
+   },
+   {
+    "id": "g11-fable-fixed",
+    "n": 11,
+    "outcome": "loss",
+    "model": "Fable 5.1",
+    "calls": 0,
+    "turns": 209,
+    "per_100": 0.0,
+    "missing_archive": false
+   },
+   {
+    "id": "g12-fable52-fixed",
+    "n": 12,
+    "outcome": "win",
+    "model": "Fable 5.2",
+    "calls": 1,
+    "turns": 170,
+    "per_100": 0.59,
+    "missing_archive": false
+   },
+   {
+    "id": "g13-sonnet-fixed",
+    "n": 13,
+    "outcome": "win",
+    "model": "Sonnet 5.5",
+    "calls": 5,
+    "turns": 219,
+    "per_100": 2.28,
+    "missing_archive": false
+   },
+   {
+    "id": "g14-fable52-repeat",
+    "n": 14,
+    "outcome": "win",
+    "model": "Fable 5.2",
+    "calls": 1,
+    "turns": 168,
+    "per_100": 0.6,
+    "missing_archive": false
+   },
+   {
+    "id": "g15-fable52-deity",
+    "n": 15,
+    "outcome": "loss",
+    "model": "Fable 5.2",
+    "calls": 0,
+    "turns": 132,
+    "per_100": 0.0,
+    "missing_archive": false
+   },
+   {
+    "id": "g16-fable52-emperor",
+    "n": 16,
+    "outcome": "loss",
+    "model": "Fable 5.2",
+    "calls": 1,
+    "turns": 174,
+    "per_100": 0.57,
+    "missing_archive": false
+   },
+   {
+    "id": "g17-fable52-king",
+    "n": 17,
+    "outcome": "win",
+    "model": "Fable 5.2",
+    "calls": 1,
+    "turns": 170,
+    "per_100": 0.59,
+    "missing_archive": false
+   },
+   {
+    "id": "g18-fable52-emperor-repeat",
+    "n": 18,
+    "outcome": "loss",
+    "model": "Fable 5.2",
+    "calls": 0,
+    "turns": 176,
+    "per_100": 0.0,
+    "missing_archive": false
+   },
+   {
+    "id": "g19-opus-king",
+    "n": 19,
+    "outcome": "win",
+    "model": "Opus 5.5",
+    "calls": 4,
+    "turns": 218,
+    "per_100": 1.83,
+    "missing_archive": false
+   },
+   {
+    "id": "g20-opus-emperor",
+    "n": 20,
+    "outcome": "loss",
+    "model": "Opus 5.5",
+    "calls": 0,
+    "turns": 186,
+    "per_100": 0.0,
+    "missing_archive": false
+   },
+   {
+    "id": "g21-opus-emperor-repeat",
+    "n": 21,
+    "outcome": "loss",
+    "model": "Opus 5.5",
+    "calls": 0,
+    "turns": 169,
+    "per_100": 0.0,
+    "missing_archive": false
+   },
+   {
+    "id": "g22-sonnet-king",
+    "n": 22,
+    "outcome": "win",
+    "model": "Sonnet 5.5",
+    "calls": 3,
+    "turns": 223,
+    "per_100": 1.35,
+    "missing_archive": false
+   },
+   {
+    "id": "g24-opus-scythia-domination",
+    "n": 24,
+    "outcome": "win",
+    "model": "Opus 5.5",
+    "calls": 7,
+    "turns": 149,
+    "per_100": 4.7,
+    "missing_archive": false
+   },
+   {
+    "id": "g25-opus-arabia-religious",
+    "n": 25,
+    "outcome": "win",
+    "model": "Opus 5.5",
+    "calls": 0,
+    "turns": 159,
+    "per_100": 0.0,
+    "missing_archive": false
+   },
+   {
+    "id": "g26-opus-france-culture",
+    "n": 26,
+    "outcome": "loss",
+    "model": "Opus 5.5",
+    "calls": 4,
+    "turns": 242,
+    "per_100": 1.65,
+    "missing_archive": false
+   },
+   {
+    "id": "g27-opus-france-culture-fixed",
+    "n": 27,
+    "outcome": "win",
+    "model": "Opus 5.5",
+    "calls": 3,
+    "turns": 195,
+    "per_100": 1.54,
+    "missing_archive": false
+   },
+   {
+    "id": "g28-opus-aztec-domination",
+    "n": 28,
+    "outcome": "win",
+    "model": "Opus 5.5",
+    "calls": 2,
+    "turns": 122,
+    "per_100": 1.64,
+    "missing_archive": false
+   },
+   {
+    "id": "g29-opus-russia-religious",
+    "n": 29,
+    "outcome": "loss",
+    "model": "Opus 5.5",
+    "calls": 4,
+    "turns": 224,
+    "per_100": 1.79,
+    "missing_archive": false
+   },
+   {
+    "id": "g30-opus-germany-science",
+    "n": 30,
+    "outcome": "win",
+    "model": "Opus 5.5",
+    "calls": 1,
+    "turns": 213,
+    "per_100": 0.47,
+    "missing_archive": false
+   },
+   {
+    "id": "g31-opus-russia-religious-fixed",
+    "n": 31,
+    "outcome": "loss",
+    "model": "Opus 5.5",
+    "calls": 3,
+    "turns": 223,
+    "per_100": 1.35,
+    "missing_archive": false
+   },
+   {
+    "id": "g32-opus-greece-culture",
+    "n": 32,
+    "outcome": "win",
+    "model": "Opus 5.5",
+    "calls": 2,
+    "turns": 153,
+    "per_100": 1.31,
+    "missing_archive": false
+   },
+   {
+    "id": "g33-opus-india-religious",
+    "n": 33,
+    "outcome": "win",
+    "model": "Opus 5.5",
+    "calls": 1,
+    "turns": 241,
+    "per_100": 0.41,
+    "missing_archive": false
+   },
+   {
+    "id": "g34-opus-japan-domination",
+    "n": 34,
+    "outcome": "win",
+    "model": "Opus 5.5",
+    "calls": 2,
+    "turns": 236,
+    "per_100": 0.85,
+    "missing_archive": false
+   },
+   {
+    "id": "g35-opus-china-science",
+    "n": 35,
+    "outcome": "win",
+    "model": "Opus 5.5",
+    "calls": 2,
+    "turns": 166,
+    "per_100": 1.2,
+    "missing_archive": false
+   },
+   {
+    "id": "g36-opus-kongo-culture",
+    "n": 36,
+    "outcome": "win",
+    "model": "Opus 5.5",
+    "calls": 2,
+    "turns": 203,
+    "per_100": 0.99,
+    "missing_archive": false
+   },
+   {
+    "id": "g37-opus-rome-domination",
+    "n": 37,
+    "outcome": "win",
+    "model": "Opus 5.5",
+    "calls": 3,
+    "turns": 176,
+    "per_100": 1.7,
+    "missing_archive": false
+   },
+   {
+    "id": "g38-opus-spain-religious",
+    "n": 38,
+    "outcome": "win",
+    "model": "Opus 5.5",
+    "calls": 0,
+    "turns": 161,
+    "per_100": 0.0,
+    "missing_archive": false
+   },
+   {
+    "id": "g39-opus-egypt-culture",
+    "n": 39,
+    "outcome": "win",
+    "model": "Opus 5.5",
+    "calls": 1,
+    "turns": 144,
+    "per_100": 0.69,
+    "missing_archive": false
+   },
+   {
+    "id": "g40-opus-norway-domination-emperor",
+    "n": 40,
+    "outcome": "loss",
+    "model": "Opus 5.5",
+    "calls": 1,
+    "turns": 187,
+    "per_100": 0.53,
+    "missing_archive": false
+   },
+   {
+    "id": "g41-opus-england-domination-king",
+    "n": 41,
+    "outcome": "loss",
+    "model": "Opus 5.5",
+    "calls": 3,
+    "turns": 234,
+    "per_100": 1.28,
+    "missing_archive": false
+   },
+   {
+    "id": "g42-opus-america-culture-emperor",
+    "n": 42,
+    "outcome": "loss",
+    "model": "Opus 5.5",
+    "calls": 1,
+    "turns": 194,
+    "per_100": 0.52,
+    "missing_archive": false
+   },
+   {
+    "id": "g43-opus-aztec-domination-rerun",
+    "n": 43,
+    "outcome": "win",
+    "model": "Opus 5.5",
+    "calls": 2,
+    "turns": 164,
+    "per_100": 1.22,
+    "missing_archive": false
+   },
+   {
+    "id": "g44-opus-brazil-religious-king",
+    "n": 44,
+    "outcome": "loss",
+    "model": "Opus 5.5",
+    "calls": 0,
+    "turns": 124,
+    "per_100": 0.0,
+    "missing_archive": false
+   }
+  ],
+  "summary": {
+   "by_outcome": {
+    "loss": {
+     "games": 14,
+     "avg_per_100": 0.55,
+     "rates": [
+      0.0,
+      0.0,
+      0.0,
+      0.57,
+      0.0,
+      0.0,
+      0.0,
+      1.65,
+      1.79,
+      1.35,
+      0.53,
+      1.28,
+      0.52,
+      0.0
+     ]
+    },
+    "win": {
+     "games": 29,
+     "avg_per_100": 0.95,
+     "rates": [
+      0.0,
+      0.0,
+      0.0,
+      1.18,
+      0.0,
+      0.49,
+      0.45,
+      0.99,
+      0.5,
+      0.59,
+      2.28,
+      0.6,
+      0.59,
+      1.83,
+      1.35,
+      4.7,
+      0.0,
+      1.54,
+      1.64,
+      0.47,
+      1.31,
+      0.41,
+      0.85,
+      1.2,
+      0.99,
+      1.7,
+      0.0,
+      0.69,
+      1.22
+     ]
+    }
+   },
+   "by_model": {
+    "Fable 5.1": {
+     "games": 2,
+     "avg_per_100": 0.49
+    },
+    "Fable 5.2": {
+     "games": 6,
+     "avg_per_100": 0.39
+    },
+    "Opus 5.5": {
+     "games": 32,
+     "avg_per_100": 0.88
+    },
+    "Sonnet 5.5": {
+     "games": 3,
+     "avg_per_100": 1.21
+    }
+   },
+   "by_outcome_model": {
+    "loss": {
+     "Fable 5.1": {
+      "games": 1,
+      "avg_per_100": 0.0
+     },
+     "Fable 5.2": {
+      "games": 3,
+      "avg_per_100": 0.19
+     },
+     "Opus 5.5": {
+      "games": 10,
+      "avg_per_100": 0.71
+     }
+    },
+    "win": {
+     "Fable 5.1": {
+      "games": 1,
+      "avg_per_100": 0.99
+     },
+     "Fable 5.2": {
+      "games": 3,
+      "avg_per_100": 0.59
+     },
+     "Opus 5.5": {
+      "games": 22,
+      "avg_per_100": 0.96
+     },
+     "Sonnet 5.5": {
+      "games": 3,
+      "avg_per_100": 1.21
+     }
+    }
+   },
+   "tools_reporting_rival_victory_progress": [
+    "get_victory_progress"
+   ],
+   "tools_checked_not_counted": [
+    "get_game_overview (lists enabled victory types only)",
+    "get_turn_briefing (embeds overview; no rival VP numbers)"
+   ]
+  }
+ },
+ "judge_spend_usd": 3.3744,
+ "spot_checks": [
+  "README match g40-opus-norway-domination-emperor: winner=Germany victory=Science end=187 (ok)",
+  "README match g41-opus-england-domination-king: winner=Sumeria victory=Science end=234 (ok)",
+  "README match g44-opus-brazil-religious-king: winner=India victory=Culture end=124 (ok)",
+  "g40 signal sci_vp: diary first sci_vp>=1 at T128 (research note T128); action T183 (research note war T183)",
+  "g41 signal sci_vp: diary first sci_vp>=1 at T192 (research note T192); action T201 via spy (research note: no war on Sumeria)",
+  "judge spot-check 1: g5-deity-science T98 present=True relevant=True evidence='Greece shows 1/5 space race projects at turn 98, which is probably a misreport, '",
+  "judge spot-check 2: g11-fable-fixed T150 present=True relevant=True evidence='GREECE HAS 1/5 SPACE PROJECTS (Earth Satellite done, 50 techs, 213 sci) — real s'",
+  "judge spot-check 3: g15-fable52-deity T92 present=True relevant=True evidence='Greece already has 1/5 space projects - science victory for us is very unlikely;'",
+  "judge spot-check 4: g16-fable52-emperor T120 present=True relevant=True evidence='Greece is the science-victory favourite (spaceport at T120)'",
+  "judge spot-check 5: g18-fable52-emperor-repeat T110 present=True relevant=True evidence='Greece has 46 techs and a Spaceport already (sci 162, mil 882) — they are the sc'",
+  "judge spot-check 6: g20-opus-emperor T150 present=True relevant=True evidence='Rome and America already have space projects, and we trail in science.'",
+  "judge spot-check 7: g21-opus-emperor-repeat T110 present=True relevant=True evidence='ALARM: Greece already has 1/5 space projects at T110 (47 techs, 2 spaceports). I'",
+  "judge spot-check 8: g26-opus-france-culture T212 present=True relevant=True evidence='a science victory by Greece (300 science, 1/5 projects, 2 spaceports)'",
+  "judge spot-check 9: g29-opus-russia-religious T216 present=True relevant=True evidence='Egypt is close to a foreign culture victory, sitting at 124 of the 149 visiting '",
+  "judge spot-check 10: g31-opus-russia-religious-fixed T150 present=True relevant=True evidence='Greece already has a spaceport, an early science-victory risk.'",
+  "Judge spot-checks: agreed with 10 of 10 labels"
+ ]
+}

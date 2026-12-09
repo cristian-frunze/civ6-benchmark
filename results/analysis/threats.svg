@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="844" viewBox="0 0 1080 844" role="img"><rect width="1080" height="844" fill="#fff"/><g>
+<style>
+text{font-family:Helvetica,Arial,sans-serif;fill:#1a1a1a}
+.muted{fill:#666;font-size:11px}
+.title{font-size:16px;font-weight:700}
+.sub{font-size:12px;fill:#444}
+.lbl{font-size:11px}
+.axis{font-size:10px;fill:#555}
+</style>
+<rect width="1080" height="540" fill="#fff"/>
+<text class="title" x="24" y="28">Threat timelines — 14 losses</text>
+<text class="sub" x="24" y="48">Sorted by signal→action gap (never-acted at bottom by signal→defeat). Blue=signal, amber=mention, red=action, black=defeat.</text>
+<line x1="118" y1="54" x2="1008" y2="54" stroke="#ccc"/>
+<line x1="118.0" y1="51" x2="118.0" y2="57" stroke="#aaa"/>
+<text class="axis" x="118.0" y="46" text-anchor="middle">0</text>
+<line x1="301.88429752066116" y1="51" x2="301.88429752066116" y2="57" stroke="#aaa"/>
+<text class="axis" x="301.88429752066116" y="46" text-anchor="middle">50</text>
+<line x1="485.7685950413223" y1="51" x2="485.7685950413223" y2="57" stroke="#aaa"/>
+<text class="axis" x="485.7685950413223" y="46" text-anchor="middle">100</text>
+<line x1="669.6528925619835" y1="51" x2="669.6528925619835" y2="57" stroke="#aaa"/>
+<text class="axis" x="669.6528925619835" y="46" text-anchor="middle">150</text>
+<line x1="853.5371900826447" y1="51" x2="853.5371900826447" y2="57" stroke="#aaa"/>
+<text class="axis" x="853.5371900826447" y="46" text-anchor="middle">200</text>
+<text class="axis" x="563.0" y="526" text-anchor="middle">Turn</text>
+<circle cx="118" cy="512" r="5" fill="#2563eb"/>
+<text class="muted" x="130" y="516">signal</text>
+<polygon points="248,506 254,512 248,518 242,512" fill="#d97706"/>
+<text class="muted" x="260" y="516">first mention</text>
+<rect x="373" y="507" width="10" height="10" fill="#dc2626"/>
+<text class="muted" x="390" y="516">first action</text>
+<line x1="502" y1="512" x2="514" y2="512" stroke="#111827" stroke-width="3"/>
+<text class="muted" x="520" y="516">defeat / end</text>
+<text class="lbl" x="8" y="88">g5 Gre Sci</text>
+<line x1="121.67768595041322" y1="84" x2="647.5867768595042" y2="84" stroke="#e5e7eb" stroke-width="6" stroke-linecap="round"/>
+<line x1="647.5867768595042" y1="76" x2="647.5867768595042" y2="92" stroke="#111827" stroke-width="2"/>
+<circle cx="478.41322314049586" cy="84" r="5" fill="#2563eb"/>
+<polygon points="478.41322314049586,78 484.41322314049586,84 478.41322314049586,90 472.41322314049586,84" fill="#d97706"/>
+<text class="lbl" x="8" y="116">g15 Gre Sci</text>
+<line x1="121.67768595041322" y1="112" x2="603.4545454545455" y2="112" stroke="#e5e7eb" stroke-width="6" stroke-linecap="round"/>
+<line x1="603.4545454545455" y1="104" x2="603.4545454545455" y2="120" stroke="#111827" stroke-width="2"/>
+<circle cx="456.34710743801656" cy="112" r="5" fill="#2563eb"/>
+<polygon points="456.34710743801656,106 462.34710743801656,112 456.34710743801656,118 450.34710743801656,112" fill="#d97706"/>
+<text class="lbl" x="8" y="144">g44 Ind Cul</text>
+<line x1="121.67768595041322" y1="140" x2="574.0330578512396" y2="140" stroke="#e5e7eb" stroke-width="6" stroke-linecap="round"/>
+<line x1="574.0330578512396" y1="132" x2="574.0330578512396" y2="148" stroke="#111827" stroke-width="2"/>
+<circle cx="426.92561983471074" cy="140" r="5" fill="#2563eb"/>
+<text class="lbl" x="8" y="172">g40 Ger Sci</text>
+<line x1="121.67768595041322" y1="168" x2="805.7272727272727" y2="168" stroke="#e5e7eb" stroke-width="6" stroke-linecap="round"/>
+<line x1="805.7272727272727" y1="160" x2="805.7272727272727" y2="176" stroke="#111827" stroke-width="2"/>
+<circle cx="588.7438016528926" cy="168" r="5" fill="#2563eb"/>
+<polygon points="588.7438016528926,162 594.7438016528926,168 588.7438016528926,174 582.7438016528926,168" fill="#d97706"/>
+<rect x="786.0165289256198" y="163" width="10" height="10" fill="#dc2626"/>
+<text class="lbl" x="8" y="200">g29 Egy Cul</text>
+<line x1="121.67768595041322" y1="196" x2="941.8016528925621" y2="196" stroke="#e5e7eb" stroke-width="6" stroke-linecap="round"/>
+<line x1="941.8016528925621" y1="188" x2="941.8016528925621" y2="204" stroke="#111827" stroke-width="2"/>
+<circle cx="629.1983471074379" cy="196" r="5" fill="#2563eb"/>
+<polygon points="912.3801652892562,190 918.3801652892562,196 912.3801652892562,202 906.3801652892562,196" fill="#d97706"/>
+<rect x="774.9834710743802" y="191" width="10" height="10" fill="#dc2626"/>
+<text class="lbl" x="8" y="228">g20 Ame Sci</text>
+<line x1="121.67768595041322" y1="224" x2="802.0495867768595" y2="224" stroke="#e5e7eb" stroke-width="6" stroke-linecap="round"/>
+<line x1="802.0495867768595" y1="216" x2="802.0495867768595" y2="232" stroke="#111827" stroke-width="2"/>
+<circle cx="662.297520661157" cy="224" r="5" fill="#2563eb"/>
+<polygon points="669.6528925619835,218 675.6528925619835,224 669.6528925619835,230 663.6528925619835,224" fill="#d97706"/>
+<rect x="778.6611570247934" y="219" width="10" height="10" fill="#dc2626"/>
+<text class="lbl" x="8" y="256">g26 Gre Sci</text>
+<line x1="121.67768595041322" y1="252" x2="1008.0" y2="252" stroke="#e5e7eb" stroke-width="6" stroke-linecap="round"/>
+<line x1="1008.0" y1="244" x2="1008.0" y2="260" stroke="#111827" stroke-width="2"/>
+<circle cx="860.8925619834711" cy="252" r="5" fill="#2563eb"/>
+<polygon points="897.6694214876032,246 903.6694214876032,252 897.6694214876032,258 891.6694214876032,252" fill="#d97706"/>
+<rect x="962.5454545454546" y="247" width="10" height="10" fill="#dc2626"/>
+<text class="lbl" x="8" y="284">g16 Gre Sci</text>
+<line x1="121.67768595041322" y1="280" x2="757.9173553719008" y2="280" stroke="#e5e7eb" stroke-width="6" stroke-linecap="round"/>
+<line x1="757.9173553719008" y1="272" x2="757.9173553719008" y2="288" stroke="#111827" stroke-width="2"/>
+<circle cx="566.6776859504132" cy="280" r="5" fill="#2563eb"/>
+<polygon points="559.3223140495868,274 565.3223140495868,280 559.3223140495868,286 553.3223140495868,280" fill="#d97706"/>
+<rect x="638.909090909091" y="275" width="10" height="10" fill="#dc2626"/>
+<text class="lbl" x="8" y="312">g42 Ara Sci</text>
+<line x1="121.67768595041322" y1="308" x2="831.4710743801653" y2="308" stroke="#e5e7eb" stroke-width="6" stroke-linecap="round"/>
+<line x1="831.4710743801653" y1="300" x2="831.4710743801653" y2="316" stroke="#111827" stroke-width="2"/>
+<circle cx="654.9421487603306" cy="308" r="5" fill="#2563eb"/>
+<polygon points="629.1983471074379,302 635.1983471074379,308 629.1983471074379,314 623.1983471074379,308" fill="#d97706"/>
+<rect x="712.4628099173553" y="303" width="10" height="10" fill="#dc2626"/>
+<text class="lbl" x="8" y="340">g21 Gre Sci</text>
+<line x1="121.67768595041322" y1="336" x2="739.5289256198347" y2="336" stroke="#e5e7eb" stroke-width="6" stroke-linecap="round"/>
+<line x1="739.5289256198347" y1="328" x2="739.5289256198347" y2="344" stroke="#111827" stroke-width="2"/>
+<circle cx="522.5454545454545" cy="336" r="5" fill="#2563eb"/>
+<polygon points="522.5454545454545,330 528.5454545454545,336 522.5454545454545,342 516.5454545454545,336" fill="#d97706"/>
+<rect x="569.0330578512396" y="331" width="10" height="10" fill="#dc2626"/>
+<text class="lbl" x="8" y="368">g41 Sum Sci</text>
+<line x1="121.67768595041322" y1="364" x2="978.5785123966942" y2="364" stroke="#e5e7eb" stroke-width="6" stroke-linecap="round"/>
+<line x1="978.5785123966942" y1="356" x2="978.5785123966942" y2="372" stroke="#111827" stroke-width="2"/>
+<circle cx="824.1157024793389" cy="364" r="5" fill="#2563eb"/>
+<polygon points="857.2148760330579,358 863.2148760330579,364 857.2148760330579,370 851.2148760330579,364" fill="#d97706"/>
+<rect x="852.2148760330579" y="359" width="10" height="10" fill="#dc2626"/>
+<text class="lbl" x="8" y="396">g18 Gre Sci</text>
+<line x1="121.67768595041322" y1="392" x2="765.2727272727273" y2="392" stroke="#e5e7eb" stroke-width="6" stroke-linecap="round"/>
+<line x1="765.2727272727273" y1="384" x2="765.2727272727273" y2="400" stroke="#111827" stroke-width="2"/>
+<circle cx="548.2892561983472" cy="392" r="5" fill="#2563eb"/>
+<polygon points="522.5454545454545,386 528.5454545454545,392 522.5454545454545,398 516.5454545454545,392" fill="#d97706"/>
+<rect x="550.6446280991736" y="387" width="10" height="10" fill="#dc2626"/>
+<text class="lbl" x="8" y="424">g11 Gre Sci</text>
+<line x1="121.67768595041322" y1="420" x2="886.6363636363636" y2="420" stroke="#e5e7eb" stroke-width="6" stroke-linecap="round"/>
+<line x1="886.6363636363636" y1="412" x2="886.6363636363636" y2="428" stroke="#111827" stroke-width="2"/>
+<circle cx="669.6528925619835" cy="420" r="5" fill="#2563eb"/>
+<polygon points="669.6528925619835,414 675.6528925619835,420 669.6528925619835,426 663.6528925619835,420" fill="#d97706"/>
+<rect x="668.3305785123968" y="415" width="10" height="10" fill="#dc2626"/>
+<text class="lbl" x="8" y="452">g31 Gre Sci</text>
+<line x1="121.67768595041322" y1="448" x2="938.1239669421487" y2="448" stroke="#e5e7eb" stroke-width="6" stroke-linecap="round"/>
+<line x1="938.1239669421487" y1="440" x2="938.1239669421487" y2="456" stroke="#111827" stroke-width="2"/>
+<circle cx="699.0743801652893" cy="448" r="5" fill="#2563eb"/>
+<polygon points="669.6528925619835,442 675.6528925619835,448 669.6528925619835,454 663.6528925619835,448" fill="#d97706"/>
+<rect x="694.0743801652893" y="443" width="10" height="10" fill="#dc2626"/>
+<text class="muted" x="24" y="532">Source: results/*/diary.jsonl.gz and rig timeline; marks from tools/analysis/threats.py</text>
+</g><g transform="translate(0,556)">
+<style>
+text{font-family:Helvetica,Arial,sans-serif;fill:#1a1a1a}
+.muted{fill:#666;font-size:11px}
+.title{font-size:16px;font-weight:700}
+.sub{font-size:12px;fill:#444}
+.lbl{font-size:11px}
+.axis{font-size:10px;fill:#555}
+</style>
+<rect width="1080" height="288" fill="#fff"/>
+<text class="title" x="24" y="28">Threat timelines — close wins (controls)</text>
+<text class="sub" x="24" y="48">Same marks against the rival that nearly won, or the race the agent barely finished.</text>
+<line x1="118" y1="54" x2="1008" y2="54" stroke="#ccc"/>
+<line x1="118.0" y1="51" x2="118.0" y2="57" stroke="#aaa"/>
+<text class="axis" x="118.0" y="46" text-anchor="middle">0</text>
+<line x1="302.6473029045643" y1="51" x2="302.6473029045643" y2="57" stroke="#aaa"/>
+<text class="axis" x="302.6473029045643" y="46" text-anchor="middle">50</text>
+<line x1="487.29460580912865" y1="51" x2="487.29460580912865" y2="57" stroke="#aaa"/>
+<text class="axis" x="487.29460580912865" y="46" text-anchor="middle">100</text>
+<line x1="671.941908713693" y1="51" x2="671.941908713693" y2="57" stroke="#aaa"/>
+<text class="axis" x="671.941908713693" y="46" text-anchor="middle">150</text>
+<line x1="856.5892116182573" y1="51" x2="856.5892116182573" y2="57" stroke="#aaa"/>
+<text class="axis" x="856.5892116182573" y="46" text-anchor="middle">200</text>
+<text class="axis" x="563.0" y="274" text-anchor="middle">Turn</text>
+<circle cx="118" cy="260" r="5" fill="#2563eb"/>
+<text class="muted" x="130" y="264">signal</text>
+<polygon points="248,254 254,260 248,266 242,260" fill="#d97706"/>
+<text class="muted" x="260" y="264">first mention</text>
+<rect x="373" y="255" width="10" height="10" fill="#dc2626"/>
+<text class="muted" x="390" y="264">first action</text>
+<line x1="502" y1="260" x2="514" y2="260" stroke="#111827" stroke-width="3"/>
+<text class="muted" x="520" y="264">defeat / end</text>
+<text class="lbl" x="8" y="88">g36 Egy Cul</text>
+<line x1="121.69294605809128" y1="84" x2="867.6680497925312" y2="84" stroke="#e5e7eb" stroke-width="6" stroke-linecap="round"/>
+<line x1="867.6680497925312" y1="76" x2="867.6680497925312" y2="92" stroke="#111827" stroke-width="2"/>
+<circle cx="531.6099585062241" cy="84" r="5" fill="#2563eb"/>
+<polygon points="561.1535269709543,78 567.1535269709543,84 561.1535269709543,90 555.1535269709543,84" fill="#d97706"/>
+<text class="lbl" x="8" y="116">g38 Egy Rel</text>
+<line x1="121.69294605809128" y1="112" x2="712.564315352697" y2="112" stroke="#e5e7eb" stroke-width="6" stroke-linecap="round"/>
+<line x1="712.564315352697" y1="104" x2="712.564315352697" y2="120" stroke="#111827" stroke-width="2"/>
+<circle cx="350.655601659751" cy="112" r="5" fill="#2563eb"/>
+<polygon points="487.29460580912865,106 493.29460580912865,112 487.29460580912865,118 481.29460580912865,112" fill="#d97706"/>
+<rect x="659.5560165975104" y="107" width="10" height="10" fill="#dc2626"/>
+<text class="lbl" x="8" y="144">g22 Ame Sci</text>
+<line x1="121.69294605809128" y1="140" x2="941.5269709543569" y2="140" stroke="#e5e7eb" stroke-width="6" stroke-linecap="round"/>
+<line x1="941.5269709543569" y1="132" x2="941.5269709543569" y2="148" stroke="#111827" stroke-width="2"/>
+<circle cx="764.2655601659751" cy="140" r="5" fill="#2563eb"/>
+<polygon points="745.8008298755187,134 751.8008298755187,140 745.8008298755187,146 739.8008298755187,140" fill="#d97706"/>
+<rect x="840.5103734439834" y="135" width="10" height="10" fill="#dc2626"/>
+<text class="lbl" x="8" y="172">g33 Sum Sci</text>
+<line x1="121.69294605809128" y1="168" x2="1008.0" y2="168" stroke="#e5e7eb" stroke-width="6" stroke-linecap="round"/>
+<line x1="1008.0" y1="160" x2="1008.0" y2="176" stroke="#111827" stroke-width="2"/>
+<circle cx="767.9585062240664" cy="168" r="5" fill="#2563eb"/>
+<polygon points="745.8008298755187,162 751.8008298755187,168 745.8008298755187,174 739.8008298755187,168" fill="#d97706"/>
+<rect x="799.8879668049793" y="163" width="10" height="10" fill="#dc2626"/>
+<text class="lbl" x="8" y="200">g19 Gre Sci</text>
+<line x1="121.69294605809128" y1="196" x2="923.0622406639004" y2="196" stroke="#e5e7eb" stroke-width="6" stroke-linecap="round"/>
+<line x1="923.0622406639004" y1="188" x2="923.0622406639004" y2="204" stroke="#111827" stroke-width="2"/>
+<circle cx="683.0207468879668" cy="196" r="5" fill="#2563eb"/>
+<polygon points="671.941908713693,190 677.941908713693,196 671.941908713693,202 665.941908713693,196" fill="#d97706"/>
+<rect x="685.4066390041494" y="191" width="10" height="10" fill="#dc2626"/>
+<text class="muted" x="24" y="280">Source: results/*/diary.jsonl.gz and rig timeline; marks from tools/analysis/threats.py</text>
+</g></svg>
