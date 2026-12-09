@@ -1,5 +1,7 @@
 """Build the civ6-benchmarks share page: ladder, tech-lead small multiples, cost dot plot, ledger.
 
+Embeds the "Two ways to lose" chart when results/analysis/losses.json exists.
+
     python3 tools/overview/build.py [--out ~/tailscale-share/civ6-benchmarks/index.html]
 """
 
@@ -243,6 +245,29 @@ def other_table() -> str:
     return "".join(out)
 
 
+def losses_section() -> str:
+    """Embed the turn-50 tech-gap chart when results/analysis/losses.json exists."""
+    jp = REPO / "results" / "analysis" / "losses.json"
+    sp = REPO / "results" / "analysis" / "losses.svg"
+    if not jp.exists() or not sp.exists():
+        return ""
+    data = json.loads(jp.read_text())
+    take = data.get("takeaway") or []
+    lines = "".join(f"<p>{html.escape(t)}</p>" for t in take[:2])
+    svg = sp.read_text()
+    # Inline SVG so the share page stays one file; strip an xml declaration if present.
+    if svg.lstrip().startswith("<?xml"):
+        svg = svg.split("?>", 1)[1].lstrip()
+    return (
+        '<section aria-labelledby="h-losses">'
+        '<h2 id="h-losses">Two ways to lose</h2>'
+        '<p class="sub">All 43 finished games. Tech gap is the agent\'s techs minus the best AI civ\'s at turn 50.</p>'
+        f'<div class="findings" style="grid-template-columns:1fr 1fr;margin-top:22px">{lines}</div>'
+        f'<div style="margin-top:28px">{svg}</div>'
+        "</section>"
+    )
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default="~/tailscale-share/civ6-benchmarks/index.html")
@@ -258,6 +283,7 @@ def main() -> None:
     page = page.replace("__COUNT__", _w.get(len(LADDER), str(len(LADDER))))
     page = (page.replace("__LADDER__", ladder_html(rows)).replace("__MODELS__", model_table(rows))
                 .replace("__LEDGER__", ledger(rows)).replace("__OTHER__", other_table()).replace("__VARIANTS__", variants_table())
+                .replace("__LOSSES__", losses_section())
                 .replace("__BUILT__", datetime.now().strftime("%-d %B %Y, %H:%M"))
                 .replace("__DATA__", json.dumps(data, separators=(",", ":")).replace("</", "<\\/")))
     out = Path(a.out).expanduser()
