@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-label="RAG@10 and PMR by model">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="360" y="28" text-anchor="middle" font-family="system-ui,sans-serif" font-size="16" fill="#111">RAG@10 and PMR: CivBench Opus 4.6 vs our models</text>
+<line x1="70" y1="50" x2="70" y2="330" stroke="#333"/>
+<line x1="70" y1="330" x2="690" y2="330" stroke="#333"/>
+<line x1="690" y1="50" x2="690" y2="330" stroke="#333"/>
+<line x1="65" y1="330.0" x2="70" y2="330.0" stroke="#333"/>
+<text x="62" y="334.0" text-anchor="end" font-family="system-ui,sans-serif" font-size="11" fill="#333">0%</text>
+<line x1="65" y1="260.0" x2="70" y2="260.0" stroke="#333"/>
+<text x="62" y="264.0" text-anchor="end" font-family="system-ui,sans-serif" font-size="11" fill="#333">25%</text>
+<line x1="65" y1="190.0" x2="70" y2="190.0" stroke="#333"/>
+<text x="62" y="194.0" text-anchor="end" font-family="system-ui,sans-serif" font-size="11" fill="#333">50%</text>
+<line x1="65" y1="120.0" x2="70" y2="120.0" stroke="#333"/>
+<text x="62" y="124.0" text-anchor="end" font-family="system-ui,sans-serif" font-size="11" fill="#333">75%</text>
+<line x1="65" y1="50.0" x2="70" y2="50.0" stroke="#333"/>
+<text x="62" y="54.0" text-anchor="end" font-family="system-ui,sans-serif" font-size="11" fill="#333">100%</text>
+<line x1="690" y1="330.0" x2="695" y2="330.0" stroke="#333"/>
+<text x="698" y="334.0" text-anchor="start" font-family="system-ui,sans-serif" font-size="11" fill="#333">0%</text>
+<line x1="690" y1="274.0" x2="695" y2="274.0" stroke="#333"/>
+<text x="698" y="278.0" text-anchor="start" font-family="system-ui,sans-serif" font-size="11" fill="#333">1%</text>
+<line x1="690" y1="218.00000000000003" x2="695" y2="218.00000000000003" stroke="#333"/>
+<text x="698" y="222.00000000000003" text-anchor="start" font-family="system-ui,sans-serif" font-size="11" fill="#333">2%</text>
+<line x1="690" y1="162.0" x2="695" y2="162.0" stroke="#333"/>
+<text x="698" y="166.0" text-anchor="start" font-family="system-ui,sans-serif" font-size="11" fill="#333">3%</text>
+<line x1="690" y1="106.00000000000003" x2="695" y2="106.00000000000003" stroke="#333"/>
+<text x="698" y="110.00000000000003" text-anchor="start" font-family="system-ui,sans-serif" font-size="11" fill="#333">4%</text>
+<line x1="690" y1="50.0" x2="695" y2="50.0" stroke="#333"/>
+<text x="698" y="54.0" text-anchor="start" font-family="system-ui,sans-serif" font-size="11" fill="#333">5%</text>
+<text x="18" y="190.0" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#1d4ed8" transform="rotate(-90 18 190.0)">RAG@10</text>
+<text x="706" y="190.0" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#b45309" transform="rotate(90 706 190.0)">PMR</text>
+<rect x="90.3" y="195.0" width="39.7" height="135.0" fill="#3b82f6"/>
+<text x="110.2" y="191.0" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#1d4ed8">48%</text>
+<rect x="134.0" y="243.5" width="39.7" height="86.5" fill="#f59e0b"/>
+<text x="153.8" y="239.5" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#b45309">1.54%</text>
+<text x="132.0" y="348" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#111">CB Opus 4.6</text>
+<rect x="214.3" y="205.7" width="39.7" height="124.3" fill="#3b82f6"/>
+<text x="234.2" y="201.7" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#1d4ed8">44%</text>
+<rect x="258.0" y="224.0" width="39.7" height="106.0" fill="#f59e0b"/>
+<text x="277.8" y="220.0" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#b45309">1.89%</text>
+<text x="256.0" y="348" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#111">Opus 5.5</text>
+<rect x="338.3" y="200.1" width="39.7" height="129.9" fill="#3b82f6"/>
+<text x="358.2" y="196.1" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#1d4ed8">46%</text>
+<rect x="382.0" y="289.4" width="39.7" height="40.6" fill="#f59e0b"/>
+<text x="401.8" y="285.4" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#b45309">0.72%</text>
+<text x="380.0" y="348" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#111">Sonnet 5.5</text>
+<rect x="462.3" y="221.6" width="39.7" height="108.4" fill="#3b82f6"/>
+<text x="482.2" y="217.6" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#1d4ed8">39%</text>
+<rect x="506.0" y="220.0" width="39.7" height="110.0" fill="#f59e0b"/>
+<text x="525.8" y="216.0" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#b45309">1.96%</text>
+<text x="504.0" y="348" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#111">Fable 5.2</text>
+<rect x="586.3" y="216.6" width="39.7" height="113.4" fill="#3b82f6"/>
+<text x="606.2" y="212.6" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#1d4ed8">40%</text>
+<rect x="630.0" y="207.8" width="39.7" height="122.2" fill="#f59e0b"/>
+<text x="649.8" y="203.8" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#b45309">2.18%</text>
+<text x="628.0" y="348" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#111">Fable 5.1</text>
+<rect x="70" y="378" width="14" height="14" fill="#3b82f6"/>
+<text x="90" y="390" font-family="system-ui,sans-serif" font-size="12" fill="#111">RAG@10 (left axis)</text>
+<rect x="230" y="378" width="14" height="14" fill="#f59e0b"/>
+<text x="250" y="390" font-family="system-ui,sans-serif" font-size="12" fill="#111">PMR (right axis)</text>
+<text x="360.0" y="410" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#555">Source: our 43 games; CivBench Opus 4.6 from arXiv 2609.02459 (Gathering Storm; PMR mid of 0.96–2.13% band)</text>
+</svg>
