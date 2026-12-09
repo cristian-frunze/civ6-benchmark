@@ -21,87 +21,102 @@
    ],
    "fps": 30,
    "highlight": "India",
+   "caption": null,
    "civ_colors": {
     "Brazil": {
      "rgb": [
       255,
-      105,
-      82
+      84,
+      48
      ],
      "agent": true,
+     "highlight": false,
      "pid": 0
     },
     "Russia": {
      "rgb": [
-      96,
-      164,
-      203
+      94,
+      171,
+      215
      ],
      "agent": false,
+     "highlight": false,
      "pid": 1
     },
     "India": {
      "rgb": [
-      203,
-      171,
-      96
+      40,
+      110,
+      255
      ],
      "agent": false,
+     "highlight": true,
      "pid": 2
     },
     "China": {
      "rgb": [
-      154,
-      130,
-      203
+      160,
+      133,
+      215
      ],
      "agent": false,
+     "highlight": false,
      "pid": 3
     },
     "Greece": {
      "rgb": [
-      89,
-      181,
-      153
+      87,
+      190,
+      159
      ],
      "agent": false,
+     "highlight": false,
      "pid": 4
     },
     "America": {
      "rgb": [
-      203,
-      132,
-      163
+      215,
+      135,
+      169
      ],
      "agent": false,
+     "highlight": false,
      "pid": 5
     },
     "England": {
      "rgb": [
-      203,
-      148,
-      96
+      215,
+      153,
+      94
      ],
      "agent": false,
+     "highlight": false,
      "pid": 6
     },
     "Sumeria": {
      "rgb": [
-      191,
-      188,
-      181
+      201,
+      198,
+      190
      ],
      "agent": false,
+     "highlight": false,
      "pid": 7
     }
    },
    "out": "tmp/replay/g44-opus-brazil-religious-king.mp4",
-   "command": "uv run --with pillow python3 tools/analysis/replay.py --game g44-opus-brazil-religious-king --runs-dir ~/.civ6-bench/runs --out tmp/replay/g44-opus-brazil-religious-king.mp4 --highlight India",
+   "command": "uv run --with pillow python3 tools/analysis/replay.py --game g44-opus-brazil-religious-king --runs-dir /private/tmp/claude-501/-Users-cristian/789d541a-ac06-4163-afb8-460ae1a7827f/scratchpad/runs --out tmp/replay/g44-opus-brazil-religious-king.mp4 --highlight India",
    "map_grid": [
     84,
     54
    ],
-   "seam_x": 0
+   "seam_x": 0,
+   "land_crop": [
+    15,
+    1,
+    78,
+    53
+   ]
   },
   {
    "game": "g41-opus-england-domination-king",
@@ -124,87 +139,102 @@
    ],
    "fps": 30,
    "highlight": "Sumeria",
+   "caption": null,
    "civ_colors": {
     "England": {
      "rgb": [
       255,
-      105,
-      82
+      84,
+      48
      ],
      "agent": true,
+     "highlight": false,
      "pid": 0
     },
     "Russia": {
      "rgb": [
-      96,
-      164,
-      203
+      94,
+      171,
+      215
      ],
      "agent": false,
+     "highlight": false,
      "pid": 1
     },
     "India": {
      "rgb": [
-      203,
-      171,
-      96
+      215,
+      179,
+      94
      ],
      "agent": false,
+     "highlight": false,
      "pid": 2
     },
     "Brazil": {
      "rgb": [
-      154,
-      130,
-      203
+      160,
+      133,
+      215
      ],
      "agent": false,
+     "highlight": false,
      "pid": 3
     },
     "Greece": {
      "rgb": [
-      89,
-      181,
-      153
+      87,
+      190,
+      159
      ],
      "agent": false,
+     "highlight": false,
      "pid": 4
     },
     "America": {
      "rgb": [
-      203,
-      132,
-      163
+      215,
+      135,
+      169
      ],
      "agent": false,
+     "highlight": false,
      "pid": 5
     },
     "Egypt": {
      "rgb": [
-      203,
-      148,
-      96
+      215,
+      153,
+      94
      ],
      "agent": false,
+     "highlight": false,
      "pid": 6
     },
     "Sumeria": {
      "rgb": [
-      191,
-      188,
-      181
+      40,
+      110,
+      255
      ],
      "agent": false,
+     "highlight": true,
      "pid": 7
     }
    },
    "out": "tmp/replay/g41-opus-england-domination-king.mp4",
-   "command": "uv run --with pillow python3 tools/analysis/replay.py --game g41-opus-england-domination-king --runs-dir ~/.civ6-bench/runs --out tmp/replay/g41-opus-england-domination-king.mp4 --highlight Sumeria",
+   "command": "uv run --with pillow python3 tools/analysis/replay.py --game g41-opus-england-domination-king --runs-dir /private/tmp/claude-501/-Users-cristian/789d541a-ac06-4163-afb8-460ae1a7827f/scratchpad/runs --out tmp/replay/g41-opus-england-domination-king.mp4 --highlight Sumeria",
    "map_grid": [
     84,
     54
    ],
-   "seam_x": 0
+   "seam_x": 0,
+   "land_crop": [
+    15,
+    1,
+    78,
+    53
+   ]
   },
   {
    "game": "g37-opus-rome-domination",
@@ -227,87 +257,102 @@
    ],
    "fps": 30,
    "highlight": "Rome",
+   "caption": null,
    "civ_colors": {
     "Rome": {
      "rgb": [
       255,
-      105,
-      82
+      84,
+      48
      ],
      "agent": true,
+     "highlight": true,
      "pid": 0
     },
     "Russia": {
      "rgb": [
-      96,
-      164,
-      203
+      94,
+      171,
+      215
      ],
      "agent": false,
+     "highlight": false,
      "pid": 1
     },
     "Greece": {
      "rgb": [
-      203,
-      171,
-      96
+      215,
+      179,
+      94
      ],
      "agent": false,
+     "highlight": false,
      "pid": 2
     },
     "Brazil": {
      "rgb": [
-      154,
-      130,
-      203
+      160,
+      133,
+      215
      ],
      "agent": false,
+     "highlight": false,
      "pid": 3
     },
     "Germany": {
      "rgb": [
-      89,
-      181,
-      153
+      87,
+      190,
+      159
      ],
      "agent": false,
+     "highlight": false,
      "pid": 4
     },
     "America": {
      "rgb": [
-      203,
-      132,
-      163
+      215,
+      135,
+      169
      ],
      "agent": false,
+     "highlight": false,
      "pid": 5
     },
     "Egypt": {
      "rgb": [
-      203,
-      148,
-      96
+      215,
+      153,
+      94
      ],
      "agent": false,
+     "highlight": false,
      "pid": 6
     },
     "Sumeria": {
      "rgb": [
-      191,
-      188,
-      181
+      201,
+      198,
+      190
      ],
      "agent": false,
+     "highlight": false,
      "pid": 7
     }
    },
    "out": "tmp/replay/g37-opus-rome-domination.mp4",
-   "command": "uv run --with pillow python3 tools/analysis/replay.py --game g37-opus-rome-domination --runs-dir ~/.civ6-bench/runs --out tmp/replay/g37-opus-rome-domination.mp4 --highlight Rome",
+   "command": "uv run --with pillow python3 tools/analysis/replay.py --game g37-opus-rome-domination --runs-dir /private/tmp/claude-501/-Users-cristian/789d541a-ac06-4163-afb8-460ae1a7827f/scratchpad/runs --out tmp/replay/g37-opus-rome-domination.mp4 --highlight Rome",
    "map_grid": [
     84,
     54
    ],
-   "seam_x": 0
+   "seam_x": 0,
+   "land_crop": [
+    15,
+    1,
+    78,
+    53
+   ]
   }
  ],
  "notes": "MP4s live under tmp/replay/ (gitignored); only this JSON is committed."
