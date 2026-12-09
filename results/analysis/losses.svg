@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 660" width="1080" role="img" aria-label="Tech gap at turn 50 by difficulty, wins filled, losses hollow"><style>text{font-family:Archivo,ui-sans-serif,system-ui,sans-serif;fill:#15202B}.muted{fill:#5A6875}.grid{stroke:#DFE6EB;stroke-width:1}.axis{stroke:#CFD8DF;stroke-width:1}.thresh{stroke:#8C2F1F;stroke-width:1.6;stroke-dasharray:6 5}.win{fill:#15202B}.loss{fill:#fff;stroke:#15202B;stroke-width:2}.lbl{font-size:12px;font-weight:650}.title{font-size:20px;font-weight:760}.sub{font-size:13px}.src{font-size:11px}</style>
+<rect width="1080" height="660" fill="#fff"/>
+<text class="title" x="72" y="28">Two ways to lose: tech gap at turn 50</text>
+<text class="sub muted" x="72" y="48">Filled = win, hollow = loss. Dashed line = gap of -9. Dots stacked within a level when gaps match.</text>
+<line class="grid" x1="139.5" x2="139.5" y1="92" y2="584"/>
+<line class="grid" x1="364.7" x2="364.7" y1="92" y2="584"/>
+<line class="grid" x1="589.8" x2="589.8" y1="92" y2="584"/>
+<line class="grid" x1="814.9" x2="814.9" y1="92" y2="584"/>
+<line class="grid" x1="1040.0" x2="1040.0" y1="92" y2="584"/>
+<line class="axis" x1="814.9" x2="814.9" y1="92" y2="584"/>
+<line class="thresh" x1="409.7" x2="409.7" y1="88" y2="588"/>
+<text class="muted" font-size="11" text-anchor="middle" x="409.7" y="624">threshold -9</text>
+<line class="grid" x1="72" x2="1040" y1="153.5" y2="153.5"/>
+<text class="lbl" text-anchor="end" dominant-baseline="middle" x="60" y="153.5">Prince</text>
+<line class="grid" x1="72" x2="1040" y1="276.5" y2="276.5"/>
+<text class="lbl" text-anchor="end" dominant-baseline="middle" x="60" y="276.5">King</text>
+<line class="grid" x1="72" x2="1040" y1="399.5" y2="399.5"/>
+<text class="lbl" text-anchor="end" dominant-baseline="middle" x="60" y="399.5">Emperor</text>
+<line class="grid" x1="72" x2="1040" y1="522.5" y2="522.5"/>
+<text class="lbl" text-anchor="end" dominant-baseline="middle" x="60" y="522.5">Deity</text>
+<circle class="win" cx="769.9" cy="135.5" r="5.5"/>
+<circle class="win" cx="634.8" cy="129.5" r="5.5"/>
+<circle class="win" cx="634.8" cy="141.5" r="5.5"/>
+<circle class="win" cx="769.9" cy="147.5" r="5.5"/>
+<circle class="win" cx="634.8" cy="153.5" r="5.5"/>
+<circle class="win" cx="679.8" cy="123.5" r="5.5"/>
+<circle class="win" cx="679.8" cy="135.5" r="5.5"/>
+<circle class="win" cx="499.7" cy="147.5" r="5.5"/>
+<circle class="win" cx="769.9" cy="159.5" r="5.5"/>
+<circle class="win" cx="724.8" cy="117.5" r="5.5"/>
+<circle class="win" cx="499.7" cy="159.5" r="5.5"/>
+<circle class="win" cx="769.9" cy="171.5" r="5.5"/>
+<circle class="win" cx="724.8" cy="276.5" r="5.5"/>
+<circle class="win" cx="679.8" cy="270.5" r="5.5"/>
+<circle class="win" cx="499.7" cy="276.5" r="5.5"/>
+<circle class="win" cx="814.9" cy="141.5" r="5.5"/>
+<circle class="win" cx="679.8" cy="147.5" r="5.5"/>
+<circle class="win" cx="679.8" cy="159.5" r="5.5"/>
+<circle class="win" cx="724.8" cy="129.5" r="5.5"/>
+<circle class="win" cx="634.8" cy="165.5" r="5.5"/>
+<circle class="win" cx="724.8" cy="141.5" r="5.5"/>
+<circle class="win" cx="814.9" cy="153.5" r="5.5"/>
+<circle class="win" cx="724.8" cy="153.5" r="5.5"/>
+<circle class="win" cx="724.8" cy="165.5" r="5.5"/>
+<circle class="win" cx="724.8" cy="177.5" r="5.5"/>
+<circle class="win" cx="904.9" cy="147.5" r="5.5"/>
+<circle class="win" cx="814.9" cy="165.5" r="5.5"/>
+<circle class="win" cx="904.9" cy="159.5" r="5.5"/>
+<circle class="win" cx="634.8" cy="177.5" r="5.5"/>
+<circle class="loss" cx="274.6" cy="522.5" r="6"/>
+<circle class="loss" cx="679.8" cy="171.5" r="6"/>
+<circle class="loss" cx="139.5" cy="522.5" r="6"/>
+<circle class="loss" cx="409.7" cy="399.5" r="6"/>
+<circle class="loss" cx="229.6" cy="399.5" r="6"/>
+<circle class="loss" cx="319.6" cy="387.5" r="6"/>
+<circle class="loss" cx="319.6" cy="399.5" r="6"/>
+<circle class="loss" cx="544.7" cy="153.5" r="6"/>
+<circle class="loss" cx="724.8" cy="189.5" r="6"/>
+<circle class="loss" cx="679.8" cy="183.5" r="6"/>
+<circle class="loss" cx="364.7" cy="399.5" r="6"/>
+<circle class="loss" cx="769.9" cy="276.5" r="6"/>
+<circle class="loss" cx="319.6" cy="411.5" r="6"/>
+<circle class="loss" cx="679.8" cy="282.5" r="6"/>
+<text class="lbl" text-anchor="middle" x="544.7" y="133.5">g26</text>
+<text class="lbl" text-anchor="middle" x="679.8" y="105.5">g31</text>
+<text class="lbl" text-anchor="middle" x="679.8" y="90.5">g11</text>
+<text class="lbl" text-anchor="middle" x="724.8" y="99.5">g29</text>
+<text class="lbl" text-anchor="middle" x="679.8" y="252.5">g44</text>
+<text class="lbl" text-anchor="middle" x="769.9" y="256.5">g41</text>
+<text class="lbl" text-anchor="middle" x="229.6" y="379.5">g18</text>
+<text class="lbl" text-anchor="middle" x="319.6" y="337.5">g42</text>
+<text class="lbl" text-anchor="middle" x="319.6" y="352.5">g21</text>
+<text class="lbl" text-anchor="middle" x="319.6" y="367.5">g20</text>
+<text class="lbl" text-anchor="middle" x="364.7" y="379.5">g40</text>
+<text class="lbl" text-anchor="middle" x="409.7" y="379.5">g16</text>
+<text class="lbl" text-anchor="middle" x="139.5" y="502.5">g15</text>
+<text class="lbl" text-anchor="middle" x="274.6" y="502.5">g5</text>
+<text class="muted" font-size="12" text-anchor="middle" x="139.5" y="602">-15</text>
+<text class="muted" font-size="12" text-anchor="middle" x="364.7" y="602">-10</text>
+<text class="muted" font-size="12" text-anchor="middle" x="589.8" y="602">-5</text>
+<text class="muted" font-size="12" text-anchor="middle" x="814.9" y="602">0</text>
+<text class="muted" font-size="12" text-anchor="middle" x="1040.0" y="602">+5</text>
+<text class="muted" font-size="12" text-anchor="middle" x="556.0" y="642">Tech gap at turn 50 (agent techs − best AI techs)</text>
+<text class="src muted" x="72" y="656">Source: results/*/diary.jsonl.gz, 43 finished games.</text>
+</svg>

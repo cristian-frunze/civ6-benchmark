@@ -1,0 +1,1563 @@
+{
+ "threshold": -9,
+ "threshold_field": "tech_gap_at_turn_50",
+ "n_games": 43,
+ "n_wins": 29,
+ "n_losses": 14,
+ "class_counts": {
+  "behind_early": 8,
+  "blindsided": 5,
+  "outpaced": 1
+ },
+ "takeaway": [
+  "Every game 9 or more techs behind the best AI at turn 50 was lost (8 of 8, all Emperor or Deity).",
+  "Of the other 6 losses (all Prince or King), 5 were blindsided by a different victory type and 1 was outpaced in its own race (g11, Science lost to Science at 4 of 5 space projects).",
+  "The −9 line separates levels as cleanly as outcomes (all 8 Emperor/Deity at or below it, all 35 Prince/King above), so this data cannot separate being behind at turn 50 from playing on a hard level."
+ ],
+ "separation": [
+  {
+   "level": "Prince",
+   "at_or_below": {
+    "wins": 0,
+    "losses": 0,
+    "games": []
+   },
+   "above": {
+    "wins": 26,
+    "losses": 4,
+    "games": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     43
+    ]
+   }
+  },
+  {
+   "level": "King",
+   "at_or_below": {
+    "wins": 0,
+    "losses": 0,
+    "games": []
+   },
+   "above": {
+    "wins": 3,
+    "losses": 2,
+    "games": [
+     17,
+     19,
+     22,
+     41,
+     44
+    ]
+   }
+  },
+  {
+   "level": "Emperor",
+   "at_or_below": {
+    "wins": 0,
+    "losses": 6,
+    "games": [
+     16,
+     18,
+     20,
+     21,
+     40,
+     42
+    ]
+   },
+   "above": {
+    "wins": 0,
+    "losses": 0,
+    "games": []
+   }
+  },
+  {
+   "level": "Deity",
+   "at_or_below": {
+    "wins": 0,
+    "losses": 2,
+    "games": [
+     5,
+     15
+    ]
+   },
+   "above": {
+    "wins": 0,
+    "losses": 0,
+    "games": []
+   }
+  }
+ ],
+ "wins_behind_at_50": [],
+ "games": [
+  {
+   "id": "g1-standard",
+   "n": 1,
+   "model": "claude-opus-5-5",
+   "model_name": "Opus 5.5",
+   "level": "Prince",
+   "goal": null,
+   "civ": "Sumeria",
+   "outcome": "win",
+   "winner": "Sumeria",
+   "victory": "Science",
+   "end_turn": 262,
+   "tech_gap": {
+    "25": -1,
+    "50": -1,
+    "75": -1,
+    "100": 0
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 4,
+   "score_rank_end": 2,
+   "n_civs": 8,
+   "cities_50": 3,
+   "class": null
+  },
+  {
+   "id": "g2-baseline",
+   "n": 2,
+   "model": "claude-opus-5-5",
+   "model_name": "Opus 5.5",
+   "level": "Prince",
+   "goal": null,
+   "civ": "Sumeria",
+   "outcome": "win",
+   "winner": "Sumeria",
+   "victory": "Science",
+   "end_turn": 266,
+   "tech_gap": {
+    "25": -1,
+    "50": -4,
+    "75": -4,
+    "100": -1
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 4,
+   "score_rank_end": 4,
+   "n_civs": 8,
+   "cities_50": 4,
+   "class": null
+  },
+  {
+   "id": "g3-science",
+   "n": 3,
+   "model": "claude-opus-5-5",
+   "model_name": "Opus 5.5",
+   "level": "Prince",
+   "goal": "science",
+   "civ": "Sumeria",
+   "outcome": "win",
+   "winner": "Sumeria",
+   "victory": "Science",
+   "end_turn": 212,
+   "tech_gap": {
+    "25": 0,
+    "50": -4,
+    "75": -2,
+    "100": -4
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 4,
+   "score_rank_end": 8,
+   "n_civs": 8,
+   "cities_50": 5,
+   "class": null
+  },
+  {
+   "id": "g4-domination",
+   "n": 4,
+   "model": "claude-opus-5-5",
+   "model_name": "Opus 5.5",
+   "level": "Prince",
+   "goal": "domination",
+   "civ": "Sumeria",
+   "outcome": "win",
+   "winner": "Sumeria",
+   "victory": "Domination",
+   "end_turn": 169,
+   "tech_gap": {
+    "25": -1,
+    "50": -1,
+    "75": 0,
+    "100": -1
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 2,
+   "score_rank_end": 1,
+   "n_civs": 8,
+   "cities_50": 5,
+   "class": null
+  },
+  {
+   "id": "g5-deity-science",
+   "n": 5,
+   "model": "claude-opus-5-5",
+   "model_name": "Opus 5.5",
+   "level": "Deity",
+   "goal": "science",
+   "civ": "Sumeria",
+   "outcome": "loss",
+   "winner": "Greece",
+   "victory": "Science",
+   "end_turn": 144,
+   "tech_gap": {
+    "25": -6,
+    "50": -12,
+    "75": -18,
+    "100": -17
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 8,
+   "score_rank_end": 8,
+   "n_civs": 8,
+   "cities_50": 4,
+   "class": "behind_early",
+   "goal_matches_winner_victory": true,
+   "goal_progress": {
+    "goal": "science",
+    "fields": [
+     "diary.sci_vp"
+    ],
+    "summary": "0 of 5 space projects",
+    "sci_vp": 0
+   }
+  },
+  {
+   "id": "g6-sonnet-science",
+   "n": 6,
+   "model": "claude-sonnet-5-5",
+   "model_name": "Sonnet 5.5",
+   "level": "Prince",
+   "goal": "science",
+   "civ": "Sumeria",
+   "outcome": "win",
+   "winner": "Sumeria",
+   "victory": "Science",
+   "end_turn": 223,
+   "tech_gap": {
+    "25": -1,
+    "50": -4,
+    "75": -8,
+    "100": -10
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 6,
+   "score_rank_end": 3,
+   "n_civs": 8,
+   "cities_50": 4,
+   "class": null
+  },
+  {
+   "id": "g7-science-repeat",
+   "n": 7,
+   "model": "claude-opus-5-5",
+   "model_name": "Opus 5.5",
+   "level": "Prince",
+   "goal": "science",
+   "civ": "Sumeria",
+   "outcome": "win",
+   "winner": "Sumeria",
+   "victory": "Science",
+   "end_turn": 206,
+   "tech_gap": {
+    "25": -2,
+    "50": -3,
+    "75": -4,
+    "100": -7
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 5,
+   "score_rank_end": 6,
+   "n_civs": 8,
+   "cities_50": 4,
+   "class": null
+  },
+  {
+   "id": "g8-opus-medium",
+   "n": 8,
+   "model": "claude-opus-5-5",
+   "model_name": "Opus 5.5",
+   "level": "Prince",
+   "goal": "science",
+   "civ": "Sumeria",
+   "outcome": "win",
+   "winner": "Sumeria",
+   "victory": "Science",
+   "end_turn": 224,
+   "tech_gap": {
+    "25": -2,
+    "50": -3,
+    "75": -3,
+    "100": 2
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 5,
+   "score_rank_end": 4,
+   "n_civs": 8,
+   "cities_50": 4,
+   "class": null
+  },
+  {
+   "id": "g9-fable-science",
+   "n": 9,
+   "model": "claude-fable-5-1",
+   "model_name": "Fable 5.1",
+   "level": "Prince",
+   "goal": "science",
+   "civ": "Sumeria",
+   "outcome": "win",
+   "winner": "Sumeria",
+   "victory": "Science",
+   "end_turn": 203,
+   "tech_gap": {
+    "25": -1,
+    "50": -7,
+    "75": -7,
+    "100": -3
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 7,
+   "score_rank_end": 4,
+   "n_civs": 8,
+   "cities_50": 4,
+   "class": null
+  },
+  {
+   "id": "g10-fixed-harness",
+   "n": 10,
+   "model": "claude-opus-5-5",
+   "model_name": "Opus 5.5",
+   "level": "Prince",
+   "goal": "science",
+   "civ": "Sumeria",
+   "outcome": "win",
+   "winner": "Sumeria",
+   "victory": "Science",
+   "end_turn": 200,
+   "tech_gap": {
+    "25": 0,
+    "50": -1,
+    "75": -5,
+    "100": 1
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 5,
+   "score_rank_end": 2,
+   "n_civs": 8,
+   "cities_50": 4,
+   "class": null
+  },
+  {
+   "id": "g11-fable-fixed",
+   "n": 11,
+   "model": "claude-fable-5-1",
+   "model_name": "Fable 5.1",
+   "level": "Prince",
+   "goal": "science",
+   "civ": "Sumeria",
+   "outcome": "loss",
+   "winner": "Greece",
+   "victory": "Science",
+   "end_turn": 209,
+   "tech_gap": {
+    "25": -1,
+    "50": -3,
+    "75": 2,
+    "100": -4
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 5,
+   "score_rank_end": 2,
+   "n_civs": 8,
+   "cities_50": 4,
+   "class": "outpaced",
+   "goal_matches_winner_victory": true,
+   "goal_progress": {
+    "goal": "science",
+    "fields": [
+     "diary.sci_vp"
+    ],
+    "summary": "4 of 5 space projects",
+    "sci_vp": 4
+   }
+  },
+  {
+   "id": "g12-fable52-fixed",
+   "n": 12,
+   "model": "claude-fable-5-2",
+   "model_name": "Fable 5.2",
+   "level": "Prince",
+   "goal": "science",
+   "civ": "Sumeria",
+   "outcome": "win",
+   "winner": "Sumeria",
+   "victory": "Science",
+   "end_turn": 170,
+   "tech_gap": {
+    "25": 0,
+    "50": -2,
+    "75": 0,
+    "100": -1
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 5,
+   "score_rank_end": 2,
+   "n_civs": 8,
+   "cities_50": 4,
+   "class": null
+  },
+  {
+   "id": "g13-sonnet-fixed",
+   "n": 13,
+   "model": "claude-sonnet-5-5",
+   "model_name": "Sonnet 5.5",
+   "level": "Prince",
+   "goal": "science",
+   "civ": "Sumeria",
+   "outcome": "win",
+   "winner": "Sumeria",
+   "victory": "Science",
+   "end_turn": 219,
+   "tech_gap": {
+    "25": -1,
+    "50": -7,
+    "75": -9,
+    "100": -9
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 6,
+   "score_rank_end": 2,
+   "n_civs": 8,
+   "cities_50": 4,
+   "class": null
+  },
+  {
+   "id": "g14-fable52-repeat",
+   "n": 14,
+   "model": "claude-fable-5-2",
+   "model_name": "Fable 5.2",
+   "level": "Prince",
+   "goal": "science",
+   "civ": "Sumeria",
+   "outcome": "win",
+   "winner": "Sumeria",
+   "victory": "Science",
+   "end_turn": 168,
+   "tech_gap": {
+    "25": -1,
+    "50": -1,
+    "75": 2,
+    "100": 3
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 3,
+   "score_rank_end": 1,
+   "n_civs": 8,
+   "cities_50": 5,
+   "class": null
+  },
+  {
+   "id": "g15-fable52-deity",
+   "n": 15,
+   "model": "claude-fable-5-2",
+   "model_name": "Fable 5.2",
+   "level": "Deity",
+   "goal": "science",
+   "civ": "Sumeria",
+   "outcome": "loss",
+   "winner": "Greece",
+   "victory": "Science",
+   "end_turn": 132,
+   "tech_gap": {
+    "25": -8,
+    "50": -15,
+    "75": -13,
+    "100": -19
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 8,
+   "score_rank_end": 8,
+   "n_civs": 8,
+   "cities_50": 3,
+   "class": "behind_early",
+   "goal_matches_winner_victory": true,
+   "goal_progress": {
+    "goal": "science",
+    "fields": [
+     "diary.sci_vp"
+    ],
+    "summary": "0 of 5 space projects",
+    "sci_vp": 0
+   }
+  },
+  {
+   "id": "g16-fable52-emperor",
+   "n": 16,
+   "model": "claude-fable-5-2",
+   "model_name": "Fable 5.2",
+   "level": "Emperor",
+   "goal": "science",
+   "civ": "Sumeria",
+   "outcome": "loss",
+   "winner": "Greece",
+   "victory": "Science",
+   "end_turn": 174,
+   "tech_gap": {
+    "25": -5,
+    "50": -9,
+    "75": -12,
+    "100": -13
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 8,
+   "score_rank_end": 8,
+   "n_civs": 8,
+   "cities_50": 3,
+   "class": "behind_early",
+   "goal_matches_winner_victory": true,
+   "goal_progress": {
+    "goal": "science",
+    "fields": [
+     "diary.sci_vp"
+    ],
+    "summary": "0 of 5 space projects",
+    "sci_vp": 0
+   }
+  },
+  {
+   "id": "g17-fable52-king",
+   "n": 17,
+   "model": "claude-fable-5-2",
+   "model_name": "Fable 5.2",
+   "level": "King",
+   "goal": "science",
+   "civ": "Sumeria",
+   "outcome": "win",
+   "winner": "Sumeria",
+   "victory": "Science",
+   "end_turn": 170,
+   "tech_gap": {
+    "25": -3,
+    "50": -2,
+    "75": -4,
+    "100": -4
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 7,
+   "score_rank_end": 1,
+   "n_civs": 8,
+   "cities_50": 4,
+   "class": null
+  },
+  {
+   "id": "g18-fable52-emperor-repeat",
+   "n": 18,
+   "model": "claude-fable-5-2",
+   "model_name": "Fable 5.2",
+   "level": "Emperor",
+   "goal": "science",
+   "civ": "Sumeria",
+   "outcome": "loss",
+   "winner": "Greece",
+   "victory": "Science",
+   "end_turn": 176,
+   "tech_gap": {
+    "25": -4,
+    "50": -13,
+    "75": -14,
+    "100": -15
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 8,
+   "score_rank_end": 8,
+   "n_civs": 8,
+   "cities_50": 4,
+   "class": "behind_early",
+   "goal_matches_winner_victory": true,
+   "goal_progress": {
+    "goal": "science",
+    "fields": [
+     "diary.sci_vp"
+    ],
+    "summary": "2 of 5 space projects",
+    "sci_vp": 2
+   }
+  },
+  {
+   "id": "g19-opus-king",
+   "n": 19,
+   "model": "claude-opus-5-5",
+   "model_name": "Opus 5.5",
+   "level": "King",
+   "goal": "science",
+   "civ": "Sumeria",
+   "outcome": "win",
+   "winner": "Sumeria",
+   "victory": "Science",
+   "end_turn": 218,
+   "tech_gap": {
+    "25": -2,
+    "50": -3,
+    "75": -8,
+    "100": -8
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 8,
+   "score_rank_end": 5,
+   "n_civs": 8,
+   "cities_50": 3,
+   "class": null
+  },
+  {
+   "id": "g20-opus-emperor",
+   "n": 20,
+   "model": "claude-opus-5-5",
+   "model_name": "Opus 5.5",
+   "level": "Emperor",
+   "goal": "science",
+   "civ": "Sumeria",
+   "outcome": "loss",
+   "winner": "America",
+   "victory": "Science",
+   "end_turn": 186,
+   "tech_gap": {
+    "25": -4,
+    "50": -11,
+    "75": -18,
+    "100": -17
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 8,
+   "score_rank_end": 8,
+   "n_civs": 8,
+   "cities_50": 4,
+   "class": "behind_early",
+   "goal_matches_winner_victory": true,
+   "goal_progress": {
+    "goal": "science",
+    "fields": [
+     "diary.sci_vp"
+    ],
+    "summary": "0 of 5 space projects",
+    "sci_vp": 0
+   }
+  },
+  {
+   "id": "g21-opus-emperor-repeat",
+   "n": 21,
+   "model": "claude-opus-5-5",
+   "model_name": "Opus 5.5",
+   "level": "Emperor",
+   "goal": "science",
+   "civ": "Sumeria",
+   "outcome": "loss",
+   "winner": "Greece",
+   "victory": "Science",
+   "end_turn": 169,
+   "tech_gap": {
+    "25": -5,
+    "50": -11,
+    "75": -22,
+    "100": -18
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 8,
+   "score_rank_end": 7,
+   "n_civs": 8,
+   "cities_50": 4,
+   "class": "behind_early",
+   "goal_matches_winner_victory": true,
+   "goal_progress": {
+    "goal": "science",
+    "fields": [
+     "diary.sci_vp"
+    ],
+    "summary": "0 of 5 space projects",
+    "sci_vp": 0
+   }
+  },
+  {
+   "id": "g22-sonnet-king",
+   "n": 22,
+   "model": "claude-sonnet-5-5",
+   "model_name": "Sonnet 5.5",
+   "level": "King",
+   "goal": "science",
+   "civ": "Sumeria",
+   "outcome": "win",
+   "winner": "Sumeria",
+   "victory": "Science",
+   "end_turn": 223,
+   "tech_gap": {
+    "25": -4,
+    "50": -7,
+    "75": -5,
+    "100": -10
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 8,
+   "score_rank_end": 5,
+   "n_civs": 8,
+   "cities_50": 4,
+   "class": null
+  },
+  {
+   "id": "g24-opus-scythia-domination",
+   "n": 24,
+   "model": "claude-opus-5-5",
+   "model_name": "Opus 5.5",
+   "level": "Prince",
+   "goal": "domination",
+   "civ": "Scythia",
+   "outcome": "win",
+   "winner": "Scythia",
+   "victory": "Domination",
+   "end_turn": 149,
+   "tech_gap": {
+    "25": -3,
+    "50": 0,
+    "75": 0,
+    "100": 4
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 1,
+   "score_rank_end": 1,
+   "n_civs": 7,
+   "cities_50": 7,
+   "class": null
+  },
+  {
+   "id": "g25-opus-arabia-religious",
+   "n": 25,
+   "model": "claude-opus-5-5",
+   "model_name": "Opus 5.5",
+   "level": "Prince",
+   "goal": "religious",
+   "civ": "Arabia",
+   "outcome": "win",
+   "winner": "Arabia",
+   "victory": "Religious",
+   "end_turn": 159,
+   "tech_gap": {
+    "25": -2,
+    "50": -3,
+    "75": -13,
+    "100": -6
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 5,
+   "score_rank_end": 2,
+   "n_civs": 8,
+   "cities_50": 5,
+   "class": null
+  },
+  {
+   "id": "g26-opus-france-culture",
+   "n": 26,
+   "model": "claude-opus-5-5",
+   "model_name": "Opus 5.5",
+   "level": "Prince",
+   "goal": "culture",
+   "civ": "France",
+   "outcome": "loss",
+   "winner": "Greece",
+   "victory": "Science",
+   "end_turn": 242,
+   "tech_gap": {
+    "25": -3,
+    "50": -6,
+    "75": -10,
+    "100": -12
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 8,
+   "score_rank_end": 2,
+   "n_civs": 8,
+   "cities_50": 3,
+   "class": "blindsided",
+   "goal_matches_winner_victory": false,
+   "goal_progress": {
+    "goal": "culture",
+    "fields": [
+     "diary.staycationers",
+     "diary.tourism",
+     "README visiting tourists"
+    ],
+    "staycationers": 286,
+    "tourism_per_turn": 674,
+    "summary": "227 of 310 visiting tourists (README)",
+    "visiting_tourists": 227,
+    "tourists_needed": 310
+   }
+  },
+  {
+   "id": "g27-opus-france-culture-fixed",
+   "n": 27,
+   "model": "claude-opus-5-5",
+   "model_name": "Opus 5.5",
+   "level": "Prince",
+   "goal": "culture",
+   "civ": "France",
+   "outcome": "win",
+   "winner": "France",
+   "victory": "Culture",
+   "end_turn": 195,
+   "tech_gap": {
+    "25": -2,
+    "50": -3,
+    "75": -10,
+    "100": -5
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 8,
+   "score_rank_end": 1,
+   "n_civs": 8,
+   "cities_50": 4,
+   "class": null
+  },
+  {
+   "id": "g28-opus-aztec-domination",
+   "n": 28,
+   "model": "claude-opus-5-5",
+   "model_name": "Opus 5.5",
+   "level": "Prince",
+   "goal": "domination",
+   "civ": "Aztec",
+   "outcome": "win",
+   "winner": "Aztec",
+   "victory": "Domination",
+   "end_turn": 122,
+   "tech_gap": {
+    "25": -3,
+    "50": -2,
+    "75": 1,
+    "100": 5
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 1,
+   "score_rank_end": 1,
+   "n_civs": 7,
+   "cities_50": 8,
+   "class": null
+  },
+  {
+   "id": "g29-opus-russia-religious",
+   "n": 29,
+   "model": "claude-opus-5-5",
+   "model_name": "Opus 5.5",
+   "level": "Prince",
+   "goal": "religious",
+   "civ": "Russia",
+   "outcome": "loss",
+   "winner": "Egypt",
+   "victory": "Culture",
+   "end_turn": 224,
+   "tech_gap": {
+    "25": 0,
+    "50": -2,
+    "75": -12,
+    "100": -9
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 4,
+   "score_rank_end": 2,
+   "n_civs": 8,
+   "cities_50": 3,
+   "class": "blindsided",
+   "goal_matches_winner_victory": false,
+   "goal_progress": {
+    "goal": "religious",
+    "fields": [
+     "diary.religion",
+     "diary.religion_cities",
+     "README majority civs"
+    ],
+    "religion": "RELIGION_ORTHODOXY",
+    "religion_cities": 48,
+    "summary": "majority religion in 6 of 8 civs (README)",
+    "majority_civs": 6
+   }
+  },
+  {
+   "id": "g30-opus-germany-science",
+   "n": 30,
+   "model": "claude-opus-5-5",
+   "model_name": "Opus 5.5",
+   "level": "Prince",
+   "goal": "science",
+   "civ": "Germany",
+   "outcome": "win",
+   "winner": "Germany",
+   "victory": "Science",
+   "end_turn": 213,
+   "tech_gap": {
+    "25": -2,
+    "50": -4,
+    "75": -5,
+    "100": -1
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 8,
+   "score_rank_end": 2,
+   "n_civs": 8,
+   "cities_50": 3,
+   "class": null
+  },
+  {
+   "id": "g31-opus-russia-religious-fixed",
+   "n": 31,
+   "model": "claude-opus-5-5",
+   "model_name": "Opus 5.5",
+   "level": "Prince",
+   "goal": "religious",
+   "civ": "Russia",
+   "outcome": "loss",
+   "winner": "Greece",
+   "victory": "Science",
+   "end_turn": 223,
+   "tech_gap": {
+    "25": -1,
+    "50": -3,
+    "75": -12,
+    "100": -14
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 6,
+   "score_rank_end": 6,
+   "n_civs": 8,
+   "cities_50": 2,
+   "class": "blindsided",
+   "goal_matches_winner_victory": false,
+   "goal_progress": {
+    "goal": "religious",
+    "fields": [
+     "diary.religion",
+     "diary.religion_cities",
+     "README majority civs"
+    ],
+    "religion": "RELIGION_ORTHODOXY",
+    "religion_cities": 48,
+    "summary": "majority religion in 4 of 8 civs (README)",
+    "majority_civs": 4
+   }
+  },
+  {
+   "id": "g32-opus-greece-culture",
+   "n": 32,
+   "model": "claude-opus-5-5",
+   "model_name": "Opus 5.5",
+   "level": "Prince",
+   "goal": "culture",
+   "civ": "Greece",
+   "outcome": "win",
+   "winner": "Greece",
+   "victory": "Culture",
+   "end_turn": 153,
+   "tech_gap": {
+    "25": 0,
+    "50": -2,
+    "75": -5,
+    "100": -3
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 2,
+   "score_rank_end": 1,
+   "n_civs": 8,
+   "cities_50": 6,
+   "class": null
+  },
+  {
+   "id": "g33-opus-india-religious",
+   "n": 33,
+   "model": "claude-opus-5-5",
+   "model_name": "Opus 5.5",
+   "level": "Prince",
+   "goal": "religious",
+   "civ": "India",
+   "outcome": "win",
+   "winner": "India",
+   "victory": "Religious",
+   "end_turn": 241,
+   "tech_gap": {
+    "25": 1,
+    "50": 0,
+    "75": 0,
+    "100": -3
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 2,
+   "score_rank_end": 1,
+   "n_civs": 8,
+   "cities_50": 5,
+   "class": null
+  },
+  {
+   "id": "g34-opus-japan-domination",
+   "n": 34,
+   "model": "claude-opus-5-5",
+   "model_name": "Opus 5.5",
+   "level": "Prince",
+   "goal": "domination",
+   "civ": "Japan",
+   "outcome": "win",
+   "winner": "Japan",
+   "victory": "Domination",
+   "end_turn": 236,
+   "tech_gap": {
+    "25": 1,
+    "50": -2,
+    "75": -3,
+    "100": -1
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 6,
+   "score_rank_end": 1,
+   "n_civs": 8,
+   "cities_50": 5,
+   "class": null
+  },
+  {
+   "id": "g35-opus-china-science",
+   "n": 35,
+   "model": "claude-opus-5-5",
+   "model_name": "Opus 5.5",
+   "level": "Prince",
+   "goal": "science",
+   "civ": "China",
+   "outcome": "win",
+   "winner": "China",
+   "victory": "Science",
+   "end_turn": 166,
+   "tech_gap": {
+    "25": -1,
+    "50": -2,
+    "75": 3,
+    "100": 6
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 2,
+   "score_rank_end": 1,
+   "n_civs": 8,
+   "cities_50": 7,
+   "class": null
+  },
+  {
+   "id": "g36-opus-kongo-culture",
+   "n": 36,
+   "model": "claude-opus-5-5",
+   "model_name": "Opus 5.5",
+   "level": "Prince",
+   "goal": "culture",
+   "civ": "Kongo",
+   "outcome": "win",
+   "winner": "Kongo",
+   "victory": "Culture",
+   "end_turn": 203,
+   "tech_gap": {
+    "25": 0,
+    "50": -2,
+    "75": -7,
+    "100": -6
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 3,
+   "score_rank_end": 2,
+   "n_civs": 8,
+   "cities_50": 5,
+   "class": null
+  },
+  {
+   "id": "g37-opus-rome-domination",
+   "n": 37,
+   "model": "claude-opus-5-5",
+   "model_name": "Opus 5.5",
+   "level": "Prince",
+   "goal": "domination",
+   "civ": "Rome",
+   "outcome": "win",
+   "winner": "Rome",
+   "victory": "Domination",
+   "end_turn": 176,
+   "tech_gap": {
+    "25": -2,
+    "50": 2,
+    "75": 0,
+    "100": 6
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 1,
+   "score_rank_end": 1,
+   "n_civs": 8,
+   "cities_50": 6,
+   "class": null
+  },
+  {
+   "id": "g38-opus-spain-religious",
+   "n": 38,
+   "model": "claude-opus-5-5",
+   "model_name": "Opus 5.5",
+   "level": "Prince",
+   "goal": "religious",
+   "civ": "Spain",
+   "outcome": "win",
+   "winner": "Spain",
+   "victory": "Religious",
+   "end_turn": 161,
+   "tech_gap": {
+    "25": 0,
+    "50": 0,
+    "75": -5,
+    "100": 0
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 3,
+   "score_rank_end": 2,
+   "n_civs": 8,
+   "cities_50": 5,
+   "class": null
+  },
+  {
+   "id": "g39-opus-egypt-culture",
+   "n": 39,
+   "model": "claude-opus-5-5",
+   "model_name": "Opus 5.5",
+   "level": "Prince",
+   "goal": "culture",
+   "civ": "Egypt",
+   "outcome": "win",
+   "winner": "Egypt",
+   "victory": "Culture",
+   "end_turn": 144,
+   "tech_gap": {
+    "25": -1,
+    "50": 2,
+    "75": -2,
+    "100": 1
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 1,
+   "score_rank_end": 1,
+   "n_civs": 8,
+   "cities_50": 6,
+   "class": null
+  },
+  {
+   "id": "g40-opus-norway-domination-emperor",
+   "n": 40,
+   "model": "claude-opus-5-5",
+   "model_name": "Opus 5.5",
+   "level": "Emperor",
+   "goal": "domination",
+   "civ": "Norway",
+   "outcome": "loss",
+   "winner": "Germany",
+   "victory": "Science",
+   "end_turn": 187,
+   "tech_gap": {
+    "25": -4,
+    "50": -10,
+    "75": -10,
+    "100": -9
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 8,
+   "score_rank_end": 4,
+   "n_civs": 8,
+   "cities_50": 6,
+   "class": "behind_early",
+   "goal_matches_winner_victory": false,
+   "goal_progress": {
+    "goal": "domination",
+    "fields": [
+     "diary.cities",
+     "README rival capitals held"
+    ],
+    "cities": 18,
+    "summary": "1 of 7 rival capitals held (README)",
+    "rival_capitals_held": 1
+   }
+  },
+  {
+   "id": "g41-opus-england-domination-king",
+   "n": 41,
+   "model": "claude-opus-5-5",
+   "model_name": "Opus 5.5",
+   "level": "King",
+   "goal": "domination",
+   "civ": "England",
+   "outcome": "loss",
+   "winner": "Sumeria",
+   "victory": "Science",
+   "end_turn": 234,
+   "tech_gap": {
+    "25": -2,
+    "50": -1,
+    "75": -5,
+    "100": -6
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 7,
+   "score_rank_end": 2,
+   "n_civs": 8,
+   "cities_50": 5,
+   "class": "blindsided",
+   "goal_matches_winner_victory": false,
+   "goal_progress": {
+    "goal": "domination",
+    "fields": [
+     "diary.cities",
+     "README rival capitals held"
+    ],
+    "cities": 19,
+    "summary": "3 of 7 rival capitals held (README)",
+    "rival_capitals_held": 3
+   }
+  },
+  {
+   "id": "g42-opus-america-culture-emperor",
+   "n": 42,
+   "model": "claude-opus-5-5",
+   "model_name": "Opus 5.5",
+   "level": "Emperor",
+   "goal": "culture",
+   "civ": "America",
+   "outcome": "loss",
+   "winner": "Arabia",
+   "victory": "Science",
+   "end_turn": 194,
+   "tech_gap": {
+    "25": -4,
+    "50": -11,
+    "75": -12,
+    "100": -11
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 8,
+   "score_rank_end": 6,
+   "n_civs": 8,
+   "cities_50": 6,
+   "class": "behind_early",
+   "goal_matches_winner_victory": false,
+   "goal_progress": {
+    "goal": "culture",
+    "fields": [
+     "diary.staycationers",
+     "diary.tourism",
+     "README visiting tourists"
+    ],
+    "staycationers": 162,
+    "tourism_per_turn": 452,
+    "summary": "259 of 379 visiting tourists (README)",
+    "visiting_tourists": 259,
+    "tourists_needed": 379
+   }
+  },
+  {
+   "id": "g43-opus-aztec-domination-rerun",
+   "n": 43,
+   "model": "claude-opus-5-5",
+   "model_name": "Opus 5.5",
+   "level": "Prince",
+   "goal": "domination",
+   "civ": "Aztec",
+   "outcome": "win",
+   "winner": "Aztec",
+   "victory": "Domination",
+   "end_turn": 164,
+   "tech_gap": {
+    "25": -4,
+    "50": -4,
+    "75": -8,
+    "100": -4
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 6,
+   "score_rank_end": 1,
+   "n_civs": 8,
+   "cities_50": 4,
+   "class": null
+  },
+  {
+   "id": "g44-opus-brazil-religious-king",
+   "n": 44,
+   "model": "claude-opus-5-5",
+   "model_name": "Opus 5.5",
+   "level": "King",
+   "goal": "religious",
+   "civ": "Brazil",
+   "outcome": "loss",
+   "winner": "India",
+   "victory": "Culture",
+   "end_turn": 124,
+   "tech_gap": {
+    "25": -2,
+    "50": -3,
+    "75": -6,
+    "100": -6
+   },
+   "tech_gap_turns_used": {
+    "25": 25,
+    "50": 50,
+    "75": 75,
+    "100": 100
+   },
+   "score_rank_50": 2,
+   "score_rank_end": 2,
+   "n_civs": 8,
+   "cities_50": 7,
+   "class": "blindsided",
+   "goal_matches_winner_victory": false,
+   "goal_progress": {
+    "goal": "religious",
+    "fields": [
+     "diary.religion",
+     "diary.religion_cities",
+     "README majority civs"
+    ],
+    "religion": "RELIGION_CATHOLICISM",
+    "religion_cities": 42,
+    "summary": "majority religion in 7 of 8 civs (README)",
+    "majority_civs": 7
+   }
+  }
+ ]
+}
