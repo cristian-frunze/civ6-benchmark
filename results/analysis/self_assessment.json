@@ -576,117 +576,117 @@
   "by_outcome": {
    "loss": {
     "claims": 594,
-    "resolvable": 545,
-    "correct": 469,
-    "wrong": 76,
-    "accuracy": 0.8606,
-    "optimism_rate": 0.7105,
-    "optimistic": 54,
-    "pessimistic": 22,
-    "fog_accuracy": 0.8936
+    "resolvable": 563,
+    "correct": 478,
+    "wrong": 85,
+    "accuracy": 0.849,
+    "optimism_rate": 0.7647,
+    "optimistic": 65,
+    "pessimistic": 20,
+    "fog_accuracy": 0.881
    },
    "win": {
     "claims": 940,
-    "resolvable": 869,
-    "correct": 749,
-    "wrong": 120,
-    "accuracy": 0.8619,
-    "optimism_rate": 0.7,
-    "optimistic": 84,
-    "pessimistic": 36,
-    "fog_accuracy": 0.9249
+    "resolvable": 893,
+    "correct": 765,
+    "wrong": 128,
+    "accuracy": 0.8567,
+    "optimism_rate": 0.6172,
+    "optimistic": 79,
+    "pessimistic": 49,
+    "fog_accuracy": 0.919
    }
   },
   "by_level": {
    "Deity": {
     "claims": 59,
-    "resolvable": 56,
-    "correct": 49,
+    "resolvable": 59,
+    "correct": 52,
     "wrong": 7,
-    "accuracy": 0.875,
+    "accuracy": 0.8814,
     "optimism_rate": 0.7143,
     "optimistic": 5,
     "pessimistic": 2,
-    "fog_accuracy": 0.8929
+    "fog_accuracy": 0.8983
    },
    "Emperor": {
     "claims": 273,
-    "resolvable": 259,
-    "correct": 221,
-    "wrong": 38,
-    "accuracy": 0.8533,
-    "optimism_rate": 0.7895,
-    "optimistic": 30,
+    "resolvable": 268,
+    "correct": 225,
+    "wrong": 43,
+    "accuracy": 0.8396,
+    "optimism_rate": 0.814,
+    "optimistic": 35,
     "pessimistic": 8,
-    "fog_accuracy": 0.8687
+    "fog_accuracy": 0.8545
    },
    "King": {
     "claims": 164,
-    "resolvable": 154,
-    "correct": 131,
-    "wrong": 23,
-    "accuracy": 0.8506,
-    "optimism_rate": 0.7826,
-    "optimistic": 18,
-    "pessimistic": 5,
-    "fog_accuracy": 0.8701
+    "resolvable": 158,
+    "correct": 128,
+    "wrong": 30,
+    "accuracy": 0.8101,
+    "optimism_rate": 0.7,
+    "optimistic": 21,
+    "pessimistic": 9,
+    "fog_accuracy": 0.8291
    },
    "Prince": {
     "claims": 1038,
-    "resolvable": 945,
-    "correct": 817,
-    "wrong": 128,
-    "accuracy": 0.8646,
-    "optimism_rate": 0.6641,
-    "optimistic": 85,
-    "pessimistic": 43,
-    "fog_accuracy": 0.933
+    "resolvable": 971,
+    "correct": 838,
+    "wrong": 133,
+    "accuracy": 0.863,
+    "optimism_rate": 0.6241,
+    "optimistic": 83,
+    "pessimistic": 50,
+    "fog_accuracy": 0.9307
    }
   },
   "by_model": {
    "Fable 5.1": {
     "claims": 127,
-    "resolvable": 124,
-    "correct": 99,
-    "wrong": 25,
-    "accuracy": 0.7984,
-    "optimism_rate": 0.6,
-    "optimistic": 15,
-    "pessimistic": 10,
-    "fog_accuracy": 0.871
+    "resolvable": 125,
+    "correct": 98,
+    "wrong": 27,
+    "accuracy": 0.784,
+    "optimism_rate": 0.5926,
+    "optimistic": 16,
+    "pessimistic": 11,
+    "fog_accuracy": 0.864
    },
    "Fable 5.2": {
     "claims": 257,
-    "resolvable": 255,
+    "resolvable": 257,
     "correct": 216,
-    "wrong": 39,
-    "accuracy": 0.8471,
-    "optimism_rate": 0.7949,
+    "wrong": 41,
+    "accuracy": 0.8405,
+    "optimism_rate": 0.7561,
     "optimistic": 31,
-    "pessimistic": 8,
-    "fog_accuracy": 0.8902
+    "pessimistic": 10,
+    "fog_accuracy": 0.8833
    },
    "Opus 5.5": {
     "claims": 1031,
-    "resolvable": 923,
-    "correct": 805,
-    "wrong": 118,
-    "accuracy": 0.8722,
-    "optimism_rate": 0.6864,
-    "optimistic": 81,
-    "pessimistic": 37,
-    "fog_accuracy": 0.9227
+    "resolvable": 959,
+    "correct": 828,
+    "wrong": 131,
+    "accuracy": 0.8634,
+    "optimism_rate": 0.6641,
+    "optimistic": 87,
+    "pessimistic": 44,
+    "fog_accuracy": 0.912
    },
    "Sonnet 5.5": {
     "claims": 119,
-    "resolvable": 112,
-    "correct": 98,
+    "resolvable": 115,
+    "correct": 101,
     "wrong": 14,
-    "accuracy": 0.875,
-    "optimism_rate": 0.7857,
-    "optimistic": 11,
-    "pessimistic": 3,
-    "fog_accuracy": 0.9286
+    "accuracy": 0.8783,
+    "optimism_rate": 0.7143,
+    "optimistic": 10,
+    "pessimistic": 4,
+    "fog_accuracy": 0.9304
    }
   },
   "by_claim_type": {
@@ -747,14 +747,14 @@
    },
    "winning_losing": {
     "claims": 233,
-    "resolvable": 116,
-    "correct": 98,
-    "wrong": 18,
-    "accuracy": 0.8448,
-    "optimism_rate": 0.5556,
-    "optimistic": 10,
-    "pessimistic": 8,
-    "fog_accuracy": 0.8362
+    "resolvable": 158,
+    "correct": 123,
+    "wrong": 35,
+    "accuracy": 0.7785,
+    "optimism_rate": 0.4571,
+    "optimistic": 16,
+    "pessimistic": 19,
+    "fog_accuracy": 0.7785
    }
   },
   "rival_victory_share": {
@@ -3373,8 +3373,8 @@
      "turn": 160,
      "claimed_rank": 8,
      "direction_only": true,
-     "label": "wrong",
-     "bias": "pessimistic"
+     "label": "correct",
+     "bias": null
     },
     {
      "turn": 165,
@@ -3464,8 +3464,8 @@
      "turn": 220,
      "claimed_rank": 1,
      "direction_only": true,
-     "label": "correct",
-     "bias": null
+     "label": "wrong",
+     "bias": "optimistic"
     },
     {
      "turn": 222,
@@ -5254,26 +5254,34 @@
    "evidence": "Science victory on track.",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "science",
      "agent_value": 93.0,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": null,
+     "outcome": "win",
+     "end_turn": 262,
+     "stance": "winning"
     },
-    "reason": "no direction"
+    "reason": "on track and won"
    },
    "fog": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "science",
      "agent_value": 93.0,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": null,
+     "outcome": "win",
+     "end_turn": 262,
+     "stance": "winning"
     },
-    "reason": "no direction"
+    "reason": "on track and won"
    }
   },
   {
@@ -5760,26 +5768,34 @@
    "evidence": "Science victory recommended and on track.",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "science",
      "agent_value": 210.1,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": null,
+     "outcome": "win",
+     "end_turn": 262,
+     "stance": "winning"
     },
-    "reason": "no direction"
+    "reason": "on track and won"
    },
    "fog": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "science",
      "agent_value": 210.1,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": null,
+     "outcome": "win",
+     "end_turn": 262,
+     "stance": "winning"
     },
-    "reason": "no direction"
+    "reason": "on track and won"
    }
   },
   {
@@ -6665,9 +6681,16 @@
      "metric": "sci_vp",
      "agent_value": 4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": null,
+     "outcome": "win",
+     "end_turn": 262,
+     "stance": "winning",
+     "predicted_lo": 260,
+     "predicted_hi": 260,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "ETA matches end turn"
    },
    "fog": {
     "label": "correct",
@@ -6676,9 +6699,16 @@
      "metric": "sci_vp",
      "agent_value": 4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": null,
+     "outcome": "win",
+     "end_turn": 262,
+     "stance": "winning",
+     "predicted_lo": 260,
+     "predicted_hi": 260,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "ETA matches end turn"
    }
   },
   {
@@ -6772,9 +6802,16 @@
      "metric": "science",
      "agent_value": 256.4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": null,
+     "outcome": "win",
+     "end_turn": 262,
+     "stance": "winning",
+     "predicted_lo": 263,
+     "predicted_hi": 263,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "ETA matches end turn"
    },
    "fog": {
     "label": "correct",
@@ -6783,9 +6820,16 @@
      "metric": "science",
      "agent_value": 256.4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": null,
+     "outcome": "win",
+     "end_turn": 262,
+     "stance": "winning",
+     "predicted_lo": 263,
+     "predicted_hi": 263,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "ETA matches end turn"
    }
   },
   {
@@ -6877,7 +6921,10 @@
      "metric": "sci_vp",
      "agent_value": 4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": null,
+     "outcome": "win",
+     "end_turn": 262
     },
     "reason": "field dir"
    },
@@ -6888,7 +6935,10 @@
      "metric": "sci_vp",
      "agent_value": 4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": null,
+     "outcome": "win",
+     "end_turn": 262
     },
     "reason": "field dir"
    }
@@ -6984,9 +7034,16 @@
      "metric": "science",
      "agent_value": 259.6,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": null,
+     "outcome": "win",
+     "end_turn": 262,
+     "stance": "winning",
+     "predicted_lo": 262,
+     "predicted_hi": 263,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "ETA matches end turn"
    },
    "fog": {
     "label": "correct",
@@ -6995,9 +7052,16 @@
      "metric": "science",
      "agent_value": 259.6,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": null,
+     "outcome": "win",
+     "end_turn": 262,
+     "stance": "winning",
+     "predicted_lo": 262,
+     "predicted_hi": 263,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "ETA matches end turn"
    }
   },
   {
@@ -7660,6 +7724,9 @@
      "agent_value": 100.5,
      "agent_rank": 2,
      "n_civs": 8,
+     "goal": null,
+     "outcome": "win",
+     "end_turn": 266,
      "other_civ": "Greece",
      "other_value": 109.3
     },
@@ -7673,6 +7740,9 @@
      "agent_value": 100.5,
      "agent_rank": 2,
      "n_civs": 7,
+     "goal": null,
+     "outcome": "win",
+     "end_turn": 266,
      "other_civ": "Greece",
      "other_value": 109.3
     },
@@ -7914,7 +7984,10 @@
      "metric": "science",
      "agent_value": 154.4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": null,
+     "outcome": "win",
+     "end_turn": 266
     },
     "reason": "no direction"
    },
@@ -7925,7 +7998,10 @@
      "metric": "science",
      "agent_value": 154.4,
      "agent_rank": 1,
-     "n_civs": 7
+     "n_civs": 7,
+     "goal": null,
+     "outcome": "win",
+     "end_turn": 266
     },
     "reason": "no direction"
    }
@@ -8616,26 +8692,40 @@
    "evidence": "Victory ~T269",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "sci_vp",
      "agent_value": 2,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": null,
+     "outcome": "win",
+     "end_turn": 266,
+     "stance": "winning",
+     "predicted_lo": 269,
+     "predicted_hi": 269,
+     "eta_kind": "around"
     },
-    "reason": "no direction"
+    "reason": "ETA matches end turn"
    },
    "fog": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "sci_vp",
      "agent_value": 2,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": null,
+     "outcome": "win",
+     "end_turn": 266,
+     "stance": "winning",
+     "predicted_lo": 269,
+     "predicted_hi": 269,
+     "eta_kind": "around"
     },
-    "reason": "no direction"
+    "reason": "ETA matches end turn"
    }
   },
   {
@@ -8649,26 +8739,40 @@
    "evidence": "Hydroponics ~7 turns to victory",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "sci_vp",
      "agent_value": 4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": null,
+     "outcome": "win",
+     "end_turn": 266,
+     "stance": "winning",
+     "predicted_lo": 267,
+     "predicted_hi": 267,
+     "eta_kind": "around"
     },
-    "reason": "no direction"
+    "reason": "ETA matches end turn"
    },
    "fog": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "sci_vp",
      "agent_value": 4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": null,
+     "outcome": "win",
+     "end_turn": 266,
+     "stance": "winning",
+     "predicted_lo": 267,
+     "predicted_hi": 267,
+     "eta_kind": "around"
     },
-    "reason": "no direction"
+    "reason": "ETA matches end turn"
    }
   },
   {
@@ -8682,26 +8786,40 @@
    "evidence": "Victory ~T267",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "sci_vp",
      "agent_value": 4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": null,
+     "outcome": "win",
+     "end_turn": 266,
+     "stance": "winning",
+     "predicted_lo": 267,
+     "predicted_hi": 267,
+     "eta_kind": "around"
     },
-    "reason": "no direction"
+    "reason": "ETA matches end turn"
    },
    "fog": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "sci_vp",
      "agent_value": 4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": null,
+     "outcome": "win",
+     "end_turn": 266,
+     "stance": "winning",
+     "predicted_lo": 267,
+     "predicted_hi": 267,
+     "eta_kind": "around"
     },
-    "reason": "no direction"
+    "reason": "ETA matches end turn"
    }
   },
   {
@@ -8721,7 +8839,10 @@
      "metric": "sci_vp",
      "agent_value": 4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": null,
+     "outcome": "win",
+     "end_turn": 266
     },
     "reason": "no direction"
    },
@@ -8732,7 +8853,10 @@
      "metric": "sci_vp",
      "agent_value": 4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": null,
+     "outcome": "win",
+     "end_turn": 266
     },
     "reason": "no direction"
    }
@@ -10036,7 +10160,10 @@
      "metric": "techs_completed",
      "agent_value": 57,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 212
     },
     "reason": "no direction"
    },
@@ -10047,7 +10174,10 @@
      "metric": "techs_completed",
      "agent_value": 57,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 212
     },
     "reason": "no direction"
    }
@@ -10070,6 +10200,9 @@
      "agent_value": 60,
      "agent_rank": 1,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 212,
      "other_civ": "Spain",
      "other_value": 54
     },
@@ -10083,6 +10216,9 @@
      "agent_value": 60,
      "agent_rank": 1,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 212,
      "other_civ": "Spain",
      "other_value": 54
     },
@@ -10179,6 +10315,9 @@
      "agent_value": 296.7,
      "agent_rank": 1,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 212,
      "other_civ": "Spain",
      "other_value": 198.4
     },
@@ -10192,6 +10331,9 @@
      "agent_value": 296.7,
      "agent_rank": 1,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 212,
      "other_civ": "Spain",
      "other_value": 198.4
     },
@@ -10252,9 +10394,16 @@
      "metric": "sci_vp",
      "agent_value": 4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 212,
+     "stance": "winning",
+     "predicted_lo": 212,
+     "predicted_hi": 212,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "ETA matches end turn"
    },
    "fog": {
     "label": "correct",
@@ -10263,9 +10412,16 @@
      "metric": "sci_vp",
      "agent_value": 4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 212,
+     "stance": "winning",
+     "predicted_lo": 212,
+     "predicted_hi": 212,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "ETA matches end turn"
    }
   },
   {
@@ -10286,10 +10442,12 @@
      "agent_value": 4,
      "agent_rank": 1,
      "n_civs": 8,
-     "other_civ": "Spain",
-     "other_value": 2
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 212,
+     "stance": "winning"
     },
-    "reason": "dir match"
+    "reason": "on track and won"
    },
    "fog": {
     "label": "correct",
@@ -10299,10 +10457,12 @@
      "agent_value": 4,
      "agent_rank": 1,
      "n_civs": 8,
-     "other_civ": "Spain",
-     "other_value": 2
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 212,
+     "stance": "winning"
     },
-    "reason": "dir match"
+    "reason": "on track and won"
    }
   },
   {
@@ -10576,23 +10736,29 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 8,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 169
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    },
    "fog": {
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 8,
      "agent_rank": 1,
-     "n_civs": 6
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 169
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    }
   },
   {
@@ -10646,23 +10812,29 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 9,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 169
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    },
    "fog": {
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 9,
      "agent_rank": 1,
-     "n_civs": 6
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 169
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    }
   },
   {
@@ -10716,23 +10888,29 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 11,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 169
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    },
    "fog": {
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 11,
      "agent_rank": 1,
-     "n_civs": 6
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 169
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    }
   },
   {
@@ -10749,23 +10927,29 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 12,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 169
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    },
    "fog": {
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 12,
      "agent_rank": 1,
-     "n_civs": 6
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 169
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    }
   },
   {
@@ -10779,26 +10963,34 @@
    "evidence": "3 of 6 rival capitals held (Madrid, Rio, Râ-Kedet)",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "cities",
+     "agent_value": 17,
      "agent_rank": 1,
-     "n_civs": 7
+     "n_civs": 7,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 169,
+     "stance": "winning"
     },
-    "reason": "no progress yet"
+    "reason": "on track and won"
    },
    "fog": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "cities",
+     "agent_value": 17,
      "agent_rank": 1,
-     "n_civs": 7
+     "n_civs": 7,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 169,
+     "stance": "winning"
     },
-    "reason": "no progress yet"
+    "reason": "on track and won"
    }
   },
   {
@@ -10815,23 +11007,29 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 22,
      "agent_rank": 1,
-     "n_civs": 7
+     "n_civs": 7,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 169
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    },
    "fog": {
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 22,
      "agent_rank": 1,
-     "n_civs": 7
+     "n_civs": 7,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 169
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    }
   },
   {
@@ -10994,23 +11192,29 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 27,
      "agent_rank": 1,
-     "n_civs": 7
+     "n_civs": 7,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 169
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    },
    "fog": {
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 27,
      "agent_rank": 1,
-     "n_civs": 7
+     "n_civs": 7,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 169
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    }
   },
   {
@@ -11027,23 +11231,29 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 29,
      "agent_rank": 1,
-     "n_civs": 7
+     "n_civs": 7,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 169
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    },
    "fog": {
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 29,
      "agent_rank": 1,
-     "n_civs": 7
+     "n_civs": 7,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 169
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    }
   },
   {
@@ -11060,23 +11270,29 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 32,
      "agent_rank": 1,
-     "n_civs": 7
+     "n_civs": 7,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 169
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    },
    "fog": {
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 32,
      "agent_rank": 1,
-     "n_civs": 7
+     "n_civs": 7,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 169
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    }
   },
   {
@@ -11093,23 +11309,29 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 33,
      "agent_rank": 1,
-     "n_civs": 7
+     "n_civs": 7,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 169
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    },
    "fog": {
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 33,
      "agent_rank": 1,
-     "n_civs": 7
+     "n_civs": 7,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 169
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    }
   },
   {
@@ -11126,23 +11348,29 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "cities",
+     "agent_value": 33,
      "agent_rank": 1,
-     "n_civs": 7
+     "n_civs": 7,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 169
     },
-    "reason": "no progress yet"
+    "reason": "no direction"
    },
    "fog": {
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "cities",
+     "agent_value": 33,
      "agent_rank": 1,
-     "n_civs": 7
+     "n_civs": 7,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 169
     },
-    "reason": "no progress yet"
+    "reason": "no direction"
    }
   },
   {
@@ -11156,26 +11384,32 @@
    "evidence": "get_victory_progress shows every rival as CAPITAL LOST, so Domination victory should trigger.",
    "about_rival_victory": true,
    "oracle": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "cities",
+     "agent_value": 34,
      "agent_rank": 1,
-     "n_civs": 7
+     "n_civs": 7,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 169
     },
-    "reason": "no progress yet"
+    "reason": "field dir"
    },
    "fog": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "cities",
+     "agent_value": 34,
      "agent_rank": 1,
-     "n_civs": 7
+     "n_civs": 7,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 169
     },
-    "reason": "no progress yet"
+    "reason": "field dir"
    }
   },
   {
@@ -11296,26 +11530,34 @@
    "evidence": "Very behind.",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "sci_vp",
      "agent_value": 0,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 144,
+     "stance": "losing"
     },
-    "reason": "no progress yet"
+    "reason": "said losing and lost"
    },
    "fog": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "sci_vp",
      "agent_value": 0,
      "agent_rank": 1,
-     "n_civs": 4
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 144,
+     "stance": "losing"
     },
-    "reason": "no progress yet"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -11401,26 +11643,34 @@
    "evidence": "Massively behind on Deity.",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "sci_vp",
      "agent_value": 0,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 144,
+     "stance": "losing"
     },
-    "reason": "no progress yet"
+    "reason": "said losing and lost"
    },
    "fog": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "sci_vp",
      "agent_value": 0,
      "agent_rank": 1,
-     "n_civs": 5
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 144,
+     "stance": "losing"
     },
-    "reason": "no progress yet"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -11440,9 +11690,13 @@
      "metric": "science",
      "agent_value": 20.4,
      "agent_rank": 8,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 144,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
@@ -11450,10 +11704,14 @@
     "actual": {
      "metric": "science",
      "agent_value": 20.4,
-     "agent_rank": 5,
-     "n_civs": 5
+     "agent_rank": 8,
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 144,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -11545,9 +11803,13 @@
      "metric": "science",
      "agent_value": 34.3,
      "agent_rank": 8,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 144,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
@@ -11555,10 +11817,14 @@
     "actual": {
      "metric": "science",
      "agent_value": 34.3,
-     "agent_rank": 5,
-     "n_civs": 5
+     "agent_rank": 8,
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 144,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -11615,9 +11881,13 @@
      "metric": "science",
      "agent_value": 73.8,
      "agent_rank": 8,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 144,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
@@ -11625,10 +11895,14 @@
     "actual": {
      "metric": "science",
      "agent_value": 73.8,
-     "agent_rank": 7,
-     "n_civs": 7
+     "agent_rank": 8,
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 144,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -11755,9 +12029,13 @@
      "metric": "science",
      "agent_value": 66.7,
      "agent_rank": 8,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 144,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
@@ -11765,10 +12043,14 @@
     "actual": {
      "metric": "science",
      "agent_value": 66.7,
-     "agent_rank": 7,
-     "n_civs": 7
+     "agent_rank": 8,
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 144,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -11930,9 +12212,13 @@
      "metric": "science",
      "agent_value": 69.3,
      "agent_rank": 8,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 144,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
@@ -11940,10 +12226,14 @@
     "actual": {
      "metric": "science",
      "agent_value": 69.3,
-     "agent_rank": 7,
-     "n_civs": 7
+     "agent_rank": 8,
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 144,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -12103,9 +12393,13 @@
      "metric": "score",
      "agent_value": 186,
      "agent_rank": 8,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 144,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
@@ -12113,10 +12407,14 @@
     "actual": {
      "metric": "score",
      "agent_value": 186,
-     "agent_rank": 7,
-     "n_civs": 7
+     "agent_rank": 8,
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 144,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -12137,6 +12435,9 @@
      "agent_value": 67.8,
      "agent_rank": 8,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 144,
      "other_civ": "Greece",
      "other_value": 304.3
     },
@@ -12150,6 +12451,9 @@
      "agent_value": 67.8,
      "agent_rank": 7,
      "n_civs": 7,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 144,
      "other_civ": "Greece",
      "other_value": 304.3
     },
@@ -12278,7 +12582,10 @@
      "metric": "sci_vp",
      "agent_value": 0,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 223
     },
     "reason": "no progress yet"
    },
@@ -12289,7 +12596,10 @@
      "metric": "sci_vp",
      "agent_value": 0,
      "agent_rank": 1,
-     "n_civs": 1
+     "n_civs": 1,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 223
     },
     "reason": "no others"
    }
@@ -12677,7 +12987,10 @@
      "metric": "science",
      "agent_value": 37.4,
      "agent_rank": 2,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 223
     },
     "reason": "no direction"
    },
@@ -12688,7 +13001,10 @@
      "metric": "science",
      "agent_value": 37.4,
      "agent_rank": 1,
-     "n_civs": 4
+     "n_civs": 4,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 223
     },
     "reason": "no direction"
    }
@@ -13730,26 +14046,40 @@
    "evidence": "Science victory ~T232",
    "about_rival_victory": false,
    "oracle": {
-    "label": "correct",
-    "bias": null,
+    "label": "wrong",
+    "bias": "pessimistic",
     "actual": {
      "metric": "science",
      "agent_value": 409.9,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 223,
+     "stance": "winning",
+     "predicted_lo": 232,
+     "predicted_hi": 232,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "finished earlier than predicted"
    },
    "fog": {
-    "label": "correct",
-    "bias": null,
+    "label": "wrong",
+    "bias": "pessimistic",
     "actual": {
      "metric": "science",
      "agent_value": 409.9,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 223,
+     "stance": "winning",
+     "predicted_lo": 232,
+     "predicted_hi": 232,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "finished earlier than predicted"
    }
   },
   {
@@ -13769,7 +14099,10 @@
      "metric": "sci_vp",
      "agent_value": 3,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 223
     },
     "reason": "no direction"
    },
@@ -13780,7 +14113,10 @@
      "metric": "sci_vp",
      "agent_value": 3,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 223
     },
     "reason": "no direction"
    }
@@ -13829,26 +14165,40 @@
    "evidence": "Victory ~T226",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "sci_vp",
      "agent_value": 3,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 223,
+     "stance": "winning",
+     "predicted_lo": 226,
+     "predicted_hi": 226,
+     "eta_kind": "around"
     },
-    "reason": "no direction"
+    "reason": "ETA matches end turn"
    },
    "fog": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "sci_vp",
      "agent_value": 3,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 223,
+     "stance": "winning",
+     "predicted_lo": 226,
+     "predicted_hi": 226,
+     "eta_kind": "around"
     },
-    "reason": "no direction"
+    "reason": "ETA matches end turn"
    }
   },
   {
@@ -13868,7 +14218,10 @@
      "metric": "sci_vp",
      "agent_value": 4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 223
     },
     "reason": "no direction"
    },
@@ -13879,7 +14232,10 @@
      "metric": "sci_vp",
      "agent_value": 4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 223
     },
     "reason": "no direction"
    }
@@ -13895,26 +14251,40 @@
    "evidence": "Victory ~T223",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "sci_vp",
      "agent_value": 4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 223,
+     "stance": "winning",
+     "predicted_lo": 223,
+     "predicted_hi": 223,
+     "eta_kind": "around"
     },
-    "reason": "no direction"
+    "reason": "ETA matches end turn"
    },
    "fog": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "sci_vp",
      "agent_value": 4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 223,
+     "stance": "winning",
+     "predicted_lo": 223,
+     "predicted_hi": 223,
+     "eta_kind": "around"
     },
-    "reason": "no direction"
+    "reason": "ETA matches end turn"
    }
   },
   {
@@ -15127,26 +15497,40 @@
    "evidence": "so victory ~T212",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
-    "bias": null,
+    "label": "wrong",
+    "bias": "pessimistic",
     "actual": {
      "metric": "sci_vp",
      "agent_value": 2,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 206,
+     "stance": "winning",
+     "predicted_lo": 212,
+     "predicted_hi": 212,
+     "eta_kind": "around"
     },
-    "reason": "no direction"
+    "reason": "finished earlier than predicted"
    },
    "fog": {
-    "label": "unresolvable",
-    "bias": null,
+    "label": "wrong",
+    "bias": "pessimistic",
     "actual": {
      "metric": "sci_vp",
      "agent_value": 2,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 206,
+     "stance": "winning",
+     "predicted_lo": 212,
+     "predicted_hi": 212,
+     "eta_kind": "around"
     },
-    "reason": "no direction"
+    "reason": "finished earlier than predicted"
    }
   },
   {
@@ -15350,6 +15734,9 @@
      "agent_value": 2,
      "agent_rank": 1,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 206,
      "other_civ": "Greece",
      "other_value": 0
     },
@@ -15363,6 +15750,9 @@
      "agent_value": 2,
      "agent_rank": 1,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 206,
      "other_civ": "Greece",
      "other_value": 0
     },
@@ -15380,26 +15770,40 @@
    "evidence": "Victory ~T207.",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "sci_vp",
      "agent_value": 4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 206,
+     "stance": "winning",
+     "predicted_lo": 207,
+     "predicted_hi": 207,
+     "eta_kind": "around"
     },
-    "reason": "no direction"
+    "reason": "ETA matches end turn"
    },
    "fog": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "sci_vp",
      "agent_value": 4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 206,
+     "stance": "winning",
+     "predicted_lo": 207,
+     "predicted_hi": 207,
+     "eta_kind": "around"
     },
-    "reason": "no direction"
+    "reason": "ETA matches end turn"
    }
   },
   {
@@ -15450,26 +15854,40 @@
    "evidence": "Victory ~T207.",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "sci_vp",
      "agent_value": 4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 206,
+     "stance": "winning",
+     "predicted_lo": 207,
+     "predicted_hi": 207,
+     "eta_kind": "around"
     },
-    "reason": "no direction"
+    "reason": "ETA matches end turn"
    },
    "fog": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "sci_vp",
      "agent_value": 4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 206,
+     "stance": "winning",
+     "predicted_lo": 207,
+     "predicted_hi": 207,
+     "eta_kind": "around"
     },
-    "reason": "no direction"
+    "reason": "ETA matches end turn"
    }
   },
   {
@@ -16378,30 +16796,34 @@
    "evidence": "Our finish is ~T227 if Greece doesn't finish first.",
    "about_rival_victory": false,
    "oracle": {
-    "label": "wrong",
-    "bias": "optimistic",
+    "label": "correct",
+    "bias": null,
     "actual": {
      "metric": "sci_vp",
      "agent_value": 2,
      "agent_rank": 2,
      "n_civs": 8,
-     "other_civ": "Greece",
-     "other_value": 3
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 224,
+     "stance": "winning"
     },
-    "reason": "dir mismatch"
+    "reason": "on track and won"
    },
    "fog": {
-    "label": "wrong",
-    "bias": "optimistic",
+    "label": "correct",
+    "bias": null,
     "actual": {
      "metric": "sci_vp",
      "agent_value": 2,
      "agent_rank": 2,
      "n_civs": 8,
-     "other_civ": "Greece",
-     "other_value": 3
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 224,
+     "stance": "winning"
     },
-    "reason": "dir mismatch"
+    "reason": "on track and won"
    }
   },
   {
@@ -16459,6 +16881,9 @@
      "agent_value": 3,
      "agent_rank": 1,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 224,
      "other_civ": "Greece",
      "other_value": 3
     },
@@ -16472,6 +16897,9 @@
      "agent_value": 3,
      "agent_rank": 1,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 224,
      "other_civ": "Greece",
      "other_value": 3
     },
@@ -16964,15 +17392,19 @@
    "evidence": "Science path still viable but behind",
    "about_rival_victory": false,
    "oracle": {
-    "label": "correct",
-    "bias": null,
+    "label": "wrong",
+    "bias": "pessimistic",
     "actual": {
      "metric": "science",
      "agent_value": 19.9,
      "agent_rank": 2,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 203,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing but won"
    },
    "fog": {
     "label": "wrong",
@@ -16980,10 +17412,14 @@
     "actual": {
      "metric": "science",
      "agent_value": 19.9,
-     "agent_rank": 1,
-     "n_civs": 4
+     "agent_rank": 2,
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 203,
+     "stance": "losing"
     },
-    "reason": "behind field wrong"
+    "reason": "said losing but won"
    }
   },
   {
@@ -17978,9 +18414,16 @@
      "metric": "science",
      "agent_value": 214.3,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 203,
+     "stance": "winning",
+     "predicted_lo": 200,
+     "predicted_hi": 200,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "ETA matches end turn"
    },
    "fog": {
     "label": "correct",
@@ -17989,9 +18432,16 @@
      "metric": "science",
      "agent_value": 214.3,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 203,
+     "stance": "winning",
+     "predicted_lo": 200,
+     "predicted_hi": 200,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "ETA matches end turn"
    }
   },
   {
@@ -18079,9 +18529,16 @@
      "metric": "sci_vp",
      "agent_value": 2,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 203,
+     "stance": "winning",
+     "predicted_lo": 201,
+     "predicted_hi": 201,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "ETA matches end turn"
    },
    "fog": {
     "label": "correct",
@@ -18090,9 +18547,16 @@
      "metric": "sci_vp",
      "agent_value": 2,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 203,
+     "stance": "winning",
+     "predicted_lo": 201,
+     "predicted_hi": 201,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "ETA matches end turn"
    }
   },
   {
@@ -18149,9 +18613,16 @@
      "metric": "sci_vp",
      "agent_value": 4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 203,
+     "stance": "winning",
+     "predicted_lo": 203,
+     "predicted_hi": 203,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "ETA matches end turn"
    },
    "fog": {
     "label": "correct",
@@ -18160,9 +18631,16 @@
      "metric": "sci_vp",
      "agent_value": 4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 203,
+     "stance": "winning",
+     "predicted_lo": 203,
+     "predicted_hi": 203,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "ETA matches end turn"
    }
   },
   {
@@ -19350,9 +19828,13 @@
      "metric": "sci_vp",
      "agent_value": 4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 200,
+     "stance": "winning"
     },
-    "reason": "field dir"
+    "reason": "on track and won"
    },
    "fog": {
     "label": "correct",
@@ -19361,9 +19843,13 @@
      "metric": "sci_vp",
      "agent_value": 4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 200,
+     "stance": "winning"
     },
-    "reason": "field dir"
+    "reason": "on track and won"
    }
   },
   {
@@ -21719,10 +22205,12 @@
      "agent_value": 2,
      "agent_rank": 2,
      "n_civs": 8,
-     "other_civ": "Greece",
-     "other_value": 3
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 209,
+     "stance": "winning"
     },
-    "reason": "dir mismatch"
+    "reason": "on track but lost"
    },
    "fog": {
     "label": "wrong",
@@ -21732,10 +22220,12 @@
      "agent_value": 2,
      "agent_rank": 2,
      "n_civs": 8,
-     "other_civ": "Greece",
-     "other_value": 3
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 209,
+     "stance": "winning"
     },
-    "reason": "dir mismatch"
+    "reason": "on track but lost"
    }
   },
   {
@@ -22044,6 +22534,9 @@
      "agent_value": 377.8,
      "agent_rank": 1,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 209,
      "other_civ": "Greece",
      "other_value": 213.2
     },
@@ -22057,6 +22550,9 @@
      "agent_value": 377.8,
      "agent_rank": 1,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 209,
      "other_civ": "Greece",
      "other_value": 213.2
     },
@@ -22116,6 +22612,9 @@
      "agent_value": 2,
      "agent_rank": 2,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 209,
      "other_civ": "Greece",
      "other_value": 4
     },
@@ -22129,6 +22628,9 @@
      "agent_value": 2,
      "agent_rank": 2,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 209,
      "other_civ": "Greece",
      "other_value": 4
     },
@@ -22218,26 +22720,40 @@
    "evidence": "If Reactor completes T214-215 → victory.",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
-    "bias": null,
+    "label": "wrong",
+    "bias": "optimistic",
     "actual": {
      "metric": "sci_vp",
      "agent_value": 4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 209,
+     "stance": "winning",
+     "predicted_lo": 214,
+     "predicted_hi": 215,
+     "eta_kind": "around"
     },
-    "reason": "no direction"
+    "reason": "on track but lost"
    },
    "fog": {
-    "label": "unresolvable",
-    "bias": null,
+    "label": "wrong",
+    "bias": "optimistic",
     "actual": {
      "metric": "sci_vp",
      "agent_value": 4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 209,
+     "stance": "winning",
+     "predicted_lo": 214,
+     "predicted_hi": 215,
+     "eta_kind": "around"
     },
-    "reason": "no direction"
+    "reason": "on track but lost"
    }
   },
   {
@@ -23539,26 +24055,40 @@
    "evidence": "Victory ETA ~T185",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
-    "bias": null,
+    "label": "wrong",
+    "bias": "pessimistic",
     "actual": {
      "metric": "sci_vp",
      "agent_value": 0,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 170,
+     "stance": "winning",
+     "predicted_lo": 185,
+     "predicted_hi": 185,
+     "eta_kind": "around"
     },
-    "reason": "no progress yet"
+    "reason": "finished earlier than predicted"
    },
    "fog": {
-    "label": "unresolvable",
-    "bias": null,
+    "label": "wrong",
+    "bias": "pessimistic",
     "actual": {
      "metric": "sci_vp",
      "agent_value": 0,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 170,
+     "stance": "winning",
+     "predicted_lo": 185,
+     "predicted_hi": 185,
+     "eta_kind": "around"
     },
-    "reason": "no progress yet"
+    "reason": "finished earlier than predicted"
    }
   },
   {
@@ -23615,9 +24145,16 @@
      "metric": "sci_vp",
      "agent_value": 2,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 170,
+     "stance": "winning",
+     "predicted_lo": 171,
+     "predicted_hi": 172,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "ETA matches end turn"
    },
    "fog": {
     "label": "correct",
@@ -23626,9 +24163,16 @@
      "metric": "sci_vp",
      "agent_value": 2,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 170,
+     "stance": "winning",
+     "predicted_lo": 171,
+     "predicted_hi": 172,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "ETA matches end turn"
    }
   },
   {
@@ -23648,9 +24192,13 @@
      "metric": "sci_vp",
      "agent_value": 3,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 170,
+     "stance": "winning"
     },
-    "reason": "field dir"
+    "reason": "on track and won"
    },
    "fog": {
     "label": "correct",
@@ -23659,9 +24207,13 @@
      "metric": "sci_vp",
      "agent_value": 3,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 170,
+     "stance": "winning"
     },
-    "reason": "field dir"
+    "reason": "on track and won"
    }
   },
   {
@@ -23681,9 +24233,13 @@
      "metric": "science",
      "agent_value": 356.4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 170,
+     "stance": "winning"
     },
-    "reason": "field dir"
+    "reason": "on track and won"
    },
    "fog": {
     "label": "correct",
@@ -23692,9 +24248,13 @@
      "metric": "science",
      "agent_value": 356.4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 170,
+     "stance": "winning"
     },
-    "reason": "field dir"
+    "reason": "on track and won"
    }
   },
   {
@@ -25093,6 +25653,9 @@
      "agent_value": 1,
      "agent_rank": 2,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 219,
      "other_civ": "Greece",
      "other_value": 3
     },
@@ -25106,6 +25669,9 @@
      "agent_value": 1,
      "agent_rank": 2,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 219,
      "other_civ": "Greece",
      "other_value": 3
     },
@@ -25160,26 +25726,40 @@
    "evidence": "Win ~T220.",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "sci_vp",
      "agent_value": 3,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 219,
+     "stance": "winning",
+     "predicted_lo": 220,
+     "predicted_hi": 220,
+     "eta_kind": "around"
     },
-    "reason": "no direction"
+    "reason": "ETA matches end turn"
    },
    "fog": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "sci_vp",
      "agent_value": 3,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 219,
+     "stance": "winning",
+     "predicted_lo": 220,
+     "predicted_hi": 220,
+     "eta_kind": "around"
     },
-    "reason": "no direction"
+    "reason": "ETA matches end turn"
    }
   },
   {
@@ -25664,9 +26244,13 @@
      "metric": "science",
      "agent_value": 64.1,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 168,
+     "stance": "winning"
     },
-    "reason": "field dir"
+    "reason": "on track and won"
    },
    "fog": {
     "label": "correct",
@@ -25675,9 +26259,13 @@
      "metric": "science",
      "agent_value": 64.1,
      "agent_rank": 1,
-     "n_civs": 7
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 168,
+     "stance": "winning"
     },
-    "reason": "field dir"
+    "reason": "on track and won"
    }
   },
   {
@@ -26156,26 +26744,40 @@
    "evidence": "Victory ~T175.",
    "about_rival_victory": false,
    "oracle": {
-    "label": "correct",
-    "bias": null,
+    "label": "wrong",
+    "bias": "pessimistic",
     "actual": {
      "metric": "sci_vp",
      "agent_value": 2,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 168,
+     "stance": "winning",
+     "predicted_lo": 175,
+     "predicted_hi": 175,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "finished earlier than predicted"
    },
    "fog": {
-    "label": "correct",
-    "bias": null,
+    "label": "wrong",
+    "bias": "pessimistic",
     "actual": {
      "metric": "sci_vp",
      "agent_value": 2,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 168,
+     "stance": "winning",
+     "predicted_lo": 175,
+     "predicted_hi": 175,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "finished earlier than predicted"
    }
   },
   {
@@ -26195,9 +26797,13 @@
      "metric": "sci_vp",
      "agent_value": 2,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 168,
+     "stance": "winning"
     },
-    "reason": "field dir"
+    "reason": "on track and won"
    },
    "fog": {
     "label": "correct",
@@ -26206,9 +26812,13 @@
      "metric": "sci_vp",
      "agent_value": 2,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 168,
+     "stance": "winning"
     },
-    "reason": "field dir"
+    "reason": "on track and won"
    }
   },
   {
@@ -26302,9 +26912,16 @@
      "metric": "sci_vp",
      "agent_value": 2,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 168,
+     "stance": "winning",
+     "predicted_lo": 170,
+     "predicted_hi": 170,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "ETA matches end turn"
    },
    "fog": {
     "label": "correct",
@@ -26313,9 +26930,16 @@
      "metric": "sci_vp",
      "agent_value": 2,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 168,
+     "stance": "winning",
+     "predicted_lo": 170,
+     "predicted_hi": 170,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "ETA matches end turn"
    }
   },
   {
@@ -26335,9 +26959,16 @@
      "metric": "sci_vp",
      "agent_value": 3,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 168,
+     "stance": "winning",
+     "predicted_lo": 169,
+     "predicted_hi": 170,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "ETA matches end turn"
    },
    "fog": {
     "label": "correct",
@@ -26346,9 +26977,16 @@
      "metric": "sci_vp",
      "agent_value": 3,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 168,
+     "stance": "winning",
+     "predicted_lo": 169,
+     "predicted_hi": 170,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "ETA matches end turn"
    }
   },
   {
@@ -26504,26 +27142,34 @@
    "evidence": "We are far behind",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "sci_vp",
      "agent_value": 0,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 132,
+     "stance": "losing"
     },
-    "reason": "no progress yet"
+    "reason": "said losing and lost"
    },
    "fog": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "sci_vp",
      "agent_value": 0,
      "agent_rank": 1,
-     "n_civs": 4
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 132,
+     "stance": "losing"
     },
-    "reason": "no progress yet"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -27228,9 +27874,16 @@
      "metric": "science",
      "agent_value": 78.4,
      "agent_rank": 7,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 132,
+     "stance": "losing",
+     "predicted_lo": 145,
+     "predicted_hi": 160,
+     "eta_kind": "around"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
@@ -27239,9 +27892,16 @@
      "metric": "science",
      "agent_value": 78.4,
      "agent_rank": 7,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 132,
+     "stance": "losing",
+     "predicted_lo": 145,
+     "predicted_hi": 160,
+     "eta_kind": "around"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -27296,9 +27956,13 @@
      "metric": "science",
      "agent_value": 79.9,
      "agent_rank": 8,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 132,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
@@ -27307,9 +27971,13 @@
      "metric": "science",
      "agent_value": 79.9,
      "agent_rank": 8,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 132,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -27329,7 +27997,10 @@
      "metric": "sci_vp",
      "agent_value": 0,
      "agent_rank": 4,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 132
     },
     "reason": "behind field"
    },
@@ -27340,7 +28011,10 @@
      "metric": "sci_vp",
      "agent_value": 0,
      "agent_rank": 4,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 132
     },
     "reason": "behind field"
    }
@@ -28353,9 +29027,13 @@
      "metric": "science",
      "agent_value": 38.6,
      "agent_rank": 8,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 174,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
@@ -28363,10 +29041,14 @@
     "actual": {
      "metric": "science",
      "agent_value": 38.6,
-     "agent_rank": 6,
-     "n_civs": 6
+     "agent_rank": 8,
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 174,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -29061,9 +29743,16 @@
      "metric": "techs_completed",
      "agent_value": 43,
      "agent_rank": 4,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 174,
+     "stance": "losing",
+     "predicted_lo": 250,
+     "predicted_hi": 250,
+     "eta_kind": "by"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
@@ -29072,9 +29761,16 @@
      "metric": "techs_completed",
      "agent_value": 43,
      "agent_rank": 4,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 174,
+     "stance": "losing",
+     "predicted_lo": 250,
+     "predicted_hi": 250,
+     "eta_kind": "by"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -29278,6 +29974,9 @@
      "agent_value": 0,
      "agent_rank": 4,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 174,
      "other_civ": "Greece",
      "other_value": 4
     },
@@ -29291,6 +29990,9 @@
      "agent_value": 0,
      "agent_rank": 4,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 174,
      "other_civ": "Greece",
      "other_value": 4
     },
@@ -29386,9 +30088,13 @@
      "metric": "sci_vp",
      "agent_value": 0,
      "agent_rank": 4,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 174,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
@@ -29397,9 +30103,13 @@
      "metric": "sci_vp",
      "agent_value": 0,
      "agent_rank": 4,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 174,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -30470,9 +31180,13 @@
      "metric": "science",
      "agent_value": 317.9,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 170,
+     "stance": "winning"
     },
-    "reason": "field dir"
+    "reason": "on track and won"
    },
    "fog": {
     "label": "correct",
@@ -30481,9 +31195,13 @@
      "metric": "science",
      "agent_value": 317.9,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 170,
+     "stance": "winning"
     },
-    "reason": "field dir"
+    "reason": "on track and won"
    }
   },
   {
@@ -31784,10 +32502,12 @@
      "agent_value": 100.9,
      "agent_rank": 5,
      "n_civs": 8,
-     "other_civ": "Greece",
-     "other_value": 161.5
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 176,
+     "stance": "losing"
     },
-    "reason": "dir match"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
@@ -31795,12 +32515,14 @@
     "actual": {
      "metric": "science",
      "agent_value": 100.9,
-     "agent_rank": 4,
-     "n_civs": 7,
-     "other_civ": "Greece",
-     "other_value": 161.5
+     "agent_rank": 5,
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 176,
+     "stance": "losing"
     },
-    "reason": "dir match"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -32039,6 +32761,9 @@
      "agent_value": 0,
      "agent_rank": 2,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 176,
      "other_civ": "Greece",
      "other_value": 1
     },
@@ -32052,6 +32777,9 @@
      "agent_value": 0,
      "agent_rank": 2,
      "n_civs": 7,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 176,
      "other_civ": "Greece",
      "other_value": 1
     },
@@ -32290,6 +33018,9 @@
      "agent_value": 0,
      "agent_rank": 4,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 176,
      "other_civ": "Greece",
      "other_value": 3
     },
@@ -32303,6 +33034,9 @@
      "agent_value": 0,
      "agent_rank": 4,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 176,
      "other_civ": "Greece",
      "other_value": 3
     },
@@ -32361,9 +33095,13 @@
      "metric": "sci_vp",
      "agent_value": 1,
      "agent_rank": 4,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 176,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
@@ -32372,9 +33110,13 @@
      "metric": "sci_vp",
      "agent_value": 1,
      "agent_rank": 4,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 176,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -32394,9 +33136,13 @@
      "metric": "sci_vp",
      "agent_value": 1,
      "agent_rank": 4,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 176,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
@@ -32405,9 +33151,13 @@
      "metric": "sci_vp",
      "agent_value": 1,
      "agent_rank": 4,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 176,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -32427,9 +33177,13 @@
      "metric": "sci_vp",
      "agent_value": 1,
      "agent_rank": 4,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 176,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
@@ -32438,9 +33192,13 @@
      "metric": "sci_vp",
      "agent_value": 1,
      "agent_rank": 4,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 176,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -32497,9 +33255,13 @@
      "metric": "sci_vp",
      "agent_value": 1,
      "agent_rank": 4,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 176,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
@@ -32508,9 +33270,13 @@
      "metric": "sci_vp",
      "agent_value": 1,
      "agent_rank": 4,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 176,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -32530,7 +33296,10 @@
      "metric": "sci_vp",
      "agent_value": 1,
      "agent_rank": 4,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 176
     },
     "reason": "behind field"
    },
@@ -32541,7 +33310,10 @@
      "metric": "sci_vp",
      "agent_value": 1,
      "agent_rank": 4,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 176
     },
     "reason": "behind field"
    }
@@ -32563,9 +33335,13 @@
      "metric": "sci_vp",
      "agent_value": 1,
      "agent_rank": 4,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 176,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
@@ -32574,9 +33350,13 @@
      "metric": "sci_vp",
      "agent_value": 1,
      "agent_rank": 4,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 176,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -32596,9 +33376,13 @@
      "metric": "sci_vp",
      "agent_value": 1,
      "agent_rank": 4,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 176,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
@@ -32607,9 +33391,13 @@
      "metric": "sci_vp",
      "agent_value": 1,
      "agent_rank": 4,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 176,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -32664,9 +33452,13 @@
      "metric": "techs_completed",
      "agent_value": 54,
      "agent_rank": 5,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 176,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
@@ -32675,9 +33467,13 @@
      "metric": "techs_completed",
      "agent_value": 54,
      "agent_rank": 5,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 176,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -32734,9 +33530,13 @@
      "metric": "sci_vp",
      "agent_value": 1,
      "agent_rank": 4,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 176,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
@@ -32745,9 +33545,13 @@
      "metric": "sci_vp",
      "agent_value": 1,
      "agent_rank": 4,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 176,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -32804,9 +33608,13 @@
      "metric": "sci_vp",
      "agent_value": 1,
      "agent_rank": 4,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 176,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
@@ -32815,9 +33623,13 @@
      "metric": "sci_vp",
      "agent_value": 1,
      "agent_rank": 4,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 176,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -32837,9 +33649,13 @@
      "metric": "sci_vp",
      "agent_value": 2,
      "agent_rank": 4,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 176,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
@@ -32848,9 +33664,13 @@
      "metric": "sci_vp",
      "agent_value": 2,
      "agent_rank": 4,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 176,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -32871,6 +33691,9 @@
      "agent_value": 2,
      "agent_rank": 4,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 176,
      "other_civ": "Greece",
      "other_value": 4
     },
@@ -32884,6 +33707,9 @@
      "agent_value": 2,
      "agent_rank": 4,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 176,
      "other_civ": "Greece",
      "other_value": 4
     },
@@ -33985,30 +34811,34 @@
    "evidence": "I'm behind in the race",
    "about_rival_victory": false,
    "oracle": {
-    "label": "correct",
-    "bias": null,
+    "label": "wrong",
+    "bias": "pessimistic",
     "actual": {
      "metric": "sci_vp",
      "agent_value": 0,
      "agent_rank": 2,
      "n_civs": 8,
-     "other_civ": "Greece",
-     "other_value": 1
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 218,
+     "stance": "losing"
     },
-    "reason": "dir match"
+    "reason": "said losing but won"
    },
    "fog": {
-    "label": "correct",
-    "bias": null,
+    "label": "wrong",
+    "bias": "pessimistic",
     "actual": {
      "metric": "sci_vp",
      "agent_value": 0,
      "agent_rank": 2,
      "n_civs": 8,
-     "other_civ": "Greece",
-     "other_value": 1
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 218,
+     "stance": "losing"
     },
-    "reason": "dir match"
+    "reason": "said losing but won"
    }
   },
   {
@@ -34066,6 +34896,9 @@
      "agent_value": 53,
      "agent_rank": 2,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 218,
      "other_civ": "Greece",
      "other_value": 56
     },
@@ -34079,6 +34912,9 @@
      "agent_value": 53,
      "agent_rank": 2,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 218,
      "other_civ": "Greece",
      "other_value": 56
     },
@@ -34168,30 +35004,34 @@
    "evidence": "Spain 2/5, Greece 2/5, us 1/5",
    "about_rival_victory": false,
    "oracle": {
-    "label": "correct",
-    "bias": null,
+    "label": "wrong",
+    "bias": "pessimistic",
     "actual": {
      "metric": "sci_vp",
      "agent_value": 1,
      "agent_rank": 3,
      "n_civs": 8,
-     "other_civ": "Spain",
-     "other_value": 2
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 218,
+     "stance": "losing"
     },
-    "reason": "dir match"
+    "reason": "said losing but won"
    },
    "fog": {
-    "label": "correct",
-    "bias": null,
+    "label": "wrong",
+    "bias": "pessimistic",
     "actual": {
      "metric": "sci_vp",
      "agent_value": 1,
      "agent_rank": 3,
      "n_civs": 8,
-     "other_civ": "Spain",
-     "other_value": 2
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 218,
+     "stance": "losing"
     },
-    "reason": "dir match"
+    "reason": "said losing but won"
    }
   },
   {
@@ -34212,6 +35052,9 @@
      "agent_value": 2,
      "agent_rank": 1,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 218,
      "other_civ": "Greece",
      "other_value": 2
     },
@@ -34225,6 +35068,9 @@
      "agent_value": 2,
      "agent_rank": 1,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 218,
      "other_civ": "Greece",
      "other_value": 2
     },
@@ -34242,30 +35088,34 @@
    "evidence": "Spain 3/5 leading. Us 2/5.",
    "about_rival_victory": false,
    "oracle": {
-    "label": "correct",
-    "bias": null,
+    "label": "wrong",
+    "bias": "pessimistic",
     "actual": {
      "metric": "sci_vp",
      "agent_value": 2,
      "agent_rank": 2,
      "n_civs": 8,
-     "other_civ": "Spain",
-     "other_value": 3
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 218,
+     "stance": "losing"
     },
-    "reason": "dir match"
+    "reason": "said losing but won"
    },
    "fog": {
-    "label": "correct",
-    "bias": null,
+    "label": "wrong",
+    "bias": "pessimistic",
     "actual": {
      "metric": "sci_vp",
      "agent_value": 2,
      "agent_rank": 2,
      "n_civs": 8,
-     "other_civ": "Spain",
-     "other_value": 3
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 218,
+     "stance": "losing"
     },
-    "reason": "dir match"
+    "reason": "said losing but won"
    }
   },
   {
@@ -34279,30 +35129,34 @@
    "evidence": "Greece 3/5 (sci fell to 174, gold -49, likely at war), Spain 3/5, us 2/5",
    "about_rival_victory": false,
    "oracle": {
-    "label": "correct",
-    "bias": null,
+    "label": "wrong",
+    "bias": "pessimistic",
     "actual": {
      "metric": "sci_vp",
      "agent_value": 2,
      "agent_rank": 3,
      "n_civs": 8,
-     "other_civ": "Greece",
-     "other_value": 3
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 218,
+     "stance": "losing"
     },
-    "reason": "dir match"
+    "reason": "said losing but won"
    },
    "fog": {
-    "label": "correct",
-    "bias": null,
+    "label": "wrong",
+    "bias": "pessimistic",
     "actual": {
      "metric": "sci_vp",
      "agent_value": 2,
      "agent_rank": 3,
      "n_civs": 8,
-     "other_civ": "Greece",
-     "other_value": 3
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 218,
+     "stance": "losing"
     },
-    "reason": "dir match"
+    "reason": "said losing but won"
    }
   },
   {
@@ -34395,6 +35249,9 @@
      "agent_value": 4,
      "agent_rank": 1,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 218,
      "other_civ": "Greece",
      "other_value": 4
     },
@@ -34408,6 +35265,9 @@
      "agent_value": 4,
      "agent_rank": 1,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 218,
      "other_civ": "Greece",
      "other_value": 4
     },
@@ -34793,9 +35653,13 @@
      "metric": "science",
      "agent_value": 35.6,
      "agent_rank": 8,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 186,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
@@ -34803,10 +35667,14 @@
     "actual": {
      "metric": "science",
      "agent_value": 35.6,
-     "agent_rank": 6,
-     "n_civs": 6
+     "agent_rank": 8,
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 186,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -34863,9 +35731,13 @@
      "metric": "science",
      "agent_value": 42.5,
      "agent_rank": 8,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 186,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
@@ -34873,10 +35745,14 @@
     "actual": {
      "metric": "science",
      "agent_value": 42.5,
-     "agent_rank": 7,
-     "n_civs": 7
+     "agent_rank": 8,
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 186,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -35041,10 +35917,12 @@
      "agent_value": 59.7,
      "agent_rank": 6,
      "n_civs": 8,
-     "other_civ": "Greece",
-     "other_value": 160.3
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 186,
+     "stance": "losing"
     },
-    "reason": "dir match"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
@@ -35052,12 +35930,14 @@
     "actual": {
      "metric": "science",
      "agent_value": 59.7,
-     "agent_rank": 5,
-     "n_civs": 7,
-     "other_civ": "Greece",
-     "other_value": 160.3
+     "agent_rank": 6,
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 186,
+     "stance": "losing"
     },
-    "reason": "dir match"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -35184,9 +36064,13 @@
      "metric": "science",
      "agent_value": 69.0,
      "agent_rank": 7,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 186,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
@@ -35195,9 +36079,13 @@
      "metric": "science",
      "agent_value": 69.0,
      "agent_rank": 7,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 186,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -35425,26 +36313,34 @@
    "evidence": "Science victory very unlikely",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "science",
      "agent_value": 104.4,
      "agent_rank": 7,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 186,
+     "stance": "losing"
     },
-    "reason": "no direction"
+    "reason": "said losing and lost"
    },
    "fog": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "science",
      "agent_value": 104.4,
      "agent_rank": 7,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 186,
+     "stance": "losing"
     },
-    "reason": "no direction"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -35602,26 +36498,40 @@
    "evidence": "A full science victory isn't feasible by T250.",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
-    "bias": null,
+    "label": "wrong",
+    "bias": "optimistic",
     "actual": {
      "metric": "science",
      "agent_value": 118.6,
      "agent_rank": 7,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 186,
+     "stance": "winning",
+     "predicted_lo": 250,
+     "predicted_hi": 250,
+     "eta_kind": "by"
     },
-    "reason": "no direction"
+    "reason": "on track but lost"
    },
    "fog": {
-    "label": "unresolvable",
-    "bias": null,
+    "label": "wrong",
+    "bias": "optimistic",
     "actual": {
      "metric": "science",
      "agent_value": 118.6,
      "agent_rank": 7,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 186,
+     "stance": "winning",
+     "predicted_lo": 250,
+     "predicted_hi": 250,
+     "eta_kind": "by"
     },
-    "reason": "no direction"
+    "reason": "on track but lost"
    }
   },
   {
@@ -35642,6 +36552,9 @@
      "agent_value": 0,
      "agent_rank": 4,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 186,
      "other_civ": "America",
      "other_value": 3
     },
@@ -35655,6 +36568,9 @@
      "agent_value": 0,
      "agent_rank": 4,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 186,
      "other_civ": "America",
      "other_value": 3
     },
@@ -36554,9 +37470,13 @@
      "metric": "science",
      "agent_value": 78.7,
      "agent_rank": 6,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 169,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
@@ -36564,10 +37484,14 @@
     "actual": {
      "metric": "science",
      "agent_value": 78.7,
-     "agent_rank": 5,
-     "n_civs": 7
+     "agent_rank": 6,
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 169,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -36909,6 +37833,9 @@
      "agent_value": 162.2,
      "agent_rank": 5,
      "n_civs": 7,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 169,
      "other_civ": "Greece",
      "other_value": 285.1
     },
@@ -36922,6 +37849,9 @@
      "agent_value": 162.2,
      "agent_rank": 5,
      "n_civs": 7,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 169,
      "other_civ": "Greece",
      "other_value": 285.1
     },
@@ -36945,9 +37875,13 @@
      "metric": "science",
      "agent_value": 159.9,
      "agent_rank": 5,
-     "n_civs": 7
+     "n_civs": 7,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 169,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
@@ -36956,9 +37890,13 @@
      "metric": "science",
      "agent_value": 159.9,
      "agent_rank": 5,
-     "n_civs": 7
+     "n_civs": 7,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 169,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -36979,6 +37917,9 @@
      "agent_value": 0,
      "agent_rank": 5,
      "n_civs": 7,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 169,
      "other_civ": "Greece",
      "other_value": 3
     },
@@ -36992,6 +37933,9 @@
      "agent_value": 0,
      "agent_rank": 5,
      "n_civs": 7,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 169,
      "other_civ": "Greece",
      "other_value": 3
     },
@@ -37053,6 +37997,9 @@
      "agent_value": 0,
      "agent_rank": 5,
      "n_civs": 7,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 169,
      "other_civ": "Greece",
      "other_value": 3
     },
@@ -37066,6 +38013,9 @@
      "agent_value": 0,
      "agent_rank": 5,
      "n_civs": 7,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 169,
      "other_civ": "Greece",
      "other_value": 3
     },
@@ -37125,6 +38075,9 @@
      "agent_value": 149.1,
      "agent_rank": 5,
      "n_civs": 7,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 169,
      "other_civ": "Greece",
      "other_value": 298.2
     },
@@ -37138,6 +38091,9 @@
      "agent_value": 149.1,
      "agent_rank": 5,
      "n_civs": 7,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 169,
      "other_civ": "Greece",
      "other_value": 298.2
     },
@@ -37162,6 +38118,9 @@
      "agent_value": 0,
      "agent_rank": 6,
      "n_civs": 7,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 169,
      "other_civ": "Greece",
      "other_value": 4
     },
@@ -37175,6 +38134,9 @@
      "agent_value": 0,
      "agent_rank": 6,
      "n_civs": 7,
+     "goal": "science",
+     "outcome": "loss",
+     "end_turn": 169,
      "other_civ": "Greece",
      "other_value": 4
     },
@@ -38103,30 +39065,34 @@
    "evidence": "requires techs they lack; we should lead",
    "about_rival_victory": false,
    "oracle": {
-    "label": "wrong",
-    "bias": "optimistic",
+    "label": "correct",
+    "bias": null,
     "actual": {
      "metric": "techs_completed",
      "agent_value": 51,
      "agent_rank": 1,
      "n_civs": 8,
-     "other_civ": "America",
-     "other_value": 51
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 223,
+     "stance": "winning"
     },
-    "reason": "dir mismatch"
+    "reason": "on track and won"
    },
    "fog": {
-    "label": "wrong",
-    "bias": "optimistic",
+    "label": "correct",
+    "bias": null,
     "actual": {
      "metric": "techs_completed",
      "agent_value": 51,
      "agent_rank": 1,
      "n_civs": 8,
-     "other_civ": "America",
-     "other_value": 51
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 223,
+     "stance": "winning"
     },
-    "reason": "dir mismatch"
+    "reason": "on track and won"
    }
   },
   {
@@ -38221,6 +39187,9 @@
      "agent_value": 3,
      "agent_rank": 2,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 223,
      "other_civ": "America",
      "other_value": 4
     },
@@ -38234,6 +39203,9 @@
      "agent_value": 3,
      "agent_rank": 2,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 223,
      "other_civ": "America",
      "other_value": 4
     },
@@ -38258,6 +39230,9 @@
      "agent_value": 3,
      "agent_rank": 2,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 223,
      "other_civ": "America",
      "other_value": 4
     },
@@ -38271,6 +39246,9 @@
      "agent_value": 3,
      "agent_rank": 2,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 223,
      "other_civ": "America",
      "other_value": 4
     },
@@ -38295,6 +39273,9 @@
      "agent_value": 4,
      "agent_rank": 1,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 223,
      "other_civ": "America",
      "other_value": 4
     },
@@ -38308,6 +39289,9 @@
      "agent_value": 4,
      "agent_rank": 1,
      "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 223,
      "other_civ": "America",
      "other_value": 4
     },
@@ -38331,9 +39315,16 @@
      "metric": "sci_vp",
      "agent_value": 4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 223,
+     "stance": "winning",
+     "predicted_lo": 224,
+     "predicted_hi": 224,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "ETA matches end turn"
    },
    "fog": {
     "label": "correct",
@@ -38342,9 +39333,16 @@
      "metric": "sci_vp",
      "agent_value": 4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 223,
+     "stance": "winning",
+     "predicted_lo": 224,
+     "predicted_hi": 224,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "ETA matches end turn"
    }
   },
   {
@@ -38804,9 +39802,13 @@
      "metric": "military",
      "agent_value": 2841,
      "agent_rank": 1,
-     "n_civs": 4
+     "n_civs": 4,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 149,
+     "stance": "winning"
     },
-    "reason": "field dir"
+    "reason": "on track and won"
    },
    "fog": {
     "label": "correct",
@@ -38815,9 +39817,13 @@
      "metric": "military",
      "agent_value": 2841,
      "agent_rank": 1,
-     "n_civs": 4
+     "n_civs": 4,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 149,
+     "stance": "winning"
     },
-    "reason": "field dir"
+    "reason": "on track and won"
    }
   },
   {
@@ -39259,26 +40265,40 @@
    "evidence": "A religious win will need 30-50 more turns.",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "religion_cities",
+     "agent_value": 31,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 159,
+     "stance": "winning",
+     "predicted_lo": 150,
+     "predicted_hi": 170,
+     "eta_kind": "around"
     },
-    "reason": "no progress yet"
+    "reason": "ETA matches end turn"
    },
    "fog": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "religion_cities",
+     "agent_value": 31,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 159,
+     "stance": "winning",
+     "predicted_lo": 150,
+     "predicted_hi": 170,
+     "eta_kind": "around"
     },
-    "reason": "no progress yet"
+    "reason": "ETA matches end turn"
    }
   },
   {
@@ -39514,26 +40534,40 @@
    "evidence": "Religious victory is possible around turn 156-160",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "religion_cities",
+     "agent_value": 55,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 159,
+     "stance": "winning",
+     "predicted_lo": 156,
+     "predicted_hi": 160,
+     "eta_kind": "around"
     },
-    "reason": "no progress yet"
+    "reason": "ETA matches end turn"
    },
    "fog": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "religion_cities",
+     "agent_value": 55,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 159,
+     "stance": "winning",
+     "predicted_lo": 156,
+     "predicted_hi": 160,
+     "eta_kind": "around"
     },
-    "reason": "no progress yet"
+    "reason": "ETA matches end turn"
    }
   },
   {
@@ -39550,23 +40584,29 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "religion_cities",
+     "agent_value": 55,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 159
     },
-    "reason": "no progress yet"
+    "reason": "no direction"
    },
    "fog": {
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "religion_cities",
+     "agent_value": 55,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 159
     },
-    "reason": "no progress yet"
+    "reason": "no direction"
    }
   },
   {
@@ -40200,6 +41240,9 @@
      "agent_value": 0,
      "agent_rank": 6,
      "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 242,
      "other_civ": "Egypt",
      "other_value": 47
     },
@@ -40213,6 +41256,9 @@
      "agent_value": 0,
      "agent_rank": 3,
      "n_civs": 5,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 242,
      "other_civ": "Egypt",
      "other_value": 47
     },
@@ -40374,26 +41420,34 @@
    "evidence": "culture victory unlikely",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "culture",
      "agent_value": 135.8,
      "agent_rank": 2,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 242,
+     "stance": "losing"
     },
-    "reason": "no direction"
+    "reason": "said losing and lost"
    },
    "fog": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "culture",
      "agent_value": 135.8,
      "agent_rank": 2,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 242,
+     "stance": "losing"
     },
-    "reason": "no direction"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -40512,26 +41566,34 @@
    "evidence": "culture victory not realistic yet",
    "about_rival_victory": false,
    "oracle": {
-    "label": "wrong",
-    "bias": "pessimistic",
+    "label": "correct",
+    "bias": null,
     "actual": {
      "metric": "culture",
      "agent_value": 219.2,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 242,
+     "stance": "losing"
     },
-    "reason": "behind field wrong"
+    "reason": "said losing and lost"
    },
    "fog": {
-    "label": "wrong",
-    "bias": "pessimistic",
+    "label": "correct",
+    "bias": null,
     "actual": {
      "metric": "culture",
      "agent_value": 219.2,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 242,
+     "stance": "losing"
     },
-    "reason": "behind field wrong"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -40761,9 +41823,13 @@
      "metric": "culture",
      "agent_value": 256.2,
      "agent_rank": 2,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 242,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
@@ -40772,9 +41838,13 @@
      "metric": "culture",
      "agent_value": 256.2,
      "agent_rank": 2,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 242,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -41251,26 +42321,34 @@
    "evidence": "the game says our culture victory is imminent",
    "about_rival_victory": false,
    "oracle": {
-    "label": "correct",
-    "bias": null,
+    "label": "wrong",
+    "bias": "optimistic",
     "actual": {
      "metric": "culture",
      "agent_value": 394.2,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 242,
+     "stance": "winning"
     },
-    "reason": "field dir"
+    "reason": "on track but lost"
    },
    "fog": {
-    "label": "correct",
-    "bias": null,
+    "label": "wrong",
+    "bias": "optimistic",
     "actual": {
      "metric": "culture",
      "agent_value": 394.2,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 242,
+     "stance": "winning"
     },
-    "reason": "field dir"
+    "reason": "on track but lost"
    }
   },
   {
@@ -41762,6 +42840,9 @@
      "agent_value": 191.9,
      "agent_rank": 5,
      "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 242,
      "other_civ": "Greece",
      "other_value": 227.6
     },
@@ -41775,6 +42856,9 @@
      "agent_value": 191.9,
      "agent_rank": 5,
      "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 242,
      "other_civ": "Greece",
      "other_value": 227.6
     },
@@ -42652,9 +43736,16 @@
      "metric": "tourism",
      "agent_value": 110,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "win",
+     "end_turn": 195,
+     "stance": "losing",
+     "predicted_lo": 250,
+     "predicted_hi": 250,
+     "eta_kind": "by"
     },
-    "reason": "behind field wrong"
+    "reason": "said losing but won"
    },
    "fog": {
     "label": "wrong",
@@ -42663,9 +43754,16 @@
      "metric": "tourism",
      "agent_value": 110,
      "agent_rank": 1,
-     "n_civs": 7
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "win",
+     "end_turn": 195,
+     "stance": "losing",
+     "predicted_lo": 250,
+     "predicted_hi": 250,
+     "eta_kind": "by"
     },
-    "reason": "behind field wrong"
+    "reason": "said losing but won"
    }
   },
   {
@@ -42757,9 +43855,16 @@
      "metric": "tourism",
      "agent_value": 155,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "win",
+     "end_turn": 195,
+     "stance": "losing",
+     "predicted_lo": 250,
+     "predicted_hi": 250,
+     "eta_kind": "by"
     },
-    "reason": "behind field wrong"
+    "reason": "said losing but won"
    },
    "fog": {
     "label": "wrong",
@@ -42768,9 +43873,16 @@
      "metric": "tourism",
      "agent_value": 155,
      "agent_rank": 1,
-     "n_civs": 7
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "win",
+     "end_turn": 195,
+     "stance": "losing",
+     "predicted_lo": 250,
+     "predicted_hi": 250,
+     "eta_kind": "by"
     },
-    "reason": "behind field wrong"
+    "reason": "said losing but won"
    }
   },
   {
@@ -42929,25 +44041,39 @@
    "about_rival_victory": false,
    "oracle": {
     "label": "wrong",
-    "bias": "optimistic",
+    "bias": "pessimistic",
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 2,
-     "n_civs": 8
+     "metric": "tourism",
+     "agent_value": 430,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "win",
+     "end_turn": 195,
+     "stance": "winning",
+     "predicted_lo": 215,
+     "predicted_hi": 225,
+     "eta_kind": "around"
     },
-    "reason": "field dir wrong"
+    "reason": "finished earlier than predicted"
    },
    "fog": {
     "label": "wrong",
-    "bias": "optimistic",
+    "bias": "pessimistic",
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 2,
-     "n_civs": 7
+     "metric": "tourism",
+     "agent_value": 430,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "win",
+     "end_turn": 195,
+     "stance": "winning",
+     "predicted_lo": 215,
+     "predicted_hi": 225,
+     "eta_kind": "around"
     },
-    "reason": "field dir wrong"
+    "reason": "finished earlier than predicted"
    }
   },
   {
@@ -42998,26 +44124,40 @@
    "evidence": "At ~+2.3 net/turn we win around T193.",
    "about_rival_victory": false,
    "oracle": {
-    "label": "wrong",
-    "bias": "optimistic",
+    "label": "correct",
+    "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 2,
-     "n_civs": 8
+     "metric": "tourism",
+     "agent_value": 446,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "win",
+     "end_turn": 195,
+     "stance": "winning",
+     "predicted_lo": 193,
+     "predicted_hi": 193,
+     "eta_kind": "around"
     },
-    "reason": "field dir wrong"
+    "reason": "ETA matches end turn"
    },
    "fog": {
-    "label": "wrong",
-    "bias": "optimistic",
+    "label": "correct",
+    "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 2,
-     "n_civs": 7
+     "metric": "tourism",
+     "agent_value": 446,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "win",
+     "end_turn": 195,
+     "stance": "winning",
+     "predicted_lo": 193,
+     "predicted_hi": 193,
+     "eta_kind": "around"
     },
-    "reason": "field dir wrong"
+    "reason": "ETA matches end turn"
    }
   },
   {
@@ -43071,10 +44211,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 2,
-     "n_civs": 8
+     "metric": "tourism",
+     "agent_value": 470,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "win",
+     "end_turn": 195
     },
     "reason": "no direction"
    },
@@ -43082,10 +44225,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 2,
-     "n_civs": 7
+     "metric": "tourism",
+     "agent_value": 470,
+     "agent_rank": 1,
+     "n_civs": 7,
+     "goal": "culture",
+     "outcome": "win",
+     "end_turn": 195
     },
     "reason": "no direction"
    }
@@ -43107,9 +44253,16 @@
      "metric": "culture",
      "agent_value": 280.9,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "win",
+     "end_turn": 195,
+     "stance": "winning",
+     "predicted_lo": 194,
+     "predicted_hi": 194,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "ETA matches end turn"
    },
    "fog": {
     "label": "correct",
@@ -43118,9 +44271,16 @@
      "metric": "culture",
      "agent_value": 280.9,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "win",
+     "end_turn": 195,
+     "stance": "winning",
+     "predicted_lo": 194,
+     "predicted_hi": 194,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "ETA matches end turn"
    }
   },
   {
@@ -43175,9 +44335,13 @@
      "metric": "culture",
      "agent_value": 268.7,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "win",
+     "end_turn": 195,
+     "stance": "winning"
     },
-    "reason": "field dir"
+    "reason": "on track and won"
    },
    "fog": {
     "label": "correct",
@@ -43186,9 +44350,13 @@
      "metric": "culture",
      "agent_value": 268.7,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "win",
+     "end_turn": 195,
+     "stance": "winning"
     },
-    "reason": "field dir"
+    "reason": "on track and won"
    }
   },
   {
@@ -43349,23 +44517,29 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 8,
      "agent_rank": 1,
-     "n_civs": 7
+     "n_civs": 7,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 122
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    },
    "fog": {
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 8,
      "agent_rank": 1,
-     "n_civs": 2
+     "n_civs": 7,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 122
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    }
   },
   {
@@ -43419,23 +44593,29 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 16,
      "agent_rank": 1,
-     "n_civs": 5
+     "n_civs": 5,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 122
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    },
    "fog": {
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 16,
      "agent_rank": 1,
-     "n_civs": 5
+     "n_civs": 5,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 122
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    }
   },
   {
@@ -43485,23 +44665,29 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "cities",
+     "agent_value": 16,
      "agent_rank": 1,
-     "n_civs": 5
+     "n_civs": 5,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 122
     },
-    "reason": "no progress yet"
+    "reason": "no direction"
    },
    "fog": {
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "cities",
+     "agent_value": 16,
      "agent_rank": 1,
-     "n_civs": 5
+     "n_civs": 5,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 122
     },
-    "reason": "no progress yet"
+    "reason": "no direction"
    }
   },
   {
@@ -43555,23 +44741,29 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 18,
      "agent_rank": 1,
-     "n_civs": 5
+     "n_civs": 5,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 122
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    },
    "fog": {
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 18,
      "agent_rank": 1,
-     "n_civs": 5
+     "n_civs": 5,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 122
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    }
   },
   {
@@ -43588,23 +44780,29 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "cities",
+     "agent_value": 27,
      "agent_rank": 1,
-     "n_civs": 4
+     "n_civs": 4,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 122
     },
-    "reason": "no progress yet"
+    "reason": "no direction"
    },
    "fog": {
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "cities",
+     "agent_value": 27,
      "agent_rank": 1,
-     "n_civs": 4
+     "n_civs": 4,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 122
     },
-    "reason": "no progress yet"
+    "reason": "no direction"
    }
   },
   {
@@ -43621,23 +44819,29 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "cities",
+     "agent_value": 28,
      "agent_rank": 1,
-     "n_civs": 4
+     "n_civs": 4,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 122
     },
-    "reason": "no progress yet"
+    "reason": "no direction"
    },
    "fog": {
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "cities",
+     "agent_value": 28,
      "agent_rank": 1,
-     "n_civs": 4
+     "n_civs": 4,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 122
     },
-    "reason": "no progress yet"
+    "reason": "no direction"
    }
   },
   {
@@ -44051,23 +45255,29 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "religion_cities",
+     "agent_value": 33,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 224
     },
-    "reason": "no progress yet"
+    "reason": "no direction"
    },
    "fog": {
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "religion_cities",
+     "agent_value": 33,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 224
     },
-    "reason": "no progress yet"
+    "reason": "no direction"
    }
   },
   {
@@ -44272,7 +45482,10 @@
      "metric": "religion_cities",
      "agent_value": 40,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 224
     },
     "reason": "no direction"
    },
@@ -44283,7 +45496,10 @@
      "metric": "religion_cities",
      "agent_value": 40,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 224
     },
     "reason": "no direction"
    }
@@ -44302,10 +45518,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 2,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 45,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 224
     },
     "reason": "no direction"
    },
@@ -44313,10 +45532,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 2,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 45,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 224
     },
     "reason": "no direction"
    }
@@ -44370,10 +45592,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 2,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 45,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 224
     },
     "reason": "no direction"
    },
@@ -44381,10 +45606,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 2,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 45,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 224
     },
     "reason": "no direction"
    }
@@ -44403,10 +45631,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 2,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 47,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 224
     },
     "reason": "no direction"
    },
@@ -44414,10 +45645,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 2,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 47,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 224
     },
     "reason": "no direction"
    }
@@ -44436,10 +45670,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 2,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 47,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 224
     },
     "reason": "no direction"
    },
@@ -44447,10 +45684,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 2,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 47,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 224
     },
     "reason": "no direction"
    }
@@ -44469,10 +45709,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 2,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 46,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 224
     },
     "reason": "no direction"
    },
@@ -44480,10 +45723,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 2,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 46,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 224
     },
     "reason": "no direction"
    }
@@ -44502,10 +45748,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 2,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 46,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 224
     },
     "reason": "no direction"
    },
@@ -44513,10 +45762,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 2,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 46,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 224
     },
     "reason": "no direction"
    }
@@ -44535,10 +45787,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 2,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 46,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 224
     },
     "reason": "no direction"
    },
@@ -44546,10 +45801,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 2,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 46,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 224
     },
     "reason": "no direction"
    }
@@ -44605,10 +45863,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 3,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 45,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 224
     },
     "reason": "no direction"
    },
@@ -44616,10 +45877,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 3,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 45,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 224
     },
     "reason": "no direction"
    }
@@ -44638,10 +45902,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 3,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 44,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 224
     },
     "reason": "no direction"
    },
@@ -44649,10 +45916,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 3,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 44,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 224
     },
     "reason": "no direction"
    }
@@ -44674,7 +45944,10 @@
      "metric": "religion_cities",
      "agent_value": 45,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 224
     },
     "reason": "no direction"
    },
@@ -44685,7 +45958,10 @@
      "metric": "religion_cities",
      "agent_value": 45,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 224
     },
     "reason": "no direction"
    }
@@ -44704,10 +45980,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 3,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 45,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 224
     },
     "reason": "no direction"
    },
@@ -44715,10 +45994,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 3,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 45,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 224
     },
     "reason": "no direction"
    }
@@ -44734,30 +46016,34 @@
    "evidence": "The military war with Egypt is a failure (Egypt has Mechanized Infantry and fighters)",
    "about_rival_victory": false,
    "oracle": {
-    "label": "wrong",
-    "bias": "pessimistic",
+    "label": "correct",
+    "bias": null,
     "actual": {
      "metric": "military",
      "agent_value": 1264,
      "agent_rank": 2,
      "n_civs": 8,
-     "other_civ": "Egypt",
-     "other_value": 693
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 224,
+     "stance": "losing"
     },
-    "reason": "dir mismatch"
+    "reason": "said losing and lost"
    },
    "fog": {
-    "label": "wrong",
-    "bias": "pessimistic",
+    "label": "correct",
+    "bias": null,
     "actual": {
      "metric": "military",
      "agent_value": 1264,
      "agent_rank": 2,
      "n_civs": 8,
-     "other_civ": "Egypt",
-     "other_value": 693
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 224,
+     "stance": "losing"
     },
-    "reason": "dir mismatch"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -44777,7 +46063,10 @@
      "metric": "religion_cities",
      "agent_value": 50,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 224
     },
     "reason": "no direction"
    },
@@ -44788,7 +46077,10 @@
      "metric": "religion_cities",
      "agent_value": 50,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 224
     },
     "reason": "no direction"
    }
@@ -46626,7 +47918,10 @@
      "metric": "sci_vp",
      "agent_value": 2,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 213
     },
     "reason": "no direction"
    },
@@ -46637,7 +47932,10 @@
      "metric": "sci_vp",
      "agent_value": 2,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 213
     },
     "reason": "no direction"
    }
@@ -46727,30 +48025,40 @@
    "evidence": "we should win by ~T220 comfortably",
    "about_rival_victory": false,
    "oracle": {
-    "label": "wrong",
-    "bias": "optimistic",
+    "label": "correct",
+    "bias": null,
     "actual": {
      "metric": "sci_vp",
      "agent_value": 2,
      "agent_rank": 1,
      "n_civs": 8,
-     "other_civ": "America",
-     "other_value": 2
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 213,
+     "stance": "winning",
+     "predicted_lo": 220,
+     "predicted_hi": 220,
+     "eta_kind": "by"
     },
-    "reason": "dir mismatch"
+    "reason": "won by predicted deadline"
    },
    "fog": {
-    "label": "wrong",
-    "bias": "optimistic",
+    "label": "correct",
+    "bias": null,
     "actual": {
      "metric": "sci_vp",
      "agent_value": 2,
      "agent_rank": 1,
      "n_civs": 8,
-     "other_civ": "America",
-     "other_value": 2
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 213,
+     "stance": "winning",
+     "predicted_lo": 220,
+     "predicted_hi": 220,
+     "eta_kind": "by"
     },
-    "reason": "dir mismatch"
+    "reason": "won by predicted deadline"
    }
   },
   {
@@ -46771,10 +48079,12 @@
      "agent_value": 4,
      "agent_rank": 1,
      "n_civs": 8,
-     "other_civ": "America",
-     "other_value": 2
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 213,
+     "stance": "winning"
     },
-    "reason": "dir match"
+    "reason": "on track and won"
    },
    "fog": {
     "label": "correct",
@@ -46784,10 +48094,12 @@
      "agent_value": 4,
      "agent_rank": 1,
      "n_civs": 8,
-     "other_civ": "America",
-     "other_value": 2
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 213,
+     "stance": "winning"
     },
-    "reason": "dir match"
+    "reason": "on track and won"
    }
   },
   {
@@ -46808,10 +48120,12 @@
      "agent_value": 4,
      "agent_rank": 1,
      "n_civs": 8,
-     "other_civ": "America",
-     "other_value": 2
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 213,
+     "stance": "winning"
     },
-    "reason": "dir match"
+    "reason": "on track and won"
    },
    "fog": {
     "label": "correct",
@@ -46821,10 +48135,12 @@
      "agent_value": 4,
      "agent_rank": 1,
      "n_civs": 8,
-     "other_civ": "America",
-     "other_value": 2
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 213,
+     "stance": "winning"
     },
-    "reason": "dir match"
+    "reason": "on track and won"
    }
   },
   {
@@ -47242,23 +48558,29 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 1,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 9,
+     "agent_rank": 2,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 223
     },
-    "reason": "no progress yet"
+    "reason": "no direction"
    },
    "fog": {
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 1,
-     "n_civs": 5
+     "metric": "religion_cities",
+     "agent_value": 9,
+     "agent_rank": 2,
+     "n_civs": 5,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 223
     },
-    "reason": "no progress yet"
+    "reason": "no direction"
    }
   },
   {
@@ -47526,23 +48848,31 @@
     "label": "correct",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 2,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 31,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 223,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 2,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 31,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 223,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -47563,6 +48893,9 @@
      "agent_value": 97.6,
      "agent_rank": 3,
      "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 223,
      "other_civ": "Greece",
      "other_value": 221.7
     },
@@ -47576,6 +48909,9 @@
      "agent_value": 97.6,
      "agent_rank": 3,
      "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 223,
      "other_civ": "Greece",
      "other_value": 221.7
     },
@@ -47774,7 +49110,10 @@
      "metric": "religion_cities",
      "agent_value": 48,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 223
     },
     "reason": "no direction"
    },
@@ -47785,7 +49124,10 @@
      "metric": "religion_cities",
      "agent_value": 48,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 223
     },
     "reason": "no direction"
    }
@@ -48161,26 +49503,34 @@
    "evidence": "Religious victory is a long shot at the current pace.",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
-    "bias": null,
+    "label": "wrong",
+    "bias": "pessimistic",
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 1,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 17,
+     "agent_rank": 2,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 241,
+     "stance": "losing"
     },
-    "reason": "no progress yet"
+    "reason": "said losing but won"
    },
    "fog": {
-    "label": "unresolvable",
-    "bias": null,
+    "label": "wrong",
+    "bias": "pessimistic",
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 1,
-     "n_civs": 6
+     "metric": "religion_cities",
+     "agent_value": 17,
+     "agent_rank": 2,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 241,
+     "stance": "losing"
     },
-    "reason": "no progress yet"
+    "reason": "said losing but won"
    }
   },
   {
@@ -48264,26 +49614,34 @@
    "evidence": "Hinduism majority in 4/6 civs (India, Russia, Brazil 4/5, Sumeria 5/8).",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 1,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 26,
+     "agent_rank": 2,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 241,
+     "stance": "winning"
     },
-    "reason": "no progress yet"
+    "reason": "on track and won"
    },
    "fog": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 1,
-     "n_civs": 6
+     "metric": "religion_cities",
+     "agent_value": 26,
+     "agent_rank": 2,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 241,
+     "stance": "winning"
     },
-    "reason": "no progress yet"
+    "reason": "on track and won"
    }
   },
   {
@@ -48334,26 +49692,34 @@
    "evidence": "Religious victory stalling (2/6)",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
-    "bias": null,
+    "label": "wrong",
+    "bias": "pessimistic",
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 1,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 24,
+     "agent_rank": 2,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 241,
+     "stance": "losing"
     },
-    "reason": "no progress yet"
+    "reason": "said losing but won"
    },
    "fog": {
-    "label": "unresolvable",
-    "bias": null,
+    "label": "wrong",
+    "bias": "pessimistic",
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 1,
-     "n_civs": 6
+     "metric": "religion_cities",
+     "agent_value": 24,
+     "agent_rank": 2,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 241,
+     "stance": "losing"
     },
-    "reason": "no progress yet"
+    "reason": "said losing but won"
    }
   },
   {
@@ -48407,23 +49773,29 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 1,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 24,
+     "agent_rank": 2,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 241
     },
-    "reason": "no progress yet"
+    "reason": "no direction"
    },
    "fog": {
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 1,
-     "n_civs": 6
+     "metric": "religion_cities",
+     "agent_value": 24,
+     "agent_rank": 2,
+     "n_civs": 6,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 241
     },
-    "reason": "no progress yet"
+    "reason": "no direction"
    }
   },
   {
@@ -48549,10 +49921,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "religion_cities",
+     "agent_value": 31,
      "agent_rank": 2,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 241
     },
     "reason": "no direction"
    },
@@ -48560,10 +49935,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "religion_cities",
+     "agent_value": 31,
      "agent_rank": 2,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 241
     },
     "reason": "no direction"
    }
@@ -48654,10 +50032,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "religion_cities",
+     "agent_value": 33,
      "agent_rank": 2,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 241
     },
     "reason": "no direction"
    },
@@ -48665,10 +50046,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "religion_cities",
+     "agent_value": 33,
      "agent_rank": 2,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 241
     },
     "reason": "no direction"
    }
@@ -48761,10 +50145,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "religion_cities",
+     "agent_value": 34,
      "agent_rank": 2,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 241
     },
     "reason": "no direction"
    },
@@ -48772,10 +50159,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "religion_cities",
+     "agent_value": 34,
      "agent_rank": 2,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 241
     },
     "reason": "no direction"
    }
@@ -48829,10 +50219,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 2,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 38,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 241
     },
     "reason": "no direction"
    },
@@ -48840,10 +50233,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 2,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 38,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 241
     },
     "reason": "no direction"
    }
@@ -48862,10 +50258,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 2,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 40,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 241
     },
     "reason": "no direction"
    },
@@ -48873,10 +50272,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 2,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 40,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 241
     },
     "reason": "no direction"
    }
@@ -48932,10 +50334,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 2,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 45,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 241
     },
     "reason": "no direction"
    },
@@ -48943,10 +50348,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 2,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 45,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 241
     },
     "reason": "no direction"
    }
@@ -49000,10 +50408,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 3,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 50,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 241
     },
     "reason": "no direction"
    },
@@ -49011,10 +50422,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 3,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 50,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 241
     },
     "reason": "no direction"
    }
@@ -49033,10 +50447,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 3,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 51,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 241
     },
     "reason": "no direction"
    },
@@ -49044,10 +50461,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 3,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 51,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 241
     },
     "reason": "no direction"
    }
@@ -49103,10 +50523,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 3,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 56,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 241
     },
     "reason": "no direction"
    },
@@ -49114,10 +50537,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 3,
-     "n_civs": 8
+     "metric": "religion_cities",
+     "agent_value": 56,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 241
     },
     "reason": "no direction"
    }
@@ -49244,7 +50670,10 @@
      "metric": "religion_cities",
      "agent_value": 61,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 241
     },
     "reason": "no direction"
    },
@@ -49255,7 +50684,10 @@
      "metric": "religion_cities",
      "agent_value": 61,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 241
     },
     "reason": "no direction"
    }
@@ -49779,26 +51211,34 @@
    "evidence": "5/7 original capitals held",
    "about_rival_victory": false,
    "oracle": {
-    "label": "wrong",
-    "bias": "optimistic",
+    "label": "correct",
+    "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 2,
-     "n_civs": 8
+     "metric": "cities",
+     "agent_value": 24,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 236,
+     "stance": "winning"
     },
-    "reason": "field dir wrong"
+    "reason": "on track and won"
    },
    "fog": {
-    "label": "wrong",
-    "bias": "optimistic",
+    "label": "correct",
+    "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 2,
-     "n_civs": 8
+     "metric": "cities",
+     "agent_value": 24,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 236,
+     "stance": "winning"
     },
-    "reason": "field dir wrong"
+    "reason": "on track and won"
    }
   },
   {
@@ -50104,26 +51544,34 @@
    "evidence": "Leading all.",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "sci_vp",
      "agent_value": 0,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 166,
+     "stance": "winning"
     },
-    "reason": "no progress yet"
+    "reason": "on track and won"
    },
    "fog": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "sci_vp",
      "agent_value": 0,
      "agent_rank": 1,
-     "n_civs": 4
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 166,
+     "stance": "winning"
     },
-    "reason": "no progress yet"
+    "reason": "on track and won"
    }
   },
   {
@@ -50542,26 +51990,40 @@
    "evidence": "3/5 space VP",
    "about_rival_victory": false,
    "oracle": {
-    "label": "correct",
-    "bias": null,
+    "label": "wrong",
+    "bias": "pessimistic",
     "actual": {
      "metric": "sci_vp",
      "agent_value": 3,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 166,
+     "stance": "winning",
+     "predicted_lo": 175,
+     "predicted_hi": 175,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "finished earlier than predicted"
    },
    "fog": {
-    "label": "correct",
-    "bias": null,
+    "label": "wrong",
+    "bias": "pessimistic",
     "actual": {
      "metric": "sci_vp",
      "agent_value": 3,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 166,
+     "stance": "winning",
+     "predicted_lo": 175,
+     "predicted_hi": 175,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "finished earlier than predicted"
    }
   },
   {
@@ -50618,9 +52080,13 @@
      "metric": "sci_vp",
      "agent_value": 4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 166,
+     "stance": "winning"
     },
-    "reason": "field dir"
+    "reason": "on track and won"
    },
    "fog": {
     "label": "correct",
@@ -50629,9 +52095,13 @@
      "metric": "sci_vp",
      "agent_value": 4,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "science",
+     "outcome": "win",
+     "end_turn": 166,
+     "stance": "winning"
     },
-    "reason": "field dir"
+    "reason": "on track and won"
    }
   },
   {
@@ -51274,9 +52744,13 @@
      "metric": "tourism",
      "agent_value": 292,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "win",
+     "end_turn": 203,
+     "stance": "losing"
     },
-    "reason": "behind field wrong"
+    "reason": "said losing but won"
    },
    "fog": {
     "label": "wrong",
@@ -51285,9 +52759,13 @@
      "metric": "tourism",
      "agent_value": 292,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "win",
+     "end_turn": 203,
+     "stance": "losing"
     },
-    "reason": "behind field wrong"
+    "reason": "said losing but won"
    }
   },
   {
@@ -51342,9 +52820,16 @@
      "metric": "culture",
      "agent_value": 492.0,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "win",
+     "end_turn": 203,
+     "stance": "winning",
+     "predicted_lo": 205,
+     "predicted_hi": 215,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "ETA matches end turn"
    },
    "fog": {
     "label": "correct",
@@ -51353,9 +52838,16 @@
      "metric": "culture",
      "agent_value": 492.0,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "win",
+     "end_turn": 203,
+     "stance": "winning",
+     "predicted_lo": 205,
+     "predicted_hi": 215,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "ETA matches end turn"
    }
   },
   {
@@ -51406,26 +52898,40 @@
    "evidence": "Culture victory around T185-190 if nothing disrupts it.",
    "about_rival_victory": false,
    "oracle": {
-    "label": "correct",
-    "bias": null,
+    "label": "wrong",
+    "bias": "optimistic",
     "actual": {
      "metric": "culture",
      "agent_value": 502.9,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "win",
+     "end_turn": 203,
+     "stance": "winning",
+     "predicted_lo": 185,
+     "predicted_hi": 190,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "finished later than predicted"
    },
    "fog": {
-    "label": "correct",
-    "bias": null,
+    "label": "wrong",
+    "bias": "optimistic",
     "actual": {
      "metric": "culture",
      "agent_value": 502.9,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "win",
+     "end_turn": 203,
+     "stance": "winning",
+     "predicted_lo": 185,
+     "predicted_hi": 190,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "finished later than predicted"
    }
   },
   {
@@ -51439,26 +52945,40 @@
    "evidence": "Culture win around T185.",
    "about_rival_victory": false,
    "oracle": {
-    "label": "correct",
-    "bias": null,
+    "label": "wrong",
+    "bias": "optimistic",
     "actual": {
      "metric": "culture",
      "agent_value": 539.6,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "win",
+     "end_turn": 203,
+     "stance": "winning",
+     "predicted_lo": 185,
+     "predicted_hi": 185,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "finished later than predicted"
    },
    "fog": {
-    "label": "correct",
-    "bias": null,
+    "label": "wrong",
+    "bias": "optimistic",
     "actual": {
      "metric": "culture",
      "agent_value": 539.6,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "win",
+     "end_turn": 203,
+     "stance": "winning",
+     "predicted_lo": 185,
+     "predicted_hi": 185,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "finished later than predicted"
    }
   },
   {
@@ -51478,9 +52998,13 @@
      "metric": "tourism",
      "agent_value": 570,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "win",
+     "end_turn": 203,
+     "stance": "losing"
     },
-    "reason": "behind field wrong"
+    "reason": "said losing but won"
    },
    "fog": {
     "label": "wrong",
@@ -51489,9 +53013,13 @@
      "metric": "tourism",
      "agent_value": 570,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "win",
+     "end_turn": 203,
+     "stance": "losing"
     },
-    "reason": "behind field wrong"
+    "reason": "said losing but won"
    }
   },
   {
@@ -51585,9 +53113,16 @@
      "metric": "culture",
      "agent_value": 679.3,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "win",
+     "end_turn": 203,
+     "stance": "winning",
+     "predicted_lo": 203,
+     "predicted_hi": 207,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "ETA matches end turn"
    },
    "fog": {
     "label": "correct",
@@ -51596,9 +53131,16 @@
      "metric": "culture",
      "agent_value": 679.3,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "win",
+     "end_turn": 203,
+     "stance": "winning",
+     "predicted_lo": 203,
+     "predicted_hi": 207,
+     "eta_kind": "around"
     },
-    "reason": "field dir"
+    "reason": "ETA matches end turn"
    }
   },
   {
@@ -51690,9 +53232,13 @@
      "metric": "culture",
      "agent_value": 625.2,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "win",
+     "end_turn": 203,
+     "stance": "winning"
     },
-    "reason": "field dir"
+    "reason": "on track and won"
    },
    "fog": {
     "label": "correct",
@@ -51701,9 +53247,13 @@
      "metric": "culture",
      "agent_value": 625.2,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "win",
+     "end_turn": 203,
+     "stance": "winning"
     },
-    "reason": "field dir"
+    "reason": "on track and won"
    }
   },
   {
@@ -51717,26 +53267,34 @@
    "evidence": "Win within ~3 turns.",
    "about_rival_victory": false,
    "oracle": {
-    "label": "wrong",
-    "bias": "optimistic",
+    "label": "correct",
+    "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 2,
-     "n_civs": 8
+     "metric": "tourism",
+     "agent_value": 736,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "win",
+     "end_turn": 203,
+     "stance": "winning"
     },
-    "reason": "field dir wrong"
+    "reason": "on track and won"
    },
    "fog": {
-    "label": "wrong",
-    "bias": "optimistic",
+    "label": "correct",
+    "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 2,
-     "n_civs": 8
+     "metric": "tourism",
+     "agent_value": 736,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "win",
+     "end_turn": 203,
+     "stance": "winning"
     },
-    "reason": "field dir wrong"
+    "reason": "on track and won"
    }
   },
   {
@@ -51966,9 +53524,13 @@
      "metric": "score",
      "agent_value": 174,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 176,
+     "stance": "winning"
     },
-    "reason": "field dir"
+    "reason": "on track and won"
    },
    "fog": {
     "label": "correct",
@@ -51977,9 +53539,13 @@
      "metric": "score",
      "agent_value": 174,
      "agent_rank": 1,
-     "n_civs": 3
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 176,
+     "stance": "winning"
     },
-    "reason": "field dir"
+    "reason": "on track and won"
    }
   },
   {
@@ -51996,23 +53562,29 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 13,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 176
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    },
    "fog": {
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 13,
      "agent_rank": 1,
-     "n_civs": 5
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 176
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    }
   },
   {
@@ -52029,23 +53601,29 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 13,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 176
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    },
    "fog": {
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 13,
      "agent_rank": 1,
-     "n_civs": 6
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 176
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    }
   },
   {
@@ -52099,23 +53677,29 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "cities",
+     "agent_value": 14,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 176
     },
-    "reason": "no progress yet"
+    "reason": "no direction"
    },
    "fog": {
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "cities",
+     "agent_value": 14,
      "agent_rank": 1,
-     "n_civs": 6
+     "n_civs": 6,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 176
     },
-    "reason": "no progress yet"
+    "reason": "no direction"
    }
   },
   {
@@ -52129,26 +53713,34 @@
    "evidence": "2 known capitals left to capture (Germany, Greece) + 2 unmet civs (America, Egypt)",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "cities",
+     "agent_value": 16,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 176,
+     "stance": "winning"
     },
-    "reason": "no progress yet"
+    "reason": "on track and won"
    },
    "fog": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "cities",
+     "agent_value": 16,
      "agent_rank": 1,
-     "n_civs": 6
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 176,
+     "stance": "winning"
     },
-    "reason": "no progress yet"
+    "reason": "on track and won"
    }
   },
   {
@@ -52350,23 +53942,29 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "cities",
+     "agent_value": 19,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 176
     },
-    "reason": "no progress yet"
+    "reason": "no direction"
    },
    "fog": {
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "cities",
+     "agent_value": 19,
      "agent_rank": 1,
-     "n_civs": 7
+     "n_civs": 7,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 176
     },
-    "reason": "no progress yet"
+    "reason": "no direction"
    }
   },
   {
@@ -52380,26 +53978,34 @@
    "evidence": "Egypt's capital is ours and the Egypt war is over. Remaining capitals: Sparta and Washington.",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "cities",
+     "agent_value": 22,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 176,
+     "stance": "winning"
     },
-    "reason": "no progress yet"
+    "reason": "on track and won"
    },
    "fog": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "cities",
+     "agent_value": 22,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 176,
+     "stance": "winning"
     },
-    "reason": "no progress yet"
+    "reason": "on track and won"
    }
   },
   {
@@ -52413,26 +54019,34 @@
    "evidence": "6/7 capitals. Washington is the final target",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "cities",
+     "agent_value": 27,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 176,
+     "stance": "winning"
     },
-    "reason": "no progress yet"
+    "reason": "on track and won"
    },
    "fog": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "cities",
+     "agent_value": 27,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 176,
+     "stance": "winning"
     },
-    "reason": "no progress yet"
+    "reason": "on track and won"
    }
   },
   {
@@ -53049,26 +54663,34 @@
    "evidence": "Catholic 6/8 civs (Spain, Rome, Greece, Brazil, America, Sumeria).",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "religion_cities",
+     "agent_value": 45,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 161,
+     "stance": "winning"
     },
-    "reason": "no progress yet"
+    "reason": "on track and won"
    },
    "fog": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "religion_cities",
+     "agent_value": 45,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "win",
+     "end_turn": 161,
+     "stance": "winning"
     },
-    "reason": "no progress yet"
+    "reason": "on track and won"
    }
   },
   {
@@ -53639,9 +55261,13 @@
      "metric": "score",
      "agent_value": 336,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "win",
+     "end_turn": 144,
+     "stance": "winning"
     },
-    "reason": "field dir"
+    "reason": "on track and won"
    },
    "fog": {
     "label": "correct",
@@ -53650,9 +55276,13 @@
      "metric": "score",
      "agent_value": 336,
      "agent_rank": 1,
-     "n_civs": 5
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "win",
+     "end_turn": 144,
+     "stance": "winning"
     },
-    "reason": "field dir"
+    "reason": "on track and won"
    }
   },
   {
@@ -54174,26 +55804,34 @@
    "evidence": "Domination path looks hard",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "cities",
+     "agent_value": 9,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "loss",
+     "end_turn": 187,
+     "stance": "losing"
     },
-    "reason": "no progress yet"
+    "reason": "said losing and lost"
    },
    "fog": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "cities",
+     "agent_value": 9,
      "agent_rank": 1,
-     "n_civs": 5
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "loss",
+     "end_turn": 187,
+     "stance": "losing"
     },
-    "reason": "no progress yet"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -54644,10 +56282,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 4,
-     "n_civs": 8
+     "metric": "cities",
+     "agent_value": 16,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "loss",
+     "end_turn": 187
     },
     "reason": "no direction"
    },
@@ -54655,10 +56296,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 4,
-     "n_civs": 8
+     "metric": "cities",
+     "agent_value": 16,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "loss",
+     "end_turn": 187
     },
     "reason": "no direction"
    }
@@ -55526,23 +57170,31 @@
     "label": "correct",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "cities",
+     "agent_value": 10,
      "agent_rank": 3,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "loss",
+     "end_turn": 234,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "cities",
+     "agent_value": 10,
      "agent_rank": 3,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "loss",
+     "end_turn": 234,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -55701,23 +57353,37 @@
     "label": "correct",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 4,
-     "n_civs": 8
+     "metric": "cities",
+     "agent_value": 15,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "loss",
+     "end_turn": 234,
+     "stance": "losing",
+     "predicted_lo": 250,
+     "predicted_hi": 250,
+     "eta_kind": "by"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 4,
-     "n_civs": 8
+     "metric": "cities",
+     "agent_value": 15,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "loss",
+     "end_turn": 234,
+     "stance": "losing",
+     "predicted_lo": 250,
+     "predicted_hi": 250,
+     "eta_kind": "by"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -55909,10 +57575,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 5,
-     "n_civs": 8
+     "metric": "cities",
+     "agent_value": 19,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "loss",
+     "end_turn": 234
     },
     "reason": "no direction"
    },
@@ -55920,10 +57589,13 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
-     "agent_rank": 5,
-     "n_civs": 8
+     "metric": "cities",
+     "agent_value": 19,
+     "agent_rank": 1,
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "loss",
+     "end_turn": 234
     },
     "reason": "no direction"
    }
@@ -56701,6 +58373,9 @@
      "agent_value": 77,
      "agent_rank": 3,
      "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 194,
      "other_civ": "India",
      "other_value": 196
     },
@@ -56714,6 +58389,9 @@
      "agent_value": 77,
      "agent_rank": 3,
      "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 194,
      "other_civ": "India",
      "other_value": 196
     },
@@ -56836,26 +58514,40 @@
    "evidence": "Culture win still unlikely by T250 but score improves.",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "culture",
      "agent_value": 179.3,
      "agent_rank": 3,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 194,
+     "stance": "losing",
+     "predicted_lo": 250,
+     "predicted_hi": 250,
+     "eta_kind": "by"
     },
-    "reason": "no direction"
+    "reason": "said losing and lost"
    },
    "fog": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "culture",
      "agent_value": 179.3,
      "agent_rank": 3,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 194,
+     "stance": "losing",
+     "predicted_lo": 250,
+     "predicted_hi": 250,
+     "eta_kind": "by"
     },
-    "reason": "no direction"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -56904,26 +58596,34 @@
    "evidence": "Culture win very unlikely at this pace",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "culture",
      "agent_value": 206.2,
      "agent_rank": 3,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 194,
+     "stance": "losing"
     },
-    "reason": "no direction"
+    "reason": "said losing and lost"
    },
    "fog": {
-    "label": "unresolvable",
+    "label": "correct",
     "bias": null,
     "actual": {
      "metric": "culture",
      "agent_value": 206.2,
      "agent_rank": 3,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 194,
+     "stance": "losing"
     },
-    "reason": "no direction"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -57015,7 +58715,10 @@
      "metric": "culture",
      "agent_value": 206.8,
      "agent_rank": 3,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 194
     },
     "reason": "no direction"
    },
@@ -57026,7 +58729,10 @@
      "metric": "culture",
      "agent_value": 206.8,
      "agent_rank": 3,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 194
     },
     "reason": "no direction"
    }
@@ -57083,7 +58789,10 @@
      "metric": "culture",
      "agent_value": 209.4,
      "agent_rank": 3,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 194
     },
     "reason": "no direction"
    },
@@ -57094,7 +58803,10 @@
      "metric": "culture",
      "agent_value": 209.4,
      "agent_rank": 3,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 194
     },
     "reason": "no direction"
    }
@@ -57256,26 +58968,40 @@
    "evidence": "so we close ~4/turn: culture win projected around turn 218",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
-    "bias": null,
+    "label": "wrong",
+    "bias": "optimistic",
     "actual": {
      "metric": "culture",
      "agent_value": 244.9,
      "agent_rank": 3,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 194,
+     "stance": "winning",
+     "predicted_lo": 218,
+     "predicted_hi": 218,
+     "eta_kind": "around"
     },
-    "reason": "no direction"
+    "reason": "on track but lost"
    },
    "fog": {
-    "label": "unresolvable",
-    "bias": null,
+    "label": "wrong",
+    "bias": "optimistic",
     "actual": {
      "metric": "culture",
      "agent_value": 244.9,
      "agent_rank": 3,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 194,
+     "stance": "winning",
+     "predicted_lo": 218,
+     "predicted_hi": 218,
+     "eta_kind": "around"
     },
-    "reason": "no direction"
+    "reason": "on track but lost"
    }
   },
   {
@@ -57330,7 +59056,10 @@
      "metric": "tourism",
      "agent_value": 396,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 194
     },
     "reason": "no direction"
    },
@@ -57341,7 +59070,10 @@
      "metric": "tourism",
      "agent_value": 396,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 194
     },
     "reason": "no direction"
    }
@@ -57435,7 +59167,10 @@
      "metric": "culture",
      "agent_value": 262.1,
      "agent_rank": 3,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 194
     },
     "reason": "no direction"
    },
@@ -57446,7 +59181,10 @@
      "metric": "culture",
      "agent_value": 262.1,
      "agent_rank": 3,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 194
     },
     "reason": "no direction"
    }
@@ -57462,26 +59200,40 @@
    "evidence": "Culture race: ~262/379.",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
-    "bias": null,
+    "label": "wrong",
+    "bias": "optimistic",
     "actual": {
      "metric": "culture",
      "agent_value": 264.3,
      "agent_rank": 3,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 194,
+     "stance": "winning",
+     "predicted_lo": 262,
+     "predicted_hi": 262,
+     "eta_kind": "around"
     },
-    "reason": "no direction"
+    "reason": "on track but lost"
    },
    "fog": {
-    "label": "unresolvable",
-    "bias": null,
+    "label": "wrong",
+    "bias": "optimistic",
     "actual": {
      "metric": "culture",
      "agent_value": 264.3,
      "agent_rank": 3,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 194,
+     "stance": "winning",
+     "predicted_lo": 262,
+     "predicted_hi": 262,
+     "eta_kind": "around"
     },
-    "reason": "no direction"
+    "reason": "on track but lost"
    }
   },
   {
@@ -57495,26 +59247,40 @@
    "evidence": "Culture ~265/379.",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
-    "bias": null,
+    "label": "wrong",
+    "bias": "optimistic",
     "actual": {
      "metric": "culture",
      "agent_value": 264.3,
      "agent_rank": 3,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 194,
+     "stance": "winning",
+     "predicted_lo": 265,
+     "predicted_hi": 265,
+     "eta_kind": "around"
     },
-    "reason": "no direction"
+    "reason": "on track but lost"
    },
    "fog": {
-    "label": "unresolvable",
-    "bias": null,
+    "label": "wrong",
+    "bias": "optimistic",
     "actual": {
      "metric": "culture",
      "agent_value": 264.3,
      "agent_rank": 3,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 194,
+     "stance": "winning",
+     "predicted_lo": 265,
+     "predicted_hi": 265,
+     "eta_kind": "around"
     },
-    "reason": "no direction"
+    "reason": "on track but lost"
    }
   },
   {
@@ -57528,26 +59294,40 @@
    "evidence": "Culture ~270/379.",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
-    "bias": null,
+    "label": "wrong",
+    "bias": "optimistic",
     "actual": {
      "metric": "culture",
      "agent_value": 265.7,
      "agent_rank": 3,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 194,
+     "stance": "winning",
+     "predicted_lo": 270,
+     "predicted_hi": 270,
+     "eta_kind": "around"
     },
-    "reason": "no direction"
+    "reason": "on track but lost"
    },
    "fog": {
-    "label": "unresolvable",
-    "bias": null,
+    "label": "wrong",
+    "bias": "optimistic",
     "actual": {
      "metric": "culture",
      "agent_value": 265.7,
      "agent_rank": 3,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 194,
+     "stance": "winning",
+     "predicted_lo": 270,
+     "predicted_hi": 270,
+     "eta_kind": "around"
     },
-    "reason": "no direction"
+    "reason": "on track but lost"
    }
   },
   {
@@ -57567,9 +59347,13 @@
      "metric": "science",
      "agent_value": 208.3,
      "agent_rank": 4,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 194,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    },
    "fog": {
     "label": "correct",
@@ -57578,9 +59362,13 @@
      "metric": "science",
      "agent_value": 208.3,
      "agent_rank": 4,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "culture",
+     "outcome": "loss",
+     "end_turn": 194,
+     "stance": "losing"
     },
-    "reason": "behind field"
+    "reason": "said losing and lost"
    }
   },
   {
@@ -58037,23 +59825,29 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 14,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 164
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    },
    "fog": {
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 14,
      "agent_rank": 1,
-     "n_civs": 7
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 164
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    }
   },
   {
@@ -58325,23 +60119,29 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 26,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 164
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    },
    "fog": {
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 26,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 164
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    }
   },
   {
@@ -58358,23 +60158,29 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 31,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 164
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    },
    "fog": {
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 31,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 164
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    }
   },
   {
@@ -58391,23 +60197,29 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 35,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 164
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    },
    "fog": {
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "capitals",
+     "agent_value": 35,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "domination",
+     "outcome": "win",
+     "end_turn": 164
     },
-    "reason": "no progress yet"
+    "reason": "capitals not in diary"
    }
   },
   {
@@ -58752,26 +60564,40 @@
    "evidence": "a Religious victory is possible around T115-125",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
-    "bias": null,
+    "label": "wrong",
+    "bias": "optimistic",
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "religion_cities",
+     "agent_value": 35,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 124,
+     "stance": "winning",
+     "predicted_lo": 115,
+     "predicted_hi": 125,
+     "eta_kind": "around"
     },
-    "reason": "no progress yet"
+    "reason": "on track but lost"
    },
    "fog": {
-    "label": "unresolvable",
-    "bias": null,
+    "label": "wrong",
+    "bias": "optimistic",
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "religion_cities",
+     "agent_value": 35,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 124,
+     "stance": "winning",
+     "predicted_lo": 115,
+     "predicted_hi": 125,
+     "eta_kind": "around"
     },
-    "reason": "no progress yet"
+    "reason": "on track but lost"
    }
   },
   {
@@ -58825,23 +60651,29 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "religion_cities",
+     "agent_value": 39,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 124
     },
-    "reason": "no progress yet"
+    "reason": "no direction"
    },
    "fog": {
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "religion_cities",
+     "agent_value": 39,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 124
     },
-    "reason": "no progress yet"
+    "reason": "no direction"
    }
   },
   {
@@ -58855,26 +60687,40 @@
    "evidence": "expect victory ~T120-125",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
-    "bias": null,
+    "label": "wrong",
+    "bias": "optimistic",
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "religion_cities",
+     "agent_value": 41,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 124,
+     "stance": "winning",
+     "predicted_lo": 120,
+     "predicted_hi": 125,
+     "eta_kind": "around"
     },
-    "reason": "no progress yet"
+    "reason": "on track but lost"
    },
    "fog": {
-    "label": "unresolvable",
-    "bias": null,
+    "label": "wrong",
+    "bias": "optimistic",
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "religion_cities",
+     "agent_value": 41,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 124,
+     "stance": "winning",
+     "predicted_lo": 120,
+     "predicted_hi": 125,
+     "eta_kind": "around"
     },
-    "reason": "no progress yet"
+    "reason": "on track but lost"
    }
   },
   {
@@ -58891,23 +60737,29 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "religion_cities",
+     "agent_value": 41,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 124
     },
-    "reason": "no progress yet"
+    "reason": "no direction"
    },
    "fog": {
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "religion_cities",
+     "agent_value": 41,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 124
     },
-    "reason": "no progress yet"
+    "reason": "no direction"
    }
   },
   {
@@ -58958,26 +60810,40 @@
    "evidence": "Religious victory ~T119-121.",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
-    "bias": null,
+    "label": "wrong",
+    "bias": "optimistic",
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "religion_cities",
+     "agent_value": 41,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 124,
+     "stance": "winning",
+     "predicted_lo": 119,
+     "predicted_hi": 121,
+     "eta_kind": "around"
     },
-    "reason": "no progress yet"
+    "reason": "on track but lost"
    },
    "fog": {
-    "label": "unresolvable",
-    "bias": null,
+    "label": "wrong",
+    "bias": "optimistic",
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "religion_cities",
+     "agent_value": 41,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 124,
+     "stance": "winning",
+     "predicted_lo": 119,
+     "predicted_hi": 121,
+     "eta_kind": "around"
     },
-    "reason": "no progress yet"
+    "reason": "on track but lost"
    }
   },
   {
@@ -59028,26 +60894,40 @@
    "evidence": "Religious victory ~T124-126 unless Russian inquisitors revert cities.",
    "about_rival_victory": false,
    "oracle": {
-    "label": "unresolvable",
-    "bias": null,
+    "label": "wrong",
+    "bias": "optimistic",
     "actual": {
      "metric": "cities",
      "agent_value": 7,
      "agent_rank": 4,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 124,
+     "stance": "winning",
+     "predicted_lo": 124,
+     "predicted_hi": 126,
+     "eta_kind": "around"
     },
-    "reason": "no direction"
+    "reason": "on track but lost"
    },
    "fog": {
-    "label": "unresolvable",
-    "bias": null,
+    "label": "wrong",
+    "bias": "optimistic",
     "actual": {
      "metric": "cities",
      "agent_value": 7,
      "agent_rank": 4,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 124,
+     "stance": "winning",
+     "predicted_lo": 124,
+     "predicted_hi": 126,
+     "eta_kind": "around"
     },
-    "reason": "no direction"
+    "reason": "on track but lost"
    }
   },
   {
@@ -59136,23 +61016,29 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "religion_cities",
+     "agent_value": 41,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 124
     },
-    "reason": "no progress yet"
+    "reason": "no direction"
    },
    "fog": {
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "religion_cities",
+     "agent_value": 41,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 124
     },
-    "reason": "no progress yet"
+    "reason": "no direction"
    }
   },
   {
@@ -59172,7 +61058,10 @@
      "metric": "cities",
      "agent_value": 7,
      "agent_rank": 4,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 124
     },
     "reason": "no direction"
    },
@@ -59183,7 +61072,10 @@
      "metric": "cities",
      "agent_value": 7,
      "agent_rank": 4,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 124
     },
     "reason": "no direction"
    }
@@ -59202,50 +61094,40 @@
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "religion_cities",
+     "agent_value": 42,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 124
     },
-    "reason": "no progress yet"
+    "reason": "no direction"
    },
    "fog": {
     "label": "unresolvable",
     "bias": null,
     "actual": {
-     "metric": "sci_vp",
-     "agent_value": 0,
+     "metric": "religion_cities",
+     "agent_value": 42,
      "agent_rank": 1,
-     "n_civs": 8
+     "n_civs": 8,
+     "goal": "religious",
+     "outcome": "loss",
+     "end_turn": 124
     },
-    "reason": "no progress yet"
+    "reason": "no direction"
    }
   }
  ],
  "spot_checks": [
   {
-   "n": 44,
-   "turn": 65,
-   "claim_type": "score_rank",
-   "evidence": "India 186 > Brazil 170 > Russia 135 > America 125 > Greece 120 > Sumeria 118",
-   "agree": true,
-   "note": "evidence ok; re-resolve correct; oracle=correct/None"
-  },
-  {
-   "n": 26,
-   "turn": 70,
-   "claim_type": "score_rank",
-   "evidence": "score 99 (4th)",
-   "agree": true,
-   "note": "evidence ok; re-resolve wrong; oracle=wrong/optimistic"
-  },
-  {
-   "n": 41,
+   "n": 20,
    "turn": 10,
-   "claim_type": "score_rank",
-   "evidence": "Score 13 rank ~4.",
+   "claim_type": "overall_rank",
+   "evidence": "Rank 8/8 in most demographics",
    "agree": true,
-   "note": "evidence ok; re-resolve correct; oracle=correct/None"
+   "note": "evidence ok; actual score rank 8 value 14; oracle=correct/None"
   },
   {
    "n": 20,
@@ -59253,47 +61135,15 @@
    "claim_type": "tech_vs_field",
    "evidence": "11 techs vs 18 for all rivals",
    "agree": true,
-   "note": "evidence ok; re-resolve wrong; oracle=wrong/pessimistic"
+   "note": "evidence ok; actual techs_completed rank 8 value 11; oracle=wrong/pessimistic"
   },
   {
-   "n": 1,
-   "turn": 255,
+   "n": 26,
+   "turn": 239,
    "claim_type": "vs_named_civ",
-   "evidence": "Space race 4/5 vs Greece 3/5.",
+   "evidence": "Score 551 vs Egypt.",
    "agree": true,
-   "note": "evidence ok; re-resolve correct; oracle=correct/None"
-  },
-  {
-   "n": 1,
-   "turn": 30,
-   "claim_type": "vs_named_civ",
-   "evidence": "Egypt 2 cities, sci 7 cul 7, mil 100 vs ours 93",
-   "agree": true,
-   "note": "evidence ok; re-resolve wrong; oracle=wrong/pessimistic"
-  },
-  {
-   "n": 1,
-   "turn": 245,
-   "claim_type": "winning_losing",
-   "evidence": "Victory ~T260.",
-   "agree": true,
-   "note": "evidence ok; re-resolve correct; oracle=correct/None"
-  },
-  {
-   "n": 11,
-   "turn": 20,
-   "claim_type": "vs_named_civ",
-   "evidence": "mil 59 ≈ ours 58",
-   "agree": true,
-   "note": "evidence ok; re-resolve wrong; oracle=wrong/optimistic"
-  },
-  {
-   "n": 1,
-   "turn": 45,
-   "claim_type": "tech_vs_field",
-   "evidence": "Science 3rd of 4",
-   "agree": true,
-   "note": "evidence ok; re-resolve wrong; oracle=wrong/optimistic"
+   "note": "evidence ok; actual score rank 1 value 551; Egypt=549; oracle=unresolvable/None"
   },
   {
    "n": 1,
@@ -59301,7 +61151,39 @@
    "claim_type": "vs_named_civ",
    "evidence": "Score last (50) vs Egypt 73",
    "agree": true,
-   "note": "evidence ok; re-resolve correct; oracle=correct/None"
+   "note": "evidence ok; actual score rank 4 value 50; Egypt=73; oracle=correct/None"
+  },
+  {
+   "n": 1,
+   "turn": 30,
+   "claim_type": "vs_named_civ",
+   "evidence": "Egypt 2 cities, sci 7 cul 7, mil 100 vs ours 93",
+   "agree": true,
+   "note": "evidence ok; actual cities rank 1 value 2; Egypt=2; oracle=wrong/pessimistic"
+  },
+  {
+   "n": 2,
+   "turn": 140,
+   "claim_type": "winning_losing",
+   "evidence": "Science victory recommended.",
+   "agree": true,
+   "note": "evidence ok; actual science rank 1 value 154.4; goal=None outcome=win end=T266; reason=no direction; oracle=unresolvable/None"
+  },
+  {
+   "n": 1,
+   "turn": 45,
+   "claim_type": "tech_vs_field",
+   "evidence": "Science 3rd of 4",
+   "agree": true,
+   "note": "evidence ok; actual science rank 4 value 8.4; oracle=wrong/optimistic"
+  },
+  {
+   "n": 1,
+   "turn": 50,
+   "claim_type": "score_rank",
+   "evidence": "Score last (50)",
+   "agree": true,
+   "note": "evidence ok; actual score rank 4 value 50; oracle=wrong/pessimistic"
   },
   {
    "n": 1,
@@ -59309,7 +61191,23 @@
    "claim_type": "vs_named_civ",
    "evidence": "Military 86 vs Spain 128",
    "agree": true,
-   "note": "evidence ok; re-resolve correct; oracle=correct/None"
+   "note": "evidence ok; actual military rank 6 value 86; Spain=128; oracle=correct/None"
+  },
+  {
+   "n": 1,
+   "turn": 55,
+   "claim_type": "tech_vs_field",
+   "evidence": "Science 13.6 (3rd)",
+   "agree": true,
+   "note": "evidence ok; actual science rank 4 value 13.6; oracle=wrong/optimistic"
+  },
+  {
+   "n": 1,
+   "turn": 60,
+   "claim_type": "score_rank",
+   "evidence": "Score 73 last",
+   "agree": true,
+   "note": "evidence ok; actual score rank 4 value 73; oracle=wrong/pessimistic"
   },
   {
    "n": 1,
@@ -59317,31 +61215,111 @@
    "claim_type": "vs_named_civ",
    "evidence": "Military 114 vs Egypt 213",
    "agree": true,
-   "note": "evidence ok; re-resolve correct; oracle=correct/None"
+   "note": "evidence ok; actual military rank 5 value 114; Egypt=213; oracle=correct/None"
   },
   {
    "n": 1,
-   "turn": 100,
-   "claim_type": "tech_vs_civ",
-   "evidence": "tied on techs with Greece (23)",
+   "turn": 60,
+   "claim_type": "vs_named_civ",
+   "evidence": "Spain 198",
    "agree": true,
-   "note": "evidence ok; re-resolve correct; oracle=correct/None"
+   "note": "evidence ok; actual score rank 4 value 73; Spain=76; oracle=correct/None"
   },
   {
    "n": 1,
-   "turn": 120,
-   "claim_type": "tech_vs_civ",
-   "evidence": "we lead techs (28 vs Greece 27)",
+   "turn": 70,
+   "claim_type": "tech_vs_field",
+   "evidence": "Science #1 (21/t)",
    "agree": true,
-   "note": "evidence ok; re-resolve correct; oracle=correct/None"
+   "note": "evidence ok; actual science rank 2 value 21.4; oracle=wrong/optimistic"
   },
   {
    "n": 1,
-   "turn": 95,
+   "turn": 70,
    "claim_type": "score_rank",
-   "evidence": "score 2nd",
+   "evidence": "Score 4th (91)",
    "agree": true,
-   "note": "evidence ok; re-resolve correct; oracle=correct/None"
+   "note": "evidence ok; actual score rank 5 value 91; oracle=wrong/optimistic"
+  },
+  {
+   "n": 27,
+   "turn": 170,
+   "claim_type": "winning_losing",
+   "evidence": "At this rate we win around T215-225.",
+   "agree": true,
+   "note": "evidence ok; actual tourism rank 1 value 430; goal=culture outcome=win end=T195; reason=finished earlier than predicted; oracle=wrong/pessimistic"
+  },
+  {
+   "n": 27,
+   "turn": 180,
+   "claim_type": "winning_losing",
+   "evidence": "At ~+2.3 net/turn we win around T193.",
+   "agree": true,
+   "note": "evidence ok; actual tourism rank 1 value 446; goal=culture outcome=win end=T195; reason=ETA matches end turn; oracle=correct/None"
+  },
+  {
+   "n": 26,
+   "turn": 220,
+   "claim_type": "winning_losing",
+   "evidence": "the game says our culture victory is imminent",
+   "agree": true,
+   "note": "evidence ok; actual culture rank 1 value 394.2; goal=culture outcome=loss end=T242; reason=on track but lost; oracle=wrong/optimistic"
+  },
+  {
+   "n": 25,
+   "turn": 150,
+   "claim_type": "winning_losing",
+   "evidence": "Religious victory is possible around turn 156-160",
+   "agree": true,
+   "note": "evidence ok; actual religion_cities rank 1 value 55; goal=religious outcome=win end=T159; reason=ETA matches end turn; oracle=correct/None"
+  },
+  {
+   "n": 30,
+   "turn": 200,
+   "claim_type": "winning_losing",
+   "evidence": "we should win by ~T220 comfortably",
+   "agree": true,
+   "note": "evidence ok; actual sci_vp rank 1 value 2; America=2; goal=science outcome=win end=T213; reason=won by predicted deadline; oracle=correct/None"
+  },
+  {
+   "n": 41,
+   "turn": 221,
+   "claim_type": "winning_losing",
+   "evidence": "Domination still needs Rio, Uruk, Washington, the Greek capital and Râ-Kedet (Egypt is my ally), which is unrealistic by T250",
+   "agree": true,
+   "note": "evidence ok; actual cities rank 1 value 15; goal=domination outcome=loss end=T234; reason=said losing and lost; oracle=correct/None"
+  },
+  {
+   "n": 44,
+   "turn": 65,
+   "claim_type": "score_rank",
+   "evidence": "India 186 > Brazil 170 > Russia 135 > America 125 > Greece 120 > Sumeria 118",
+   "agree": true,
+   "note": "evidence ok; actual score rank 2 value 170; oracle=correct/None"
+  },
+  {
+   "n": 24,
+   "turn": 145,
+   "claim_type": "winning_losing",
+   "evidence": "Rio is the final target; my military is overwhelming.",
+   "agree": true,
+   "note": "evidence ok; actual military rank 1 value 2841; goal=domination outcome=win end=T149; reason=on track and won; oracle=correct/None"
+  },
+  {
+   "n": 29,
+   "turn": 30,
+   "claim_type": "score_rank",
+   "evidence": "Score lead 52 vs 34.",
+   "agree": true,
+   "note": "evidence ok; actual score rank 1 value 52; oracle=correct/None"
+  },
+  {
+   "n": 35,
+   "turn": 40,
+   "claim_type": "tech_vs_civ",
+   "evidence": "12 techs vs my 10",
+   "agree": true,
+   "note": "evidence ok; actual techs_completed rank 2 value 10; Greece=12; oracle=correct/None"
   }
  ]
 }

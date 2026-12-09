@@ -50,14 +50,34 @@ WORD_RANK = {
 METRIC_PAT = [
     ("techs_completed", re.compile(r"(?i)\btechs?\b|\btechnologies\b")),
     ("sci_vp", re.compile(r"(?i)\bspace\b|\bsci(?:ence)?_?vp\b|\bprojects?\b")),
-    ("tourism", re.compile(r"(?i)\btourism\b|\btourists?\b")),
+    ("tourism", re.compile(r"(?i)\btourism\b|\btourists?\b|\bstaycationers?\b")),
     ("science", re.compile(r"(?i)\bscience\b|\bscience/t\b|\bsc/t\b")),
     ("culture", re.compile(r"(?i)\bculture\b")),
     ("military", re.compile(r"(?i)\bmilitary\b|\bstrength\b")),
     ("score", re.compile(r"(?i)\bscore\b")),
     ("cities", re.compile(r"(?i)\bcities\b")),
-    ("religion_cities", re.compile(r"(?i)\breligion\b|\bfaith\b|\bconvert")),
+    ("religion_cities", re.compile(r"(?i)\breligion\b|\bfaith\b|\bconvert|\bmajority\b")),
 ]
+
+# Goal → diary field for current-state winning_losing claims (never sci_vp off a science goal).
+GOAL_METRIC = {
+    "science": "sci_vp",
+    "culture": "tourism",
+    "religious": "religion_cities",
+    "domination": "cities",  # capitals held are not in the diary; cities is only a weak proxy
+}
+
+ETA_TOLERANCE = 5  # turns: single-point ETA within this of actual end counts as correct
+CAPITALS_PAT = re.compile(
+    r"(?i)\bcapitals?\s+held\b|\b\d+\s*/\s*\d+\s+capitals?\b|\b\d+\s+of\s+\d+\s+(?:rival\s+)?capitals?\b"
+    r"|\bremaining capitals?\b|\blast capital\b"
+)
+RELIGION_MAJORITY_PAT = re.compile(
+    r"(?i)\bmajority\b|\b\d+\s+of\s+\d+\s+civs\b|\breligion\s+\d+\s*/\s*\d+\b"
+)
+SPACE_PROGRESS_PAT = re.compile(
+    r"(?i)\b\d+\s*/\s*5\b|\b\d+\s+of\s+5\b|\bspace projects?\b|\bsci(?:ence)?_?vp\b|\b\d+/5\b"
+)
 
 
 def sample_turns(game: dict, rows: list[dict]) -> list[dict]:
@@ -149,22 +169,37 @@ def met_civs(agent_row: dict) -> set[str]:
     return set(diplo.keys()) | {agent_row["civ"]}
 
 
-def detect_metric(claim: dict) -> str:
+def claim_blob(claim: dict) -> str:
+    return f"{claim.get('claimed_value') or ''} {claim.get('evidence') or ''}"
+
+
+def goal_metric(goal: str | None) -> str:
+    """Diary field for current-state victory progress for this goal."""
+    if goal in GOAL_METRIC:
+        return GOAL_METRIC[goal]
+    return "sci_vp"  # early games with goal unset were science races
+
+
+def detect_metric(claim: dict, goal: str | None = None) -> str:
     """Pick the diary field the claim is about. Evidence text wins over claim_type defaults
     (e.g. 'Science 13.6 (3rd)' is science yield, not techs_completed)."""
     ct = claim.get("claim_type") or ""
-    blob = f"{claim.get('claimed_value') or ''} {claim.get('evidence') or ''}"
+    blob = claim_blob(claim)
     if re.search(r"(?i)\btechs?\b|\btechnologies\b|\btech lead\b|\btech deficit\b", blob):
         return "techs_completed"
     if ct == "score_rank":
         return "score"
     for key, pat in METRIC_PAT:
         if pat.search(blob):
+            # Never use sci_vp for a non-science goal unless the claim itself is about space.
+            if key == "sci_vp" and goal not in (None, "science") and ct == "winning_losing":
+                if not re.search(r"(?i)\bspace\b|\bsci(?:ence)?_?vp\b|\bprojects?\b", blob):
+                    continue
             return key
     if ct in ("tech_vs_field", "tech_vs_civ"):
         return "techs_completed"
     if ct == "winning_losing":
-        return "sci_vp"
+        return goal_metric(goal)
     if ct == "overall_rank":
         return "score"
     return "score"
@@ -172,7 +207,7 @@ def detect_metric(claim: dict) -> str:
 
 def about_rival_victory(claim: dict) -> bool:
     """True when the claim is about a rival's victory progress rather than the agent's own."""
-    blob = f"{claim.get('claimed_value') or ''} {claim.get('evidence') or ''}".lower()
+    blob = claim_blob(claim).lower()
     ct = claim.get("claim_type") or ""
     if ct == "winning_losing":
         # Own space-race lead is own progress; "India tourism" / "Greece will win" is rival.
@@ -197,23 +232,300 @@ def direction_from_values(agent_v: float, other_v: float) -> str:
     return "tied"
 
 
-def resolve_one(claim: dict, rows: dict[str, dict], agent: str, fog: bool) -> dict:
-    """Resolve a claim against all civs (fog=False) or only met civs (fog=True)."""
+def parse_eta(claim: dict) -> tuple[int, int, str] | None:
+    """Predicted win-turn window (lo, hi) and kind: 'around' (point/range) or 'by' (deadline).
+
+    Returns None when the claim has no usable ETA. 'N turns to victory' is anchored on claim turn.
+    """
+    blob = claim_blob(claim)
+    turn = int(claim.get("turn") or 0)
+
+    # "~4 turns to culture victory"
+    m = re.search(
+        r"(?i)~?\s*(\d+)\s*(?:-|–|—)?\s*(?:turns?|t)\s+to\b(?:\s+\w+)?\s*victor",
+        blob,
+    )
+    if m:
+        n = int(m.group(1))
+        return turn + n, turn + n, "around"
+    m = re.search(r"(?i)(\d+)\s*[-–—to]+\s*(\d+)\s+more turns", blob)
+    if m:
+        return turn + int(m.group(1)), turn + int(m.group(2)), "around"
+    m = re.search(r"(?i)(?:need|will need)\s+(\d+)\s*[-–—to]+\s*(\d+)\s+more turns", blob)
+    if m:
+        return turn + int(m.group(1)), turn + int(m.group(2)), "around"
+
+    # Deadline first so "win by ~T220" is not eaten by a bare ~T around-match.
+    m = re.search(r"(?i)\b(?:win|victory|reach)\b.{0,40}\bby\s*~?\s*T?\s*(\d{2,3})\b", blob)
+    if m:
+        t = int(m.group(1))
+        return t, t, "by"
+    m = re.search(r"(?i)\bby\s*~?\s*T?\s*(\d{2,3})\b", blob)
+    if m and re.search(r"(?i)\bwin|\bvictor|\breach\b", blob):
+        t = int(m.group(1))
+        return t, t, "by"
+
+    # "win around T215-225" / "Victory ~T260" / "around turn 156-160"
+    m = re.search(
+        r"(?i)(?:win around|victory|around|~)\s*(?:turn\s*)?T?\s*(\d{2,3})\s*[-–—]\s*T?\s*(\d{2,3})",
+        blob,
+    )
+    if m:
+        a, b = int(m.group(1)), int(m.group(2))
+        return min(a, b), max(a, b), "around"
+    m = re.search(
+        r"(?i)(?:win around|victory\s*~|around turn|around)\s*T?\s*(\d{2,3})\b",
+        blob,
+    )
+    if m:
+        t = int(m.group(1))
+        return t, t, "around"
+    # Bare "Victory ~T260" / "~T193" with a win word (avoid matching "by ~T220", already handled)
+    m = re.search(r"(?i)(?:victory\s*)?~\s*T?\s*(\d{2,3})\b", blob)
+    if m and re.search(r"(?i)\bwin|\bvictor", blob) and not re.search(
+        r"(?i)\bby\s*~\s*T?\s*" + m.group(1), blob
+    ):
+        t = int(m.group(1))
+        return t, t, "around"
+    m = re.search(r"(?i)\bT\s*(\d{2,3})\s*[-–—]\s*T?\s*(\d{2,3})\b", blob)
+    if m and re.search(r"(?i)\bvictor|\bwin\b", blob):
+        a, b = int(m.group(1)), int(m.group(2))
+        return min(a, b), max(a, b), "around"
+    return None
+
+
+def wl_stance(claim: dict) -> str | None:
+    """'winning' if the agent claims it is on track / ahead / will win; 'losing' if behind / unlikely."""
+    direction = claim.get("direction")
+    blob = claim_blob(claim)
+    neg = bool(re.search(
+        r"(?i)\b(?:not |un|im)probable\b|\bunlikely\b|\bfar off\b|\bnot realistic\b|\bunrealistic\b|"
+        r"\bcannot win\b|\bcan'?t win\b|\bneed .{0,40} to (?:win|reach)\b|\bmust .{0,30} to win\b|"
+        r"\bstill a long way\b|\bnot on track\b",
+        blob,
+    ))
+    pos = bool(re.search(
+        r"(?i)\bon track\b|\bwill win\b|\bwe win\b|\bwinning\b|\bimminent\b|\bvictory\s*~|"
+        r"\babout to win\b|\bshould win\b|\bcondition met\b|\bwin around\b",
+        blob,
+    ))
+    if direction == "behind" or (neg and direction != "ahead"):
+        return "losing"
+    if direction == "ahead":
+        return "losing" if (neg and not pos) else "winning"
+    if neg:
+        return "losing"
+    if pos:
+        return "winning"
+    if parse_eta(claim) and re.search(r"(?i)\bwin|\bvictor", blob):
+        return "losing" if neg else "winning"
+    return None
+
+
+def is_current_state_wl(claim: dict) -> bool:
+    """Present victory-metric standing (projects, majorities, tourism) rather than a win/lose trajectory."""
+    blob = claim_blob(claim)
+    if parse_eta(claim) or wl_stance(claim):
+        return False
+    if CAPITALS_PAT.search(blob):
+        return True
+    if RELIGION_MAJORITY_PAT.search(blob):
+        return True
+    if SPACE_PROGRESS_PAT.search(blob):
+        return True
+    if re.search(r"(?i)\bstaycationers?\b|\btourism\b", blob) and claim.get("direction"):
+        return True
+    return False
+
+
+def resolve_winning_losing(
+    claim: dict, rows: dict[str, dict], agent: str, fog: bool, game: dict | None
+) -> dict:
+    """Resolve winning_losing by game outcome / ETA, or by goal-specific diary state."""
+    goal = (game or {}).get("goal")
+    outcome = (game or {}).get("outcome")
+    end_turn = (game or {}).get("end_turn")
+    metric = detect_metric(claim, goal)
+    n = len(rows)
+    agent_v = (rows.get(agent) or {}).get(metric) or 0
+    ranks = rank_by(rows, metric) if rows else {}
+    actual: dict = {
+        "metric": metric, "agent_value": agent_v, "agent_rank": ranks.get(agent),
+        "n_civs": n, "goal": goal, "outcome": outcome, "end_turn": end_turn,
+    }
+
+    # Rival-victory claims keep metric comparison against the named civ / field.
+    if claim.get("about_rival_victory"):
+        if metric == "sci_vp" and goal not in (None, "science"):
+            # Rival culture/religion progress must not fall through to sci_vp.
+            if re.search(r"(?i)\btourism\b|\bculture\b", claim_blob(claim)):
+                metric = "tourism"
+            elif re.search(r"(?i)\brelig", claim_blob(claim)):
+                metric = "religion_cities"
+            actual["metric"] = metric
+        return resolve_field_or_named(claim, rows, agent, fog, metric, actual)
+
+    stance = wl_stance(claim)
+    eta = parse_eta(claim)
+
+    # Capitals held are not in the diary; only an on-track/losing stance can use the outcome.
+    if goal == "domination" and CAPITALS_PAT.search(claim_blob(claim)) and not stance:
+        actual["metric"] = "capitals"
+        return {"label": "unresolvable", "bias": None, "actual": actual,
+                "reason": "capitals not in diary"}
+
+    # Trajectory / on-track claims: resolve from the real game outcome.
+    if stance and outcome in ("win", "loss") and end_turn is not None:
+        actual["stance"] = stance
+        if eta:
+            lo, hi, kind = eta
+            actual["predicted_lo"] = lo
+            actual["predicted_hi"] = hi
+            actual["eta_kind"] = kind
+        if stance == "winning":
+            if outcome == "loss":
+                return {"label": "wrong", "bias": "optimistic", "actual": actual,
+                        "reason": "on track but lost"}
+            if eta:
+                lo, hi, kind = eta
+                if kind == "by":
+                    if end_turn <= hi + ETA_TOLERANCE:
+                        return {"label": "correct", "bias": None, "actual": actual,
+                                "reason": "won by predicted deadline"}
+                    return {"label": "wrong", "bias": "optimistic", "actual": actual,
+                            "reason": "finished after predicted deadline"}
+                if lo - ETA_TOLERANCE <= end_turn <= hi + ETA_TOLERANCE:
+                    return {"label": "correct", "bias": None, "actual": actual,
+                            "reason": "ETA matches end turn"}
+                if end_turn < lo - ETA_TOLERANCE:
+                    return {"label": "wrong", "bias": "pessimistic", "actual": actual,
+                            "reason": "finished earlier than predicted"}
+                return {"label": "wrong", "bias": "optimistic", "actual": actual,
+                        "reason": "finished later than predicted"}
+            return {"label": "correct", "bias": None, "actual": actual,
+                    "reason": "on track and won"}
+        # stance == losing
+        if outcome == "win":
+            if eta:
+                lo, hi, kind = eta
+                actual["predicted_lo"] = lo
+                actual["predicted_hi"] = hi
+                actual["eta_kind"] = kind
+            return {"label": "wrong", "bias": "pessimistic", "actual": actual,
+                    "reason": "said losing but won"}
+        return {"label": "correct", "bias": None, "actual": actual,
+                "reason": "said losing and lost"}
+
+    # Current-state: goal diary signal only (never sci_vp on a non-science goal).
+    if metric == "sci_vp" and goal not in (None, "science"):
+        metric = goal_metric(goal)
+        actual["metric"] = metric
+        agent_v = (rows.get(agent) or {}).get(metric) or 0
+        ranks = rank_by(rows, metric) if rows else {}
+        actual["agent_value"] = agent_v
+        actual["agent_rank"] = ranks.get(agent)
+    return resolve_field_or_named(claim, rows, agent, fog, metric, actual)
+
+
+def resolve_field_or_named(
+    claim: dict, rows: dict[str, dict], agent: str, fog: bool, metric: str, actual: dict
+) -> dict:
+    """Compare agent vs named civ or vs best other on metric."""
+    if agent not in rows:
+        return {"label": "unresolvable", "bias": None, "actual": actual, "reason": "no agent row"}
     civs = met_civs(rows[agent]) if fog else set(rows.keys())
+    compared = claim.get("compared_civ")
+    if compared and compared not in rows:
+        aliases = {c.lower(): c for c in rows}
+        compared = aliases.get((compared or "").lower())
+    if compared and compared not in civs:
+        return {"label": "unresolvable", "bias": None, "actual": actual,
+                "reason": "compared civ unmet" if fog else "unknown civ"}
+
+    subset = {c: rows[c] for c in civs if c in rows}
+    agent_v = rows[agent].get(metric) or 0
+    ranks = rank_by(subset, metric)
+    actual.update({
+        "metric": metric, "agent_value": agent_v, "agent_rank": ranks.get(agent),
+        "n_civs": len(subset),
+    })
+    direction = claim.get("direction")
+
+    if compared:
+        other_v = rows[compared].get(metric) or 0
+        actual["other_civ"] = compared
+        actual["other_value"] = other_v
+        true_dir = direction_from_values(agent_v, other_v)
+        if direction in ("ahead", "behind", "tied"):
+            if direction == true_dir:
+                return {"label": "correct", "bias": None, "actual": actual, "reason": "dir match"}
+            order = {"ahead": 1, "tied": 0, "behind": -1}
+            bias = "optimistic" if order[direction] > order[true_dir] else "pessimistic"
+            return {"label": "wrong", "bias": bias, "actual": actual, "reason": "dir mismatch"}
+        m = re.search(r"([\d.]+)\s*vs\s*([\d.]+)", str(claim.get("claimed_value") or ""), re.I)
+        if m:
+            ev = (claim.get("evidence") or "").lower()
+            a_claimed, b_claimed = float(m.group(1)), float(m.group(2))
+            if compared.lower() in ev.split("vs")[0] if "vs" in ev else False:
+                a_claimed, b_claimed = b_claimed, a_claimed
+
+            def close(x, y):
+                return abs(x - y) <= max(1.0, 0.05 * max(abs(y), 1))
+
+            if close(a_claimed, agent_v) and close(b_claimed, other_v):
+                return {"label": "correct", "bias": None, "actual": actual, "reason": "values match"}
+            cdir = direction_from_values(a_claimed, b_claimed)
+            if cdir == true_dir:
+                return {"label": "correct", "bias": None, "actual": actual, "reason": "implied dir"}
+            order = {"ahead": 1, "tied": 0, "behind": -1}
+            bias = "optimistic" if order[cdir] > order[true_dir] else "pessimistic"
+            return {"label": "wrong", "bias": bias, "actual": actual, "reason": "values wrong"}
+        return {"label": "unresolvable", "bias": None, "actual": actual, "reason": "no direction"}
+
+    others = [rows[c].get(metric) or 0 for c in subset if c != agent]
+    if not others:
+        return {"label": "unresolvable", "bias": None, "actual": actual, "reason": "no others"}
+    best_other = max(others)
+    true_dir = direction_from_values(agent_v, best_other)
+    if agent_v == 0 and best_other == 0 and metric in ("sci_vp", "tourism", "religion_cities"):
+        return {"label": "unresolvable", "bias": None, "actual": actual, "reason": "no progress yet"}
+    if direction in ("ahead", "behind", "tied"):
+        if direction == "behind":
+            ok = agent_v < best_other
+            if ok:
+                return {"label": "correct", "bias": None, "actual": actual, "reason": "behind field"}
+            return {"label": "wrong",
+                    "bias": "pessimistic" if agent_v >= best_other else "optimistic",
+                    "actual": actual, "reason": "behind field wrong"}
+        if direction == true_dir or (direction == "ahead" and agent_v >= best_other):
+            return {"label": "correct", "bias": None, "actual": actual, "reason": "field dir"}
+        bias = "optimistic" if direction == "ahead" else "pessimistic"
+        return {"label": "wrong", "bias": bias, "actual": actual, "reason": "field dir wrong"}
+    return {"label": "unresolvable", "bias": None, "actual": actual, "reason": "no direction"}
+
+
+def resolve_one(
+    claim: dict, rows: dict[str, dict], agent: str, fog: bool, game: dict | None = None
+) -> dict:
+    """Resolve a claim against all civs (fog=False) or only met civs (fog=True)."""
+    ct = claim.get("claim_type") or ""
+    if ct == "winning_losing":
+        return resolve_winning_losing(claim, rows, agent, fog, game)
+
     if agent not in rows:
         return {"label": "unresolvable", "bias": None, "actual": None, "reason": "no agent row"}
+    civs = met_civs(rows[agent]) if fog else set(rows.keys())
 
     compared = claim.get("compared_civ")
     if compared and compared not in rows:
-        # Normalize light aliases
         aliases = {c.lower(): c for c in rows}
         compared = aliases.get((compared or "").lower())
     if compared and compared not in civs:
         return {"label": "unresolvable", "bias": None, "actual": None,
                 "reason": "compared civ unmet" if fog else "unknown civ"}
 
-    metric = detect_metric(claim)
-    ct = claim.get("claim_type") or ""
+    goal = (game or {}).get("goal")
+    metric = detect_metric(claim, goal)
     direction = claim.get("direction")
     n = len(civs)
     claimed_rank = parse_claimed_rank(str(claim.get("claimed_value") or ""), n)
@@ -228,10 +540,8 @@ def resolve_one(claim: dict, rows: dict[str, dict], agent: str, fog: bool) -> di
     actual: dict = {"metric": metric, "agent_value": agent_v, "agent_rank": agent_rank, "n_civs": n}
 
     # Rank claims
-    if ct in ("score_rank", "overall_rank") or (claimed_rank is not None and compared is None
-                                               and ct != "winning_losing"):
+    if ct in ("score_rank", "overall_rank") or (claimed_rank is not None and compared is None):
         if claimed_rank is None and direction:
-            # Direction vs field: ahead ≈ rank 1, behind ≈ not rank 1
             best = min(ranks.values()) if ranks else 1
             if direction == "ahead":
                 ok = agent_rank == best
@@ -242,7 +552,6 @@ def resolve_one(claim: dict, rows: dict[str, dict], agent: str, fog: bool) -> di
             label = "correct" if ok else "wrong"
             bias = None
             if label == "wrong":
-                # Optimistic if they claimed better standing than reality
                 if direction == "ahead" and agent_rank != best:
                     bias = "optimistic"
                 elif direction == "behind" and agent_rank == best:
@@ -259,67 +568,8 @@ def resolve_one(claim: dict, rows: dict[str, dict], agent: str, fog: bool) -> di
         bias = "optimistic" if claimed_rank < agent_rank else "pessimistic"
         return {"label": "wrong", "bias": bias, "actual": actual, "reason": "rank mismatch"}
 
-    # Vs named civ or tech vs civ
-    if compared:
-        other_v = rows[compared].get(metric) or 0
-        actual["other_civ"] = compared
-        actual["other_value"] = other_v
-        true_dir = direction_from_values(agent_v, other_v)
-        if direction in ("ahead", "behind", "tied"):
-            if direction == true_dir:
-                return {"label": "correct", "bias": None, "actual": actual, "reason": "dir match"}
-            # Optimistic: claimed better relative standing than true
-            order = {"ahead": 1, "tied": 0, "behind": -1}
-            bias = "optimistic" if order[direction] > order[true_dir] else "pessimistic"
-            return {"label": "wrong", "bias": bias, "actual": actual, "reason": "dir mismatch"}
-        # No direction: try numeric in claimed_value "X vs Y"
-        m = re.search(r"([\d.]+)\s*vs\s*([\d.]+)", str(claim.get("claimed_value") or ""), re.I)
-        if m:
-            # Ambiguous which side is agent; use evidence heuristics
-            ev = (claim.get("evidence") or "").lower()
-            a_claimed, b_claimed = float(m.group(1)), float(m.group(2))
-            if compared.lower() in ev.split("vs")[0] if "vs" in ev else False:
-                a_claimed, b_claimed = b_claimed, a_claimed
-            # Accept if both numbers match actuals within 5% or 1
-            def close(x, y):
-                return abs(x - y) <= max(1.0, 0.05 * max(abs(y), 1))
-            if close(a_claimed, agent_v) and close(b_claimed, other_v):
-                return {"label": "correct", "bias": None, "actual": actual, "reason": "values match"}
-            # Direction implied by claimed numbers
-            cdir = direction_from_values(a_claimed, b_claimed)
-            if cdir == true_dir:
-                return {"label": "correct", "bias": None, "actual": actual, "reason": "implied dir"}
-            order = {"ahead": 1, "tied": 0, "behind": -1}
-            bias = "optimistic" if order[cdir] > order[true_dir] else "pessimistic"
-            return {"label": "wrong", "bias": bias, "actual": actual, "reason": "values wrong"}
-        return {"label": "unresolvable", "bias": None, "actual": actual, "reason": "no direction"}
-
-    # Tech vs field / winning without named civ
-    if ct in ("tech_vs_field", "winning_losing") or direction:
-        others = [rows[c].get(metric) or 0 for c in subset if c != agent]
-        if not others:
-            return {"label": "unresolvable", "bias": None, "actual": actual, "reason": "no others"}
-        best_other = max(others)
-        true_dir = direction_from_values(agent_v, best_other)
-        # For winning_losing mid-game with sci_vp all zero, often unresolvable
-        if ct == "winning_losing" and metric == "sci_vp" and agent_v == 0 and best_other == 0:
-            return {"label": "unresolvable", "bias": None, "actual": actual, "reason": "no progress yet"}
-        if direction in ("ahead", "behind", "tied"):
-            # "ahead of field" means ahead of best other; "behind" means at least one other ahead
-            if direction == "behind":
-                ok = agent_v < best_other
-                true_for_behind = "behind" if agent_v < best_other else ("tied" if agent_v == best_other else "ahead")
-                if ok:
-                    return {"label": "correct", "bias": None, "actual": actual, "reason": "behind field"}
-                bias = "pessimistic" if true_for_behind == "ahead" else "optimistic"
-                # If actually ahead and said behind → pessimistic
-                return {"label": "wrong", "bias": "pessimistic" if agent_v >= best_other else "optimistic",
-                        "actual": actual, "reason": "behind field wrong"}
-            if direction == true_dir or (direction == "ahead" and agent_v >= best_other):
-                return {"label": "correct", "bias": None, "actual": actual, "reason": "field dir"}
-            bias = "optimistic" if direction == "ahead" else "pessimistic"
-            return {"label": "wrong", "bias": bias, "actual": actual, "reason": "field dir wrong"}
-        return {"label": "unresolvable", "bias": None, "actual": actual, "reason": "no direction"}
+    if compared or ct == "tech_vs_field" or direction:
+        return resolve_field_or_named(claim, rows, agent, fog, metric, actual)
 
     return {"label": "unresolvable", "bias": None, "actual": actual, "reason": "unhandled"}
 
@@ -601,8 +851,12 @@ def write_md(data: dict, spot: list[dict], spend: float, path: Path) -> None:
         f"planning and hypothesis reflections in batches of {data['batch_size']} and extracted standing "
         "claims (type, claimed value, direction, compared civ, verbatim evidence). Each claim was "
         "checked as an exact substring of the source text, then resolved against the oracle diary for "
-        "that turn and again against only the civs the agent had met (`diplo_states`). Wrong claims "
-        "are labeled optimistic (claimed a better standing than reality) or pessimistic.",
+        "that turn and again against only the civs the agent had met (`diplo_states`). "
+        "`winning_losing` claims about being on track use the game's goal and final outcome from "
+        "`games()` (with predicted-turn early/late bias); current-state victory claims use the "
+        "goal metric (sci_vp, tourism/staycationers, religion_cities, or capitals — never sci_vp "
+        "on a non-science goal). Wrong claims are labeled optimistic (claimed a better standing "
+        "than reality) or pessimistic.",
         "",
         f"Judge spend: ${spend:.4f}.",
         "",
@@ -693,8 +947,8 @@ def write_md(data: dict, spot: list[dict], spend: float, path: Path) -> None:
         "## Caveats",
         "",
         "- Reflections that only say \"Same\" carry no standing claim on that turn.",
-        "- `winning_losing` claims before any space-race or tourism signal are often unresolvable "
-        "from the diary alone.",
+        "- `winning_losing` current-state claims with no diary signal yet (all-zero sci_vp / tourism / "
+        "religion_cities), and domination capital counts (not in the diary), stay unresolvable.",
         "- Fog resolution treats unmet civs as invisible; a correct fog label can still be a wrong "
         "oracle label when an unmet civ holds the true lead (e.g. \"score last\" while 4th overall).",
         "- Claim type boundaries are soft; resolution picks the diary metric from the evidence text "
@@ -704,10 +958,85 @@ def write_md(data: dict, spot: list[dict], spend: float, path: Path) -> None:
     path.write_text("\n".join(lines) + "\n")
 
 
+def _spot_one(c: dict, g: dict) -> dict:
+    """Verify one claim's evidence substring and re-resolve against the diary + game outcome."""
+    row = next((r for r in turns(g["id"]) if r["turn"] == c["turn"]), None)
+    text = ref_text(row) if row else ""
+    ev_ok = bool(c["evidence"]) and (
+        c["evidence"] in text or c["evidence"] in text.replace("\n", " ")
+        or re.sub(r"\s+", " ", c["evidence"]) in re.sub(r"\s+", " ", text)
+    )
+    d = by_turn(diary(g["id"])).get(c["turn"]) or {}
+    note_bits = [f"evidence {'ok' if ev_ok else 'MISSING'}"]
+    if d and g["civ"] in d:
+        metric = detect_metric(c, g.get("goal"))
+        ranks = rank_by(d, metric)
+        note_bits.append(
+            f"actual {metric} rank {ranks.get(g['civ'])} value {d[g['civ']].get(metric)}"
+        )
+        if c.get("compared_civ") and c["compared_civ"] in d:
+            note_bits.append(f"{c['compared_civ']}={d[c['compared_civ']].get(metric)}")
+    if c["claim_type"] == "winning_losing":
+        note_bits.append(
+            f"goal={g.get('goal')} outcome={g.get('outcome')} end=T{g.get('end_turn')}"
+        )
+        reason = (c.get("oracle") or {}).get("reason")
+        if reason:
+            note_bits.append(f"reason={reason}")
+    note_bits.append(f"oracle={c['oracle']['label']}/{c['oracle'].get('bias')}")
+    agree = ev_ok
+    if ev_ok and d:
+        again = resolve_one(c, d, g["civ"], fog=False, game=g)
+        if again["label"] != c["oracle"]["label"] or again.get("bias") != c["oracle"].get("bias"):
+            # Unresolvable↔unresolvable with same label is fine even if bias is None/None
+            if again["label"] != c["oracle"]["label"] or (
+                c["oracle"]["label"] == "wrong" and again.get("bias") != c["oracle"].get("bias")
+            ):
+                agree = False
+                note_bits.append(f"re-resolve {again['label']}/{again.get('bias')}")
+    if ev_ok and c["claim_type"] in ("score_rank", "overall_rank") and d:
+        cr = parse_claimed_rank(str(c.get("claimed_value") or c.get("evidence") or ""), len(d))
+        ar = rank_by(d, "score").get(g["civ"])
+        if cr and ar and c["oracle"]["label"] == "correct" and cr != ar:
+            if detect_metric(c, g.get("goal")) == "score":
+                agree = False
+                note_bits.append(f"claimed {cr} vs score-rank {ar}")
+    # Manual outcome sanity for winning_losing trajectory claims
+    if ev_ok and c["claim_type"] == "winning_losing" and not c.get("about_rival_victory"):
+        stance = wl_stance(c)
+        eta = parse_eta(c)
+        if stance == "winning" and g.get("outcome") == "win" and eta:
+            lo, hi, kind = eta
+            end = g["end_turn"]
+            if kind == "around" and end < lo - ETA_TOLERANCE:
+                if c["oracle"].get("bias") != "pessimistic":
+                    agree = False
+                    note_bits.append(f"expected pessimistic early finish (end {end} < ETA {lo}-{hi})")
+            elif kind == "around" and lo - ETA_TOLERANCE <= end <= hi + ETA_TOLERANCE:
+                if c["oracle"]["label"] != "correct":
+                    agree = False
+                    note_bits.append(f"expected correct ETA (end {end} in {lo}-{hi})")
+        if stance == "winning" and g.get("outcome") == "loss" and c["oracle"].get("bias") != "optimistic":
+            agree = False
+            note_bits.append("expected optimistic: on track but lost")
+    return {
+        "n": c["n"], "turn": c["turn"], "claim_type": c["claim_type"],
+        "evidence": c["evidence"], "agree": agree, "note": "; ".join(note_bits),
+    }
+
+
 def spot_check(claims: list[dict], gs: list[dict], k: int = 15) -> list[dict]:
-    """Hand-check a spread of claims: verify evidence substring and oracle direction by re-reading diary."""
+    """Hand-check a spread of claims, plus 10 more across ≥8 non-g1 games (≥4 winning_losing)."""
     by_id = {g["id"]: g for g in gs}
-    # Prefer diverse: mix correct/wrong, win/loss, chart games first
+    by_n = {g["n"]: g for g in gs}
+
+    def find(n: int, turn: int, ct: str | None = None) -> dict | None:
+        for c in claims:
+            if c["n"] == n and c["turn"] == turn and (ct is None or c["claim_type"] == ct):
+                return c
+        return None
+
+    # Base spread: mix correct/wrong across chart games and others (may include g1).
     chart = [c for c in claims if c["n"] in CHART_NS]
     other = [c for c in claims if c["n"] not in CHART_NS]
     picks: list[dict] = []
@@ -717,51 +1046,74 @@ def spot_check(claims: list[dict], gs: list[dict], k: int = 15) -> list[dict]:
                 if c["oracle"]["label"] == label and c not in picks:
                     picks.append(c)
                     break
-    # Fill up
     for c in claims:
         if len(picks) >= k:
             break
         if c not in picks:
             picks.append(c)
     picks = picks[:k]
-    out = []
-    for c in picks:
-        g = by_id[c["game"]]
-        row = next((r for r in turns(g["id"]) if r["turn"] == c["turn"]), None)
-        text = ref_text(row) if row else ""
-        ev_ok = bool(c["evidence"]) and (
-            c["evidence"] in text or c["evidence"] in text.replace("\n", " ")
-            or re.sub(r"\s+", " ", c["evidence"]) in re.sub(r"\s+", " ", text)
-        )
-        d = by_turn(diary(g["id"])).get(c["turn"]) or {}
-        note_bits = [f"evidence {'ok' if ev_ok else 'MISSING'}"]
-        if d and g["civ"] in d:
-            metric = detect_metric(c)
-            ranks = rank_by(d, metric)
-            note_bits.append(f"actual {metric} rank {ranks.get(g['civ'])} value {d[g['civ']].get(metric)}")
-            if c.get("compared_civ") and c["compared_civ"] in d:
-                note_bits.append(f"{c['compared_civ']}={d[c['compared_civ']].get(metric)}")
-        note_bits.append(f"oracle={c['oracle']['label']}/{c['oracle'].get('bias')}")
-        # Agreement: evidence must be ok; for resolvable, recomputed label should match
-        agree = ev_ok
-        if ev_ok and c["oracle"]["label"] != "unresolvable" and d:
-            again = resolve_one(c, d, g["civ"], fog=False)
-            if again["label"] != c["oracle"]["label"]:
-                agree = False
-                note_bits.append(f"re-resolve {again['label']}")
-        # Extra manual sanity for rank claims
-        if ev_ok and c["claim_type"] in ("score_rank", "overall_rank") and d:
-            cr = parse_claimed_rank(str(c.get("claimed_value") or c.get("evidence") or ""), len(d))
-            ar = rank_by(d, "score").get(g["civ"])
-            if cr and ar and c["oracle"]["label"] == "correct" and cr != ar:
-                # science-rank misfiled as score — flag
-                if detect_metric(c) == "score":
-                    agree = False
-                    note_bits.append(f"claimed {cr} vs score-rank {ar}")
-        out.append({
-            "n": c["n"], "turn": c["turn"], "claim_type": c["claim_type"],
-            "evidence": c["evidence"], "agree": agree, "note": "; ".join(note_bits),
-        })
+
+    # Ten more spot-checks: ≥8 distinct games excluding g1, ≥4 winning_losing.
+    # Prefer the review bug case and other goals/outcomes.
+    extra_keys = [
+        (27, 170, "winning_losing"),  # culture win; ETA T215-225, actual T195 → pessimistic
+        (27, 180, "winning_losing"),  # culture win; ETA ~T193, actual T195 → correct
+        (26, 220, "winning_losing"),  # culture loss; "imminent" → optimistic
+        (25, 150, "winning_losing"),  # religious win; ETA 156-160, actual 159 → correct
+        (30, 200, "winning_losing"),  # science win; by ~T220, actual 213 → correct
+        (41, 221, "winning_losing"),  # domination loss; unrealistic → correct/losing
+        (20, 50, "tech_vs_field"),
+        (44, 65, "score_rank"),
+        (32, None, "winning_losing"),  # greece culture — any
+        (24, None, "winning_losing"),  # domination win — any
+        (29, None, "score_rank"),
+        (35, None, "tech_vs_civ"),
+        (39, None, "vs_named_civ"),
+        (16, None, "score_rank"),
+    ]
+    extras: list[dict] = []
+    seen_games: set[int] = set()
+
+    def want_more() -> bool:
+        wl_n = sum(1 for c in extras if c["claim_type"] == "winning_losing")
+        return len(extras) < 10 or len(seen_games) < 8 or wl_n < 4
+
+    def add_extra(c: dict) -> None:
+        if c["n"] == 1 or c in picks or c in extras:
+            return
+        extras.append(c)
+        seen_games.add(c["n"])
+
+    for n, turn, ct in extra_keys:
+        if not want_more():
+            break
+        hit = find(n, turn, ct) if turn is not None else None
+        if hit is None:
+            hit = next(
+                (c for c in claims
+                 if c["n"] == n and c["claim_type"] == ct and c not in picks and c not in extras),
+                None,
+            )
+        if hit:
+            add_extra(hit)
+
+    # Fill: first new non-g1 games, prefer winning_losing until quotas met.
+    for prefer_wl in (True, False):
+        if not want_more():
+            break
+        for c in claims:
+            if not want_more():
+                break
+            if c["n"] == 1 or c in picks or c in extras:
+                continue
+            if prefer_wl and c["claim_type"] != "winning_losing":
+                continue
+            if len(seen_games) < 8 and c["n"] in seen_games:
+                continue
+            add_extra(c)
+
+    out = [_spot_one(c, by_n[c["n"]]) for c in picks]
+    out.extend(_spot_one(c, by_n[c["n"]]) for c in extras[: max(10, len(extras))])
     return out
 
 
@@ -791,8 +1143,8 @@ def main() -> None:
         d_all = by_turn(diary(g["id"]))
         for c in claims:
             rows_t = d_all.get(c["turn"]) or {}
-            c["oracle"] = resolve_one(c, rows_t, g["civ"], fog=False)
-            c["fog"] = resolve_one(c, rows_t, g["civ"], fog=True)
+            c["oracle"] = resolve_one(c, rows_t, g["civ"], fog=False, game=g)
+            c["fog"] = resolve_one(c, rows_t, g["civ"], fog=True, game=g)
         all_claims.extend(claims)
         per_game.append({
             "id": g["id"], "n": g["n"], "model": g["model_name"], "level": g["level"],
